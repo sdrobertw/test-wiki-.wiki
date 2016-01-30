@@ -1,3 +1,3 @@
-!(http://i.imgur.com/DLgo1qU.png)  !(http://i.imgur.com/QEilCHZ.png) !(http://i.imgur.com/mKjYKTH.png)
+![96E](http://i.imgur.com/DLgo1qU.png)  ![96C](http://i.imgur.com/QEilCHZ.png) ![96](http://i.imgur.com/mKjYKTH.png)
 
 ![Image of DragonBoard 410c](http://i.imgur.com/MKwocIX.png)
