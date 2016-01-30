@@ -1,7 +1,6 @@
-[![96E](http://i.imgur.com/DLgo1qU.png)](https://www.96boards.org/products/ee/)  [![96C](http://i.imgur.com/QEilCHZ.png)](https://www.96boards.org/products/ce/) [![96](http://i.imgur.com/mKjYKTH.png)](https://www.96boards.org)
-
+[![96](http://i.imgur.com/mKjYKTH.png)](https://www.96boards.org)
+[![96Consumer](http://i.imgur.com/QEilCHZ.png)](https://www.96boards.org/products/ce/)
+[![96Enterprise](http://i.imgur.com/DLgo1qU.png)](https://www.96boards.org/products/ee/)
 [![Image of DragonBoard 410c](http://i.imgur.com/MKwocIX.png)](https://www.96boards.org/products/ce/dragonboard410c/)
-
 [![Image of HiKey CircuitCo](http://i.imgur.com/dGuIBpa.png)](https://www.96boards.org/products/ce/hikey-circuitco/)
-
 [![UART](http://i.imgur.com/nQRiiIb.png)](https://www.96boards.org/products/mezzanine/uarts/)
