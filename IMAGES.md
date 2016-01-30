@@ -10,6 +10,8 @@
 
 [![UART](http://i.imgur.com/nQRiiIb.png)](https://www.96boards.org/products/mezzanine/uarts/)
 
+96Bords.org (opened in new window - example)
 <a href="http://96boards.org/" target="_blank">example</a>
 
+Image test for UART link (opened in new window - example)
 <a href="http://96boards.org/" target="_blank">![UART](http://i.imgur.com/nQRiiIb.png)</a>
