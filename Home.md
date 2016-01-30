@@ -1,1 +1,1 @@
-I can write example of `code just like this`
+I can write examples of `code` like this!
