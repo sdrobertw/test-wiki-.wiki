@@ -1,4 +1,4 @@
-Examples:
+_*Table of Contents*_
 
 [Images](https://github.com/sdrobertw/Template-wiki-/wiki/IMAGES)
 
