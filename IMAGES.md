@@ -1,9 +1,7 @@
 [![96](http://i.imgur.com/mKjYKTH.png)](https://www.96boards.org)
-
 [![96Consumer](http://i.imgur.com/QEilCHZ.png)](https://www.96boards.org/products/ce/)
 
 [![96Enterprise](http://i.imgur.com/DLgo1qU.png)](https://www.96boards.org/products/ee/)
-
 [![96Mezzanine](http://i.imgur.com/FU8ewZf.png)](https://www.96boards.org/products/mezzanine/)
 
 [![Image of DragonBoard 410c](http://i.imgur.com/MKwocIX.png)](https://www.96boards.org/products/ce/dragonboard410c/)
