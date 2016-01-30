@@ -1,6 +1,4 @@
-_Table of Contents_
-
-| Pages | 
+| Table of Contents | 
 | ------------ |
 | [Images](https://github.com/sdrobertw/Template-wiki-/wiki/IMAGES) | 
 | [Template](https://github.com/sdrobertw/Template-wiki-/wiki/Template) | 
