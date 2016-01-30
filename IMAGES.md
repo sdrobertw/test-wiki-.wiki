@@ -4,4 +4,4 @@
 
 ![Image of HiKey CircuitCo](http://i.imgur.com/dGuIBpa.png)
 
-![UART](http://i.imgur.com/nQRiiIb.png)
+[![UART](http://i.imgur.com/nQRiiIb.png)](www.96boards.org)
