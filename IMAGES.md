@@ -8,6 +8,6 @@
 
 [![Image of HiKey CircuitCo](http://i.imgur.com/dGuIBpa.png)](https://www.96boards.org/products/ce/hikey-circuitco/)
 
+[![UART](http://i.imgur.com/nQRiiIb.png)](https://www.96boards.org/products/mezzanine/uarts/)
 
-
-[![UART](http://i.imgur.com/nQRiiIb.png)](https://www.96boards.org/products/mezzanine/uarts/){:target="_blank"}
+<a href="http://96boards.org/" target="_blank">example</a>
