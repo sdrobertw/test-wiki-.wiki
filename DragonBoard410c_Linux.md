@@ -19,6 +19,8 @@ Fastboot is supported by the board and can be used for installs.  This is for ad
 
 See [Install Debian Using Fastboot]() to use this method.
 
+***
+
 **Table of Contents**
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
