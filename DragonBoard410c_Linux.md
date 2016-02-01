@@ -9,6 +9,7 @@ There are two primary ways to install software onto the DragonBoard 410c:
 
 ## SD Card Method
 The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
+
 See the [Installing Image using an SD Card Image]() section to use this method.   
 
 ## Fastboot Method
