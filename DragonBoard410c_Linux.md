@@ -10,7 +10,7 @@ There are two primary ways to install software onto the DragonBoard 410c:
 ## SD Card Method
 The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
 
-See the [Installing Image using an SD Card Image]() section to use this method.   
+See the [Install Debian using an SD Card]() section to use this method.   
 
 ## Fastboot Method
 Fastboot is supported by the board and can be used for installs.  This is for advanced users who are most likely modifying/customizing source code and will need to download such updates to the board for test/execution. When installing Debian using Fastboot, you will have the option to install either the Developer(console-only) image, or the LXDE(Desktop) image.  
