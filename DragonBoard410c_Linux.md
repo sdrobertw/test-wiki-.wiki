@@ -10,7 +10,7 @@ There are two primary ways to install software onto the DragonBoard 410c:
 ## SD Card Method
 The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
 
-See the [Install Debian using an SD Card]() section to use this method.   
+See the [Install Debian Using SD Card]() section to use this method.   
 
 ## Fastboot Method
 Fastboot is supported by the board and can be used for installs.  This is for advanced users who are most likely modifying/customizing source code and will need to download such updates to the board for test/execution. When installing Debian using Fastboot, you will have the option to install either the Developer(console-only) image, or the LXDE(Desktop) image.  
@@ -18,3 +18,33 @@ Fastboot is supported by the board and can be used for installs.  This is for ad
 **Note:** When installing Debian using the SD Card method, LXDE(Desktop) install is currently the only option, Fastboot is the only way to attain a Console-only Debian install.
 
 See [Install Debian Using Fastboot]() to use this method.
+
+**Table of Contents**
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Install Debian using SD Card]()
+  - [Getting Started]()
+  - [Linux]()
+    - [Installing Image using an SD Card Image]()
+    - [Flashing the SD Card Image to the DB410c]()
+  - [Mac OSX]()
+    - [Installing Image using an SD Card Image]()
+    - [Flashing the SD Card Image to the DB410c]()
+  - [Windows]()
+    - [Installing Image using an SD Card Image]()
+    - [Flashing the SD Card Image to the DB410c]()
+- [Install Debian Using Fastboot]()
+  - [Getting Started]()
+  - [Linux]()
+    - [Flash the bootloader into on-board eMMC]()
+    - [Flash the Linaro/Debian release]()
+  - [Mac OSX]()
+    - [Flash the bootloader into on-board eMMC]()
+    - [Flash the Linaro/Debian release]()
+  - [Windows]()
+    - [Flash the bootloader into on-board eMMC]()
+    - [Flash the Linaro/Debian release]()
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
