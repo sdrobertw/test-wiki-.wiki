@@ -9,22 +9,22 @@ Please check this [video](http://connect.linaro.org/resource/sfo15/sfo15-104-the
 #### Latest News
 * Hikey and Dragonboard 401c builds with 4.3 kernel
 * ARM Juno r1, AMD Overdrive and HiSilicon D02 support with 4.4-rc4 kernel
-* "Kernel policy":https://github.com/96boards/documentation/wiki/RP-Kernel-Policy for both Enterprise and Consumer Editions now published
-* Instructions to setup of BigTop Hadoop and OpenStack Liberty published as part of the "EE documentation":https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE
+* [Kernel policy](https://github.com/96boards/documentation/wiki/RP-Kernel-Policy) for both Enterprise and Consumer Editions now published
+* Instructions to setup of BigTop Hadoop and OpenStack Liberty published as part of the [EE documentation](https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE)
 
 #### Enterprise and Consumer Edition Specific Documentation
 
 Please check the following links for documentation covering specific goals and development for the consumer and enterprise editions:
-* "Reference Software Enterprise Edition":https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE
-* "Reference Software Consumer Edition":https://github.com/96boards/documentation/wiki/ReferencePlatformCE
+* "Reference Software [Enterprise Edition](https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE)
+* "Reference Software [Consumer Edition](https://github.com/96boards/documentation/wiki/ReferencePlatformCE)
 
 #### Releases
-* "2015.12":https://github.com/96boards/documentation/wiki/RP-Release-2015.12 (Release 1)
-* "2015.10":https://github.com/96boards/documentation/wiki/RP-Release-2015.10 (Alpha)
+* [2015.12](https://github.com/96boards/documentation/wiki/RP-Release-2015.12 (Release 1))
+* [2015.10](https://github.com/96boards/documentation/wiki/RP-Release-2015.10 (Alpha))
 
 #### General:
 
-* "Reference Software Platorm - CI Jobs and Builds":https://github.com/96boards/documentation/wiki/Reference-Software-CI
+* "Reference Software Platorm - [CI Jobs and Builds](https://github.com/96boards/documentation/wiki/Reference-Software-CI)
 
 #### Feedback and Support
 
