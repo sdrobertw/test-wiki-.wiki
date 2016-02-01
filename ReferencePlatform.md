@@ -15,8 +15,8 @@ Please check this [video](http://connect.linaro.org/resource/sfo15/sfo15-104-the
 #### Enterprise and Consumer Edition Specific Documentation
 
 Please check the following links for documentation covering specific goals and development for the consumer and enterprise editions:
-* "Reference Software [Enterprise Edition](https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE)
-* "Reference Software [Consumer Edition](https://github.com/96boards/documentation/wiki/ReferencePlatformCE)
+* Reference Software [Enterprise Edition](https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE)
+* Reference Software [Consumer Edition](https://github.com/96boards/documentation/wiki/ReferencePlatformCE)
 
 #### Releases
 * [2015.12](https://github.com/96boards/documentation/wiki/RP-Release-2015.12 (Release 1))
