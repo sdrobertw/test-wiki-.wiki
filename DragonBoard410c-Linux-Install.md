@@ -28,7 +28,7 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-sd-card)
-- [**Install Debian Using Fastboot**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#install-debian-using-fastboot)
+- [**Install Debian Using Fastboot**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-fastboot)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
