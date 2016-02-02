@@ -70,9 +70,27 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 - Insert microSD card into host machine. 
 - Erase all data from microSD card.
 
-**Step 2**: Download Debian Image
+**Step 2**: [Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
 
-[Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
+**Step 3**: Unzip the downloaded install file
+
+> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives.
+
+**Step 4**: Write SD image onto an SD card
+
+> Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
+
+**From the command prompt on the host PC, enter the following sequence of commands:**
+
+    # cd to the directory the install file was extracted to
+    $ cd <extraction directory>
+
+    $ sudo dd if=db410c_sd_install_YYY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+
+Where:
+
+where XXX is the device name
+
 
 ## Mac OSX Host
 
