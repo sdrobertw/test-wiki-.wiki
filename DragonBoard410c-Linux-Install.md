@@ -85,11 +85,12 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
     # cd to the directory the install file was extracted to
     $ cd <extraction directory>
 
-    $ sudo dd if=db410c_sd_install_YYY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+    $ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
 
 Where:
 
-where XXX is the device name
+YY is release number
+XXX is the device name (Click [here]() for instructions on how to find microSD card device name)
 
 
 ## Mac OSX Host
@@ -179,3 +180,7 @@ This SD card image includes a flashing program (also referred to as "Flashing To
 The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
 
 Once the SD card image is written to a microSD card on your host PC, you simply need to insert the microSD card in the microSD Card slot on the DragonBoard ™ 410c, setup the board to boot from SD (instead of eMMC), and boot it by turning on the power. The following three sections walk a developer through this process.
+
+
+## Instructions on how to find microSD card devices name (XXX)
+
