@@ -39,7 +39,9 @@ See [Install Debian Using Fastboot]() to use this method.
 - [**Install Debian using SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-sd-card)
 - [**Install Debian Using Fastboot**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-fastboot)
 
+
 ***
+
 
 # Install Debian using SD Card
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
@@ -50,12 +52,14 @@ See [Install Debian Using Fastboot]() to use this method.
 - [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host)
 - [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host)
 
+
 ***
+
 
 ## Linux Host
 
 - [Getting Started]()
-- [Installing Image using an SD Card]()
+- [Install Image onto SD Card]()
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
@@ -77,9 +81,7 @@ This section builds the SD Card image for the DragonBoard™ 410c. The steps in 
 
 Your SD card and install file should be ready! In the next section we will flash your install file onto your SD card.
 
-### Installing Image using an SD Card
-
-**Write SD image onto an SD card**
+### Install Image onto SD Card
 
 > Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
 
@@ -102,6 +104,52 @@ cases, XXX will be mmcblk0 or sdb.
 **XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
 
 **Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
+
+### Flashing SD Card Image to the DragonBoard™ 410c
+
+Once the image is written on the SD Card per the previous section,
+perform the following steps to flash the image into the eMMC memory on
+the DragonBoard™ 410c:
+
+- Make sure DragonBoard™ 410c is unplugged
+- Insert the microSD card into the DragonBoard™ 410c
+- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
+- Plug a USB keyboard and/or mouse into either of the two USB
+  connectors on the DragonBoard™ 410c
+  
+>Note: If no mouse is used, the keys in the parenthesis on the
+installer screen can be used to initiate install commands. For
+example “Install(i)” would be the “i” key on the keyboard. Arrow
+keys may also be used during the command initiation sequences.
+
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
+  on the monitor
+- Connect the power cable to the DragonBoard™ 410c
+
+When the board powers up, it will boot into an installer similar to the
+figure below:
+
+![](https://github.com/96boards/documentation/blob/master/dragonboard410c/images/image00.jpg)
+
+- Select the image to install and then click on “Install” (or type
+  “i”) and the OS will be installed into the eMMC memory on the
+  DB410c.
+
+After installation completes, a “Flashing has completed and OS has
+installed successfully....” message will appear on the HDMI monitor
+connected to the DB410c.
+
+- Remove the SD Card and click “OK” as instructed, and the DB410c will
+  reboot into the newly installed OS
+
+Upon completion of the above, the user will now see either an Android or
+an Debian Desktop, depending upon which one was installed.
+
+Congratulations! You are now booting your newly installed OS directly
+from eMMC on the DragonBoard™ 410c!
+
+
+***
 
 
 ## Mac OSX Host
