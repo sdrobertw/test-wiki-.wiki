@@ -2,6 +2,7 @@ Welcome to the supporting documentation for [96Boards](http://96boards.org)
 
 **Table of Contents**
 
+- [DragonBoard 410c Linux Installation Guide](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux)
 - [Images](https://github.com/sdrobertw/Template-wiki-/wiki/IMAGES)
 - [Template](https://github.com/sdrobertw/Template-wiki-/wiki/Template)
 - [Video](https://github.com/sdrobertw/Template-wiki-/wiki/VIDEO)
