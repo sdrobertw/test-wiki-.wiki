@@ -10,9 +10,8 @@
             <li><a href="#">Coming Soon...</a></li>
         </ul>
     </li>
-    <li><a href="#">Reference Platform</a></li>
     <li>
-        <a href="#">96Boards <span class="arrow">&#9660;</span></a>
+        <a href="#">Reference Platform<span class="arrow">&#9660;</span></a>
  
         <ul class="sub-menu">
             <li><a href="#">Enterprise Edition</a></li>
