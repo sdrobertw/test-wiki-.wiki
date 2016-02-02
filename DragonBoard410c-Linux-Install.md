@@ -70,8 +70,7 @@ This section builds the SD Card image for the DragonBoard™ 410c. The steps in 
 
 **Step 1**: Prepare MicroSD card
 
-- Insert microSD card into host machine. 
-- Erase all data from microSD card.
+Make sure you have backed up all valuable data from SD card. Everything on SD card, prior to flashing Linux image, will be lost by the end of this procedure.
 
 **Step 2**: [Download Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
 
@@ -160,6 +159,90 @@ from eMMC on the DragonBoard™ 410c!**
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Mac OS X host machine.
 
 ### Getting Started
+
+This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a MAC OS X development host.
+
+**Step 1**: Prepare MicroSD card
+
+Make sure you have backed up all valuable data from SD card. Everything on SD card prior to installing image will be lost by the end of this procedure.
+
+**Step 2**: [Download Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
+
+**Step 3**: Unzip the downloaded install file
+
+> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives. **In most cases MAC OS X will unzip file on its on and leave it in your Downloads folder**.
+
+Your SD card and install file should be ready! In the next section we will flash your install file onto your SD card.
+
+### Install Image onto SD Card
+
+> Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
+
+**From the command prompt on the host PC, enter the following sequence of commands:**
+
+```shell
+# cd to the directory the install file was extracted to
+$ cd <extraction directory>
+
+$ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+```
+
+**Warning:** Executing the sync flag command as outlined above is very
+important! Do not skip this step!
+
+**Warning:** Be very careful not to overwrite your hard drive! In most
+cases, XXX will be mmcblk0 or sdb.
+
+> **YY** is Debian release number of downloaded file
+**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
+
+**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
+
+### Flashing SD Card Image to the DragonBoard™ 410c
+
+Once the image is written on the SD Card per the previous section,
+perform the following steps to flash the image into the eMMC memory on
+the DragonBoard™ 410c:
+
+- Make sure DragonBoard™ 410c is unplugged
+- Insert the microSD card into the DragonBoard™ 410c
+- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
+- Plug a USB keyboard and/or mouse into either of the two USB
+  connectors on the DragonBoard™ 410c
+  
+>Note: If no mouse is used, the keys in the parenthesis on the
+installer screen can be used to initiate install commands. For
+example “Install(i)” would be the “i” key on the keyboard. Arrow
+keys may also be used during the command initiation sequences.
+
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
+  on the monitor
+- Connect the power cable to the DragonBoard™ 410c
+
+When the board powers up, it will boot into an installer similar to the
+figure below:
+
+![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
+
+- Select the image to install and then click on “Install” (or type
+  “i”) and the OS will be installed into the eMMC memory on the
+  DragonBoard™ 410c.
+
+After installation completes, a “Flashing has completed and OS has
+installed successfully....” message will appear on the HDMI monitor
+connected to the DragonBoard™ 410c.
+
+- Remove the SD Card and click “OK” as instructed, and the DB410c will
+  reboot into the newly installed OS
+
+Upon completion of the above, the user will now see a Debian Desktop (Login screen)
+
+**Congratulations! You are now booting your newly installed OS directly
+from eMMC on the DragonBoard™ 410c!**
+
+
+***
+
 
 
 ## Windows Host
