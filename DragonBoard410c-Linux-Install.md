@@ -189,11 +189,12 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 **Step 2**: Run the following command
 
 Code:
-    $ -df aTh
+    
+    $ df -aTh
 
 Sample print out:
-    linaro-alip@linaro:~>$ df -aTh
-               
+    
+    linaro-alip@linaro:~>$ df -aTh               
     rootfs           rootfs                  20G     19G  131M  100% /
     devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
     /dev/sda13       ext4                    20G     19G  131M  100% /
