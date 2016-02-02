@@ -14,6 +14,8 @@ Making your way through this document is easy!
 3. Choose your host machine (This is the machine you will be using throughout the process)
 4. Follow your custom set of steps
 
+***
+
 #### Step 1: Read about both installation methods
 
 ## SD Card Method
