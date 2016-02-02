@@ -58,7 +58,7 @@ See [Install Debian Using Fastboot]() to use this method.
 
 ## Linux Host
 
-- [Getting Started]()
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
 - [Install Image onto SD Card]()
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
