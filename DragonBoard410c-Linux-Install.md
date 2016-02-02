@@ -14,6 +14,8 @@ Making your way through this document is easy!
 3. Choose your host machine (This is the machine you will be using throughout the process)
 4. Follow your custom set of steps
 
+#### Step 1: Read about both installation methods
+
 ## SD Card Method
 The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
 
@@ -28,7 +30,7 @@ See [Install Debian Using Fastboot]() to use this method.
 
 ***
 
-#### Step 1: Choose your Method
+#### Step 2: Choose your Method
 
 **Choose your Installation Method:**
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
