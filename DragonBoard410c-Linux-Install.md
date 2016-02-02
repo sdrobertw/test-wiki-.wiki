@@ -88,7 +88,7 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
     $ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
 
 > YY is release number
-XXX is the device name (Click [here]() for instructions on how to find microSD card device name)
+XXX is the device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
 
 
 ## Mac OSX Host
