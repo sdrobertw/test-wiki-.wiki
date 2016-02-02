@@ -189,11 +189,14 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 **Step 2**: Run the following command
 
 Code:
-    
-    $ df -aTh
+
+```shell    
+$ df -aTh
+```
 
 Sample print out:
-    
+ 
+```shell   
     linaro-alip@linaro:~>$ df -aTh               
     rootfs           rootfs                  20G     19G  131M  100% /
     devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
@@ -204,30 +207,37 @@ Sample print out:
     debugfs          debugfs                   0       0     0     - /sys/kernel/debug
     /dev/sda14       ext4                   384G     72G  311G   19% /home
     linaro-alip@linaro:~>$
+```
 
 **Step 3**: Insert SD card and run command again
 
 Code:
-    
-    $ df -aTh
+
+```shell    
+$ df -aTh
+```
 
 Sample print out:
-    
-    linaro-alip@linaro:~>$ df -aTh               
-    rootfs           rootfs                  20G     19G  131M  100% /
-    devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
-    /dev/sda13       ext4                    20G     19G  131M  100% /
-    sysfs            sysfs                     0       0     0     - /sys
-    tmpfs            tmpfs                  1,9G       0  1,9G    0% /sys/fs/cgroup
-    securityfs       securityfs                0       0     0     - /sys/kernel/security
-    debugfs          debugfs                   0       0     0     - /sys/kernel/debug
-    /dev/sda14       ext4                   384G     72G  311G   19% /home
-    /dev/sdb1        ext4                     8G      0M    8G    -  /media/storage
-    linaro-alip@linaro:~>$
+   
+```shell 
+linaro-alip@linaro:~>$ df -aTh               
+rootfs           rootfs                  20G     19G  131M  100% /
+devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
+/dev/sda13       ext4                    20G     19G  131M  100% /
+sysfs            sysfs                     0       0     0     - /sys
+tmpfs            tmpfs                  1,9G       0  1,9G    0% /sys/fs/cgroup
+securityfs       securityfs                0       0     0     - /sys/kernel/security
+debugfs          debugfs                   0       0     0     - /sys/kernel/debug
+/dev/sda14       ext4                   384G     72G  311G   19% /home
+/dev/sdb1        ext4                     8G      0M    8G    -  /media/storage
+linaro-alip@linaro:~>$
+```
 
 Notice our sample print out is now detecting a new device at `/dev/sbd1`:
 
-       /dev/sdb1        ext4                     8G       -    8G    -  /media/storage
+```shell
+/dev/sdb1        ext4                     8G       -    8G    -  /media/storage
+```
 
 It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type ext4, 8G device with 8G free space. Our host PC as assigned it a device name of `sdb1`.
 Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.
