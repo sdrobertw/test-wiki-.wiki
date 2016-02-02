@@ -27,8 +27,8 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**]()
-  - [Overview]()
-  - [Linux Host]()
+  - [Overview](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#overview)
+  - [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux/_edit#linux-host)
     - [Getting Started]()
     - [Installing Image using an SD Card Image]()
     - [Flashing SD Card Image to DragonBoard™ 410c]()
