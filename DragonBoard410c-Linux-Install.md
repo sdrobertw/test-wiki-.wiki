@@ -304,7 +304,6 @@ It's time to continue with the flashing process.
 
 [Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
 
-
 ## or 
 
 **Warning:** Executing the sync flag command as outlined above is very
@@ -327,3 +326,5 @@ following sequence:
 ```
 6. There will be a new device in the list, this will be your SD Card
    identity (XXX).  It also has a size parameter that should match the size of the SD Card.
+
+[Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
