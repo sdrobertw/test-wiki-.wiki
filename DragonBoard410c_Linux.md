@@ -27,20 +27,15 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**]()
+  - [Overview]()
+  - [Linux Host]()
+  - [Mac OSX Host]()
+  - [Windows Host]()
 - [**Install Debian Using Fastboot**]()
   - [Overview]()
   - [Linux Host]()
-    - [Getting Started]()
-    - [Flash the bootloader into on-board eMMC]()
-    - [Flash the Linaro/Debian release]()
   - [Mac OSX Host]()
-    - [Getting Started]()
-    - [Flash the bootloader into on-board eMMC]()
-    - [Flash the Linaro/Debian release]()
   - [Windows Host]()
-    - [Getting Started]()
-    - [Flash the bootloader into on-board eMMC]()
-    - [Flash the Linaro/Debian release]()
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
