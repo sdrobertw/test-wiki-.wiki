@@ -9,10 +9,10 @@ There are two primary ways to install software onto the DragonBoard™ 410c:
 
 Making your way through this document is easy!
 
-**1.** Read about both installation methods
-**2.** Choose your method
-**3.** Choose your host machine (This is the machine you will be using throughout the process)
-**4.** Follow your custom set of steps
+1. Read about both installation methods
+2. Choose your method
+3. Choose your host machine (This is the machine you will be using throughout the process)
+4. Follow your custom set of steps
 
 ***
 
@@ -35,13 +35,10 @@ See [Install Debian Using Fastboot]() to use this method.
 #### Step 2: Choose your Method
 
 **Choose your Installation Method:**
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-sd-card)
 - [**Install Debian Using Fastboot**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-fastboot)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
 
 # Install Debian using SD Card
