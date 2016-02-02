@@ -60,17 +60,21 @@ See [Install Debian Using Fastboot]() to use this method.
 
 ## Overview
 
-This section provides information for users who intend on using the _pre-built Debian SD card image_ for OS installation on the DragonBoard™ 410c. This installation method targets users/developers who would like to:
+This section provides information for users who intend on using the _pre-built Debian SD card image_ for OS installation on the DragonBoard™ 410c. 
+
+**The SD card installation method targets users/developers who would like to:**
 
 - Gain familiarity with the DragonBoard™ 410c.
 - Extend Debian installation by adding new packages or applications. 
 - Use the DragonBoard™ 410c as an end product; lightweight desktop, etc.
 - Extend functionality by adding personal code. Intended download of many iterative experimental versions of self-compiled OS’s. it is recommended to go directly to the Install Debian Using Fastboot section of this document.
 
-This SD card image includes a flashing program (also referred to as "Flashing Tool”) that will be executed from the DragonBoard™ 410c (also referred to as “the DB410c”). The following materials are required to execute this method:
+This SD card image includes a flashing program (also referred to as "Flashing Tool”) that will be executed from the DragonBoard™ 410c (also referred to as “the DB410c”). 
 
-- MicroSD card(15mm x 11mm) with SD card(32mm x 24mm) adaptor, 8GB storage or greater.
-- Host PC (Linux, Mac OSX, or Windows). **Must have SD card slot**.
+**The following materials are required to execute this method:**
+
+- <a href="https://en.wikipedia.org/wiki/File:SD_Cards.svg" target="_blank">**MicroSD card**</a> with SD card adaptor, 8GB storage or greater.
+- **Host PC** (Linux, Mac OSX, or Windows). **Host PC must have SD card slot or adaptor**.
 
 The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
 
