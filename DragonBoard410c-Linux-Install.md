@@ -129,21 +129,20 @@ keys may also be used during the command initiation sequences.
 When the board powers up, it will boot into an installer similar to the
 figure below:
 
-![](https://github.com/96boards/documentation/blob/master/dragonboard410c/images/image00.jpg)
+![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
 
 - Select the image to install and then click on “Install” (or type
   “i”) and the OS will be installed into the eMMC memory on the
-  DB410c.
+  DragonBoard™ 410c.
 
 After installation completes, a “Flashing has completed and OS has
 installed successfully....” message will appear on the HDMI monitor
-connected to the DB410c.
+connected to the DragonBoard™ 410c.
 
 - Remove the SD Card and click “OK” as instructed, and the DB410c will
   reboot into the newly installed OS
 
-Upon completion of the above, the user will now see either an Android or
-an Debian Desktop, depending upon which one was installed.
+Upon completion of the above, the user will now see a Debian Desktop (Login screen)
 
 Congratulations! You are now booting your newly installed OS directly
 from eMMC on the DragonBoard™ 410c!
