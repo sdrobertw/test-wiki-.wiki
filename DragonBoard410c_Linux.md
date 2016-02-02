@@ -58,7 +58,7 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
 
-** Overview
+## Overview
 
 This section provides information about the installation of pre-built Android or Debian SD card images onto the DragonBoard™ 410c. This installation method targets the following user/developer use-cases:
 
