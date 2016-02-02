@@ -182,7 +182,7 @@ The Flashing Tool will execute from the DragonBoard™ 410c and provide a very s
 Once the SD card image is written to a microSD card on your host PC, you simply need to insert the microSD card in the microSD Card slot on the DragonBoard ™ 410c, setup the board to boot from SD (instead of eMMC), and boot it by turning on the power. The following three sections walk a developer through this process.
 
 
-## Instructions on how to find microSD card devices name (XXX)
+## Instructions on how to find microSD card devices name in Linux (XXX)
 
 **Step 1**: Access command prompt (make sure SD card is **NOT** inserted into host PC)
 
@@ -222,5 +222,9 @@ Sample print out:
     securityfs       securityfs                0       0     0     - /sys/kernel/security
     debugfs          debugfs                   0       0     0     - /sys/kernel/debug
     /dev/sda14       ext4                   384G     72G  311G   19% /home
-    **/dev/sdb1        ext4                     8G      0M    8G    -  /media/storage**
+    /dev/sdb1        ext4                     8G      0M    8G    -  /media/storage**
     linaro-alip@linaro:~>$
+
+Notice our sample print out is now detecting a new device at `/dev/sbd1`. We have found our device name and are now ready to continue the flashing process.
+
+Click here to go back 
