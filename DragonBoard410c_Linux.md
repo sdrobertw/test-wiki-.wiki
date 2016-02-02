@@ -57,3 +57,17 @@ See [Install Debian Using Fastboot]() to use this method.
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
+
+** Overview
+
+This section provides information about the installation of pre-built Android or Debian SD card images onto the DragonBoard™ 410c. This installation method targets the following user/developer use-cases:
+
+Just getting familiar with the DragonBoard™ 410c
+A user that wants to extend the Debian or Android installation by adding new packages or applications. This user is using the DragonBoard™ 410c as an end product, like a lightweight desktop, etc.
+For a user / developer that plans to be extending the functionality through adding his or her own code and will be downloading many iterative experimental versions of self-compiled OS’s, it is recommended to go directly to the Install Android or Debian Using Fastboot section of this document.
+
+This SD card image includes a flashing program (herein referred to as ”FT” for “Flashing Tool”) that will be executed from the DragonBoard™ 410c (herein referred to interchangeably with “the DB410c”), and doesn't require any specific equipment on the developers Linux-based development system (herein referred to as the “host PC”).
+
+The FT will execute from the DB410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Android or Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
+
+Once the SD card image is written to a microSD card on your host PC, you simply need to insert the microSD card in the microSD Card slot on the DragonBoard ™ 410c, setup the board to boot from SD (instead of eMMC), and boot it by turning on the power. The following three sections walk a developer through this process.
