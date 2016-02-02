@@ -46,9 +46,9 @@ See [Install Debian Using Fastboot]() to use this method.
 
 #### Step 3: Choose your Host Machine
 
-- [Linux Host]()
-- [Mac OSX Host]()
-- [Windows Host]()
+- [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host)
+- [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host)
+- [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host)
 
 ***
 
@@ -94,9 +94,9 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
 #### Step 3: Choose your Host Machine
 
-- [Linux Host]()
-- [Mac OSX Host]()
-- [Windows Host]()
+- [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host-1)
+- [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
+- [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
 
 ##Linux Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
