@@ -27,19 +27,6 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**]()
-  - [Overview](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#overview)
-  - [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#linux-host)
-    - [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#getting-started)
-    - [Installing Image using an SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#installing-image-using-an-sd-card)
-    - [Flashing SD Card Image to DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#flashing-sd-card-image-to-dragonboard--410cback-to-table-of-contents)
-  - [Mac OSX Host]()
-    - [Getting Started]()
-    - [Installing Image using an SD Card]()
-    - [Flashing SD Card Image to the DragonBoard™ 410c]()
-  - [Windows Host]()
-    - [Getting Started]()
-    - [Installing Image using an SD Card]()
-    - [Flashing SD Card Image to the DragonBoard™ 410c]()
 - [**Install Debian Using Fastboot**]()
   - [Overview]()
   - [Linux Host]()
@@ -59,6 +46,11 @@ See [Install Debian Using Fastboot]() to use this method.
 ***
 
 # Install Debian using SD Card
+
+- [Overview](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#overview)
+- [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#linux-host)
+- [Mac OSX Host]()
+- [Windows Host]()
 
 ## Overview
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
@@ -87,6 +79,10 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 ## Linux Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
 
+- [Getting Started]()
+- [Installing Image using an SD Card]()
+- [Flashing SD Card Image to the DragonBoard™ 410c]()
+
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
 
 ### Getting Started
@@ -107,3 +103,17 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 ### Installing Image using an SD Card
 
 ### Flashing SD Card Image to DragonBoard ™ 410c
+
+## Mac OSX Host
+[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
+
+- [Getting Started]()
+- [Installing Image using an SD Card]()
+- [Flashing SD Card Image to the DragonBoard™ 410c]()
+
+## Windows Host
+[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
+
+- [Getting Started]()
+- [Installing Image using an SD Card]()
+- [Flashing SD Card Image to the DragonBoard™ 410c]()
