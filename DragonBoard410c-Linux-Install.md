@@ -168,6 +168,7 @@ This section is intended for users who would like to use the SD Card Method for 
 - [Installing Image using an SD Card]()
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
+***
 
 # Install Debian Using Fastboot
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
@@ -178,6 +179,10 @@ This section is intended for users who would like to use the SD Card Method for 
 - [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
 - [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
 
+
+***
+
+
 ##Linux Host
 
 - [Getting Started]()
@@ -185,6 +190,34 @@ This section is intended for users who would like to use the SD Card Method for 
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
 ### Getting Started
+
+This section will explain the fastboot method for installation of the Linux images onto
+the DragonBoard™ 410c.  
+
+**This is for advanced users that plan to be flashing many versions of the OS into the DragonBoard™ 410c.**
+
+**Prerequisites:**
+
+**Before we can start flashing the appropriate files onto you DragonBoard™ 410c**:
+
+- You will need to acquire the appropriate tools.**
+- You will need to know how to boot the DragonBoard™ 410c up into fastboot mode. 
+
+**Since the bootloader on this board supports fastboot. The developer should only have to focus on getting fastboot installed on his/her host PC.**
+
+The following steps will walk you through the download and installation of Fastboot onto your host MAC OS X machine:
+
+**Step 1: Download latest version of the adb-fastboot-install file <a href="https://code.google.com/archive/p/adb-fastboot-install/downloads" target="_blank">here</a>
+
+**CONTINUE INSTRUCTIONS FOR INSTALLATION OF FASTBOOT AND ADB HERE***
+
+>Note: if you are experiencing trouble bringing your DragonBoard™ 410c into fastboot mode, the original boot loader could be corrupted. In this case you will need to fix this by following one of the two procedures found below:
+
+  - [Create / Install a Rescue Image]()
+  - [Installing Image using an SD Card Image]()
+
+Once you have rescued your DragonBoard™ 410c please return here to continue the fastboot method of flashing your DragonBoard™ 410c with Linux.
+
 
 ### Flash Bootloader into on-board eMMC
 
