@@ -203,5 +203,24 @@ Sample print out:
     securityfs       securityfs                0       0     0     - /sys/kernel/security
     debugfs          debugfs                   0       0     0     - /sys/kernel/debug
     /dev/sda14       ext4                   384G     72G  311G   19% /home
-    /dev/sdb1        ext4                   917G    200M  916G    1% /media/HDDRIVE2GO
+    linaro-alip@linaro:~>$
+
+**Step 3**: Insert SD card and run command again
+
+Code:
+    
+    $ df -aTh
+
+Sample print out:
+    
+    linaro-alip@linaro:~>$ df -aTh               
+    rootfs           rootfs                  20G     19G  131M  100% /
+    devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
+    /dev/sda13       ext4                    20G     19G  131M  100% /
+    sysfs            sysfs                     0       0     0     - /sys
+    tmpfs            tmpfs                  1,9G       0  1,9G    0% /sys/fs/cgroup
+    securityfs       securityfs                0       0     0     - /sys/kernel/security
+    debugfs          debugfs                   0       0     0     - /sys/kernel/debug
+    /dev/sda14       ext4                   384G     72G  311G   19% /home
+    **/dev/sdb1        ext4                     8G      0M    8G    -  /media/storage**
     linaro-alip@linaro:~>$
