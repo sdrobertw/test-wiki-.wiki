@@ -144,8 +144,8 @@ connected to the DragonBoard™ 410c.
 
 Upon completion of the above, the user will now see a Debian Desktop (Login screen)
 
-Congratulations! You are now booting your newly installed OS directly
-from eMMC on the DragonBoard™ 410c!
+**Congratulations! You are now booting your newly installed OS directly
+from eMMC on the DragonBoard™ 410c!**
 
 
 ***
