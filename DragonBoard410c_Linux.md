@@ -26,7 +26,7 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Install Debian using SD Card]()
+- [**Install Debian using SD Card**]()
   - [Overview]()
   - [Linux]()
     - [Getting Started]()
@@ -40,7 +40,7 @@ See [Install Debian Using Fastboot]() to use this method.
     - [Getting Started]()
     - [Installing Image using an SD Card Image]()
     - [Flashing the SD Card Image to the DB410c]()
-- [Install Debian Using Fastboot]()
+- [**Install Debian Using Fastboot**]()
   - [Overview]()
   - [Linux]()
     - [Getting Started]()
