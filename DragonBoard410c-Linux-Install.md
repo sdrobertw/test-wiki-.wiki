@@ -200,7 +200,7 @@ the DragonBoard™ 410c.
 
 **Before we can start flashing the appropriate files onto you DragonBoard™ 410c**:
 
-- You will need to acquire the appropriate tools.**
+- You will need to acquire the appropriate tools (ADB and Fastboot).
 - You will need to know how to boot the DragonBoard™ 410c up into fastboot mode. 
 
 **Since the bootloader on this board supports fastboot. The developer should only have to focus on getting fastboot installed on his/her host PC.**
@@ -208,6 +208,9 @@ the DragonBoard™ 410c.
 The following steps will walk you through the download and installation of Fastboot onto your host MAC OS X machine:
 
 **Step 1: Download latest version of the adb-fastboot-install file <a href="https://code.google.com/archive/p/adb-fastboot-install/downloads" target="_blank">here</a>
+
+Clicking the link above will download the appropriate file into your "Downloads" folder.
+
 
 **CONTINUE INSTRUCTIONS FOR INSTALLATION OF FASTBOOT AND ADB HERE***
 
