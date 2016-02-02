@@ -28,7 +28,7 @@ See [Install Debian Using Fastboot]() to use this method.
 
 ***
 
-#### Table of Contents
+#### Step 1: Choose your Method
 
 **Choose your Installation Method:**
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
