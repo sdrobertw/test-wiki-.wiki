@@ -3,6 +3,8 @@
 
 This Users Guide provides a general overview for getting started with Linux installations on the [DragonBoard™ 410c](https://www.96boards.org/products/ce/dragonboard410c/). 
 
+<font color="green"> Some green text </font>
+
 There are two primary ways to install software onto the DragonBoard™ 410c:
 - SD Card
 - Fastboot
