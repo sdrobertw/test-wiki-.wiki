@@ -85,7 +85,7 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 ## Linux Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
 
-This section is intended for users who would like to use the SD Card Method with their Linux host machine.
+This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
 
 ### Getting Started
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
