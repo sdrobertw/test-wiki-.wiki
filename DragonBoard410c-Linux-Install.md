@@ -21,7 +21,7 @@ Making your way through this document is easy!
 ## SD Card Method
 The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
 
-Skip to the [Install Debian Using SD Card]() section to use this method.   
+Skip to the [Install Debian Using SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-sd-card) section to use this method.   
 
 ## Fastboot Method
 Fastboot is supported by the board and can be used for installs.  This is for advanced users who are most likely modifying/customizing source code and will need to download such updates to the board for test/execution. When installing Debian using Fastboot, you will have the option to install either the Developer(console-only) image, or the LXDE(Desktop) image.  
