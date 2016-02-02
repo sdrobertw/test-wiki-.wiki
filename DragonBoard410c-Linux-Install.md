@@ -69,7 +69,7 @@ This section builds the SD Card image for the DragonBoard™ 410c. The steps in 
 - Insert microSD card into host machine. 
 - Erase all data from microSD card.
 
-**Step 2**: [Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
+**Step 2**: [Download Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
 
 **Step 3**: Unzip the downloaded install file
 
