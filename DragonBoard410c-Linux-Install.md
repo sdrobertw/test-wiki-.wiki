@@ -82,10 +82,12 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
 **From the command prompt on the host PC, enter the following sequence of commands:**
 
-    # cd to the directory the install file was extracted to
-    $ cd <extraction directory>
+```shell
+# cd to the directory the install file was extracted to
+$ cd <extraction directory>
 
-    $ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+$ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+```
 
 > YY is release number
 XXX is the device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
