@@ -28,7 +28,7 @@ Fastboot is supported by the board and can be used for installs.  This is for ad
 
 > **Note:** When installing Debian using the SD Card method, LXDE(Desktop) install is currently the only option,  Fastboot is the only way to attain a Console-only Debian install.
 
-Skip to the [Install Debian Using Fastboot]() to use this method.
+Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-fastboot) to use this method.
 
 ***
 
