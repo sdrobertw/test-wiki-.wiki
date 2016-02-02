@@ -28,29 +28,29 @@ See [Install Debian Using Fastboot]() to use this method.
 
 - [**Install Debian using SD Card**]()
   - [Overview]()
-  - [Linux]()
+  - [Linux Host]()
     - [Getting Started]()
     - [Installing Image using an SD Card Image]()
     - [Flashing SD Card Image to DragonBoard™ 410c]()
-  - [Mac OSX]()
+  - [Mac OSX Host]()
     - [Getting Started]()
     - [Installing Image using an SD Card Image]()
     - [Flashing SD Card Image to the DragonBoard™ 410c]()
-  - [Windows]()
+  - [Windows Host]()
     - [Getting Started]()
     - [Installing Image using an SD Card Image]()
     - [Flashing SD Card Image to the DragonBoard™ 410c]()
 - [**Install Debian Using Fastboot**]()
   - [Overview]()
-  - [Linux]()
+  - [Linux Host]()
     - [Getting Started]()
     - [Flash the bootloader into on-board eMMC]()
     - [Flash the Linaro/Debian release]()
-  - [Mac OSX]()
+  - [Mac OSX Host]()
     - [Getting Started]()
     - [Flash the bootloader into on-board eMMC]()
     - [Flash the Linaro/Debian release]()
-  - [Windows]()
+  - [Windows Host]()
     - [Getting Started]()
     - [Flash the bootloader into on-board eMMC]()
     - [Flash the Linaro/Debian release]()
@@ -79,3 +79,7 @@ This SD card image includes a flashing program (also referred to as "Flashing To
 The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
 
 Once the SD card image is written to a microSD card on your host PC, you simply need to insert the microSD card in the microSD Card slot on the DragonBoard ™ 410c, setup the board to boot from SD (instead of eMMC), and boot it by turning on the power. The following three sections walk a developer through this process.
+
+***
+
+##Linux Host
