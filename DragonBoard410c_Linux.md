@@ -23,19 +23,12 @@ See [Install Debian Using Fastboot]() to use this method.
 
 #### Table of Contents
 
+**Choose your Installation Method:**
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [**Install Debian using SD Card**]()
-  - [Overview]()
-  - [Linux Host]()
-  - [Mac OSX Host]()
-  - [Windows Host]()
 - [**Install Debian Using Fastboot**]()
-  - [Overview]()
-  - [Linux Host]()
-  - [Mac OSX Host]()
-  - [Windows Host]()
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
@@ -91,13 +84,7 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
 **Step 2**: Download Debian Image
 
-- [Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
-- 
-
-
-### Installing Image using an SD Card
-
-### Flashing SD Card Image to DragonBoard ™ 410c
+[Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) 
 
 ## Mac OSX Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
