@@ -1,16 +1,24 @@
 <ul class="clearfix">
     <li><a href="#">Home</a></li>
     <li>
-        <a href="#">Movies <span class="arrow">&#9660;</span></a>
+        <a href="#">96Boards <span class="arrow">&#9660;</span></a>
  
         <ul class="sub-menu">
-            <li><a href="#">In Cinemas Now</a></li>
-            <li><a href="#">Coming Soon</a></li>
-            <li><a href="#">On DVD/Blu-ray</a></li>
-            <li><a href="#">Showtimes &amp; Tickets</a></li>
+            <li><a href="#">DragonBoard 410c</a></li>
+            <li><a href="#">HiKey (LeMaker)</a></li>
+            <li><a href="#">HiKey (CircuitCo)</a></li>
+            <li><a href="#">Coming Soon...</a></li>
         </ul>
     </li>
-    <li><a href="#">T.V. Shows</a></li>
+    <li><a href="#">Reference Platform</a></li>
+    <li>
+        <a href="#">96Boards <span class="arrow">&#9660;</span></a>
+ 
+        <ul class="sub-menu">
+            <li><a href="#">Enterprise Edition</a></li>
+            <li><a href="#">Consumer Edition</a></li>
+        </ul>
+    </li>
     <li class="current-item"><a href="#">Photos</a></li>
     <li><a href="#">Site Help</a></li>
 </ul>
