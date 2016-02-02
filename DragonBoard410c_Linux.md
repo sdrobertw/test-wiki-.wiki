@@ -73,7 +73,7 @@ This SD card image includes a flashing program (also referred to as "Flashing To
 
 **The following materials are required to execute this method:**
 
-- <a href="https://en.wikipedia.org/wiki/File:SD_Cards.svg" target="_blank">**MicroSD card**</a> with SD card adaptor, 8GB storage or greater.
+- <a href="https://en.wikipedia.org/wiki/Secure_Digital" target="_blank">**MicroSD card**</a> with SD card adaptor, 8GB storage or greater.
 - **Host PC** (Linux, Mac OSX, or Windows). **Host PC must have SD card slot or adaptor**.
 
 The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
