@@ -72,17 +72,15 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
 **Step 2**: Download Debian Image
 
-[Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) 
+[Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
 
 ## Mac OSX Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
 ## Windows Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
@@ -99,7 +97,6 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 - [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
 
 ##Linux Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
@@ -112,7 +109,6 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 ### Flash Linaro/Debian Release
 
 ## Mac OSX Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
@@ -125,7 +121,6 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 ### Flash Linaro/Debian Release
 
 ## Windows Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
