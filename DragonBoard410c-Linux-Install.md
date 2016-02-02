@@ -87,9 +87,7 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
     $ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
 
-Where:
-
-YY is release number
+> YY is release number
 XXX is the device name (Click [here]() for instructions on how to find microSD card device name)
 
 
@@ -222,9 +220,16 @@ Sample print out:
     securityfs       securityfs                0       0     0     - /sys/kernel/security
     debugfs          debugfs                   0       0     0     - /sys/kernel/debug
     /dev/sda14       ext4                   384G     72G  311G   19% /home
-    /dev/sdb1        ext4                     8G      0M    8G    -  /media/storage**
+    /dev/sdb1        ext4                     8G      0M    8G    -  /media/storage
     linaro-alip@linaro:~>$
 
-Notice our sample print out is now detecting a new device at `/dev/sbd1`. We have found our device name and are now ready to continue the flashing process.
+Notice our sample print out is now detecting a new device at `/dev/sbd1`:
 
-Click here to go back 
+       /dev/sdb1        ext4                     8G       -    8G    -  /media/storage
+
+It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type ext4, 8G device with 8G free space. Our host PC as assigned it a device name of `sdb1`.
+Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.
+
+It's time to continue with the flashing process.
+
+[Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
