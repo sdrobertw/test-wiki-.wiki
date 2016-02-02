@@ -30,15 +30,15 @@ See [Install Debian Using Fastboot]() to use this method.
   - [Overview](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#overview)
   - [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#linux-host)
     - [Getting Started]()
-    - [Installing Image using an SD Card Image]()
+    - [Installing Image using an SD Card]()
     - [Flashing SD Card Image to DragonBoard™ 410c]()
   - [Mac OSX Host]()
     - [Getting Started]()
-    - [Installing Image using an SD Card Image]()
+    - [Installing Image using an SD Card]()
     - [Flashing SD Card Image to the DragonBoard™ 410c]()
   - [Windows Host]()
     - [Getting Started]()
-    - [Installing Image using an SD Card Image]()
+    - [Installing Image using an SD Card]()
     - [Flashing SD Card Image to the DragonBoard™ 410c]()
 - [**Install Debian Using Fastboot**]()
   - [Overview]()
@@ -67,8 +67,7 @@ This section provides information for users who intend on using the _pre-built D
 
 - Gain familiarity with the DragonBoard™ 410c.
 - Extend Debian installation by adding new packages or applications. 
-- Use the DragonBoard™ 410c as an end product; lightweight desktop, etc.
-- Extend functionality by adding personal code. Intended download of many iterative experimental versions of self-compiled OS’s. it is recommended to go directly to the Install Debian Using Fastboot section of this document.
+- Use the DragonBoard™ 410c as an end product such as a lightweight desktop.
 
 This SD card image includes a flashing program (also referred to as "Flashing Tool”) that will be executed from the DragonBoard™ 410c (also referred to as “the DB410c”). 
 
@@ -85,3 +84,9 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 
 ##Linux Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
+
+### Getting Started
+
+### Installing Image using an SD Card
+
+### Flashing SD Card Image to DragonBoard ™ 410c
