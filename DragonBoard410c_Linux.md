@@ -58,6 +58,8 @@ See [Install Debian Using Fastboot]() to use this method.
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 ***
 
+# Install Debian using SD Card
+
 ## Overview
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
 
@@ -73,7 +75,7 @@ This SD card image includes a flashing program (also referred to as "Flashing To
 
 **The following materials are required to execute this method:**
 
-- <a href="https://en.wikipedia.org/wiki/Secure_Digital" target="_blank">**MicroSD card**</a> with SD card adaptor, 8GB storage or greater.
+- <a href="https://en.wikipedia.org/wiki/Secure_Digital" target="_blank">**MicroSD card**</a> with SD card adaptor, 4GB storage or greater.
 - **Host PC** (Linux, Mac OSX, or Windows). **Host PC must have SD card slot or adaptor**.
 
 The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
@@ -88,13 +90,20 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
 
 ### Getting Started
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
+
+This section builds the SD Card image for the DragonBoard ™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Linux development host.
+
+**Step 1**: Prepare MicroSD card
+
+- Insert microSD card into host machine. 
+- Erase all data from microSD card.
+
+**Step 2**: Download Debian Image
+
+- [Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
+- 
 
 
 ### Installing Image using an SD Card
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
-
 
 ### Flashing SD Card Image to DragonBoard ™ 410c
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
-
