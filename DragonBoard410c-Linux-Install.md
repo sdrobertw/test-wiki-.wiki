@@ -53,7 +53,6 @@ See [Install Debian Using Fastboot]() to use this method.
 ***
 
 ## Linux Host
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
 
 - [Getting Started]()
 - [Installing Image using an SD Card]()
@@ -63,7 +62,7 @@ This section is intended for users who would like to use the SD Card Method for 
 
 ### Getting Started
 
-This section builds the SD Card image for the DragonBoard ™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Linux development host.
+This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Linux development host.
 
 **Step 1**: Prepare MicroSD card
 
@@ -76,7 +75,11 @@ This section builds the SD Card image for the DragonBoard ™ 410c. The steps in
 
 > Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives.
 
-**Step 4**: Write SD image onto an SD card
+Your SD card and install file should be ready! In the next section we will flash your install file onto your SD card.
+
+### Installing Image using an SD Card
+
+**Write SD image onto an SD card**
 
 > Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
 
@@ -89,8 +92,16 @@ $ cd <extraction directory>
 $ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
 ```
 
-> YY is release number
-XXX is the device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
+**Warning:** Executing the sync flag command as outlined above is very
+important! Do not skip this step!
+
+**Warning:** Be very careful not to overwrite your hard drive! In most
+cases, XXX will be mmcblk0 or sdb.
+
+> **YY** is Debian release number of downloaded file
+**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
+
+**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
 
 
 ## Mac OSX Host
@@ -245,3 +256,27 @@ Your device name can vary, this is why you should check your list of devices bef
 It's time to continue with the flashing process.
 
 [Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
+
+
+## or 
+
+**Warning:** Executing the sync flag command as outlined above is very
+important! Do not skip this step!
+
+**Warning:** Be very careful not to overwrite your hard drive! In most
+cases, XXX will be mmcblk0 or sdb. This can be found by using the
+following sequence:
+
+1. Make sure the SD Card is not in the host PC
+2. From the host PC terminal command line, run the following command:
+```shell
+   lsblk
+```
+3. Note the listed blocks such as sda, sdb, etc.
+4. Insert the SD Card into the host PC
+5. From the host PC terminal command line, run the following command:
+```shell
+   lsblk
+```
+6. There will be a new device in the list, this will be your SD Card
+   identity (XXX).  It also has a size parameter that should match the size of the SD Card.
