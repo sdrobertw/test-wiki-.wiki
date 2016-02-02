@@ -82,11 +82,16 @@ Once the SD card image is written to a microSD card on your host PC, you simply 
 
 ***
 
-##Linux Host
+## Linux Host
 [Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
 
+
 ### Getting Started
+[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
+
 
 ### Installing Image using an SD Card
+[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
 
-### Flashing SD Card Image to DragonBoard ™ 410c
+
+### Flashing SD Card Image to DragonBoard ™ 410c[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c_Linux#table-of-contents)
