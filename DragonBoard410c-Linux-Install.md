@@ -152,9 +152,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Mac OSX Host
 
-- [Getting Started]()
-- [Install Image onto SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-1)
+- [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
+- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Mac OS X host machine.
 
