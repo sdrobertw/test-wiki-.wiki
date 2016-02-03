@@ -178,20 +178,21 @@ Your SD card and install file should be ready! In the next section we will flash
 
 > Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
 
-**From the command prompt on the host PC, enter the following sequence of commands:**
+**From the terminal on the Mac OS X host machine(press command+space and type in "terminal" to access terminal), enter the following sequence of commands:**
 
 ```shell
 # cd to the directory the install file was extracted to
 $ cd <extraction directory>
 
-$ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+$ sudo dd if=db410c_sd_install_debian-YY.img of=/dev/XXX bs=4m
+$ sudo sync
 ```
 
-**Warning:** Executing the sync flag command as outlined above is very
+**NOTE:** Executing the sync flag command as outlined above is very
 important! Do not skip this step!
 
 **Warning:** Be very careful not to overwrite your hard drive! In most
-cases, XXX will be mmcblk0 or sdb.
+cases, XXX will be disk1, disk2, etc...
 
 > **YY** is Debian release number of downloaded file
 **XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
@@ -452,3 +453,12 @@ following sequence:
    identity (XXX).  It also has a size parameter that should match the size of the SD Card.
 
 [Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
+
+
+## Instructions on how to find microSD card devices name in Mac OS X (XXX)
+
+**Step 1**: Access Terminal (make sure SD card is **NOT** inserted into host PC)
+
+**Step 2**: Run the following command
+
+Code:
