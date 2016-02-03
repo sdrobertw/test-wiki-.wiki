@@ -249,10 +249,39 @@ from eMMC on the DragonBoard™ 410c!**
 ## Windows Host
 
 - [Getting Started]()
-- [Installing Image using an SD Card]()
+- [Install Image using SD Card]()
 - [Flashing SD Card Image to the DragonBoard™ 410c]()
 
+This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
+
+### Getting Started
+
+This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Windows development host.
+
+**Step 1**: Prepare MicroSD card
+
+Make sure you have backed up all valuable data from SD card. Everything on SD card prior to installing image will be lost by the end of this procedure.
+
+**Step 2**: [Download Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip)
+
+**Step 3**: Unzip the downloaded install file
+
+> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives. **In most cases MAC OS X will unzip file on its on and leave it in your Downloads folder**.
+
+**Step 4**: Download the [Win32DiskImager tool](http://sourceforge.net/projects/win32diskimager/)
+
+Your SD card, install file, and necessary tools(Win32DiskImager tool) should be ready! In the next section we will flash your install file onto your SD card.
+
+
+## Install Image using SD Card
+
+1. Open the tool, and click the folder icon to select the appropriate img (This is why you need to remember the location of your extracted image.)
+
+![Win32DiskImager tool folder to img](http://i.imgur.com/cqk6LhL.png)
+
+
 ***
+
 
 # Install Debian Using Fastboot
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
