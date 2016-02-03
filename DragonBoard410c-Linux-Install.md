@@ -195,7 +195,7 @@ important! Do not skip this step!
 cases, XXX will be disk1, disk2, etc...
 
 > **YY** is Debian release number of downloaded file
-**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-linux-xxx))
+**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-mac-os-x-xxx))
 
 **Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
 
