@@ -248,9 +248,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Windows Host
 
-- [Getting Started]()
-- [Install Image using SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-2)
+- [Install Image using SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-using-sd-card)
+- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
 
@@ -283,7 +283,7 @@ Your SD card, install file, and necessary tools(Win32DiskImager tool) should be 
 
 3. Be sure you have the correct device selected and click "write." **There may be a warning about corrupting the device. Click "Yes" to proceed.**
 
-**Upon completion you should see the following pop-up:
+**Upon completion you should see the following pop-up:**
 
 ![Successful Write to microSD](http://i.imgur.com/HzYujlw.png)
 
