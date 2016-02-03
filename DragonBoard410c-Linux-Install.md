@@ -275,9 +275,61 @@ Your SD card, install file, and necessary tools(Win32DiskImager tool) should be 
 
 ## Install Image using SD Card
 
-1. Open the tool, and click the folder icon to select the appropriate img (This is why you need to remember the location of your extracted image.)
+1. Open the tool, and click the folder icon (top right). Find your way to the appropriate img (This is why you need to remember the location of your extracted image.)
 
 ![Win32DiskImager tool folder to img](http://i.imgur.com/cqk6LhL.png)
+
+2. Insert your microSD card (through a USB SD card-reader, if necessary).
+
+3. Be sure you have the correct device selected and click "write." **There may be a warning about corrupting the device. Click "Yes" to proceed.**
+
+**Upon completion you should see the following pop-up:
+
+![Successful Write to microSD](http://i.imgur.com/HzYujlw.png)
+
+**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
+
+### Flashing SD Card Image to the DragonBoard™ 410c
+
+Once the image is written on the SD Card per the previous section,
+perform the following steps to flash the image into the eMMC memory on
+the DragonBoard™ 410c:
+
+- Make sure DragonBoard™ 410c is unplugged
+- Insert the microSD card into the DragonBoard™ 410c
+- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
+- Plug a USB keyboard and/or mouse into either of the two USB
+  connectors on the DragonBoard™ 410c
+  
+>Note: If no mouse is used, the keys in the parenthesis on the
+installer screen can be used to initiate install commands. For
+example “Install(i)” would be the “i” key on the keyboard. Arrow
+keys may also be used during the command initiation sequences.
+
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
+  on the monitor
+- Connect the power cable to the DragonBoard™ 410c
+
+When the board powers up, it will boot into an installer similar to the
+figure below:
+
+![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
+
+- Select the image to install and then click on “Install” (or type
+  “i”) and the OS will be installed into the eMMC memory on the
+  DragonBoard™ 410c.
+
+After installation completes, a “Flashing has completed and OS has
+installed successfully....” message will appear on the HDMI monitor
+connected to the DragonBoard™ 410c.
+
+- Remove the SD Card and click “OK” as instructed, and the DB410c will
+  reboot into the newly installed OS
+
+Upon completion of the above, the user will now see a Debian Desktop (Login screen)
+
+**Congratulations! You are now booting your newly installed OS directly
+from eMMC on the DragonBoard™ 410c!**
 
 
 ***
