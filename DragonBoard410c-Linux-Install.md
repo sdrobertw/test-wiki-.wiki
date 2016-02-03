@@ -528,4 +528,4 @@ It is important to notice and compare the characteristics of the device to what 
 
 It's time to continue with the flashing process.
 
-[Click here to go back]()
+[Click here to go back](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
