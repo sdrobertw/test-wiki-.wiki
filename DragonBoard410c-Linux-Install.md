@@ -422,7 +422,7 @@ Notice our sample print out is now detecting a new device at `/dev/sbd1`:
 /dev/sdb1        ext4                     8G       -    8G    -  /media/storage
 ```
 
-It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type ext4, 8G device with 8G free space. Our host PC as assigned it a device name of `sdb1`.
+It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type ext4, 8G device with 8G free space. Our host PC has assigned it a device name of `sdb1`.
 Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.
 
 It's time to continue with the flashing process.
@@ -462,3 +462,70 @@ following sequence:
 **Step 2**: Run the following command
 
 Code:
+
+```shell
+$ diskutil list
+```
+
+Sample print out:
+
+```shell
+MacUser$ diskutil list
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *251.0 GB   disk0
+   1:                        EFI EFI                     209.7 MB   disk0s1
+   2:          Apple_CoreStorage Macintosh HD            220.7 GB   disk0s2
+   3:                 Apple_Boot Recovery HD             650.0 MB   disk0s3
+   4:       Microsoft Basic Data                         29.3 GB    disk0s4
+/dev/disk1 (internal, virtual):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                  Apple_HFS MAC                    +220.4 GB   disk1
+```
+
+**Step 3**: Insert SD card and run command again
+
+Code:
+
+```shell    
+$ diskutil list
+```
+
+Sample print out:
+   
+```shell 
+MacUser$ diskutil list
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *251.0 GB   disk0
+   1:                        EFI EFI                     209.7 MB   disk0s1
+   2:          Apple_CoreStorage Macintosh HD            220.7 GB   disk0s2
+   3:                 Apple_Boot Recovery HD             650.0 MB   disk0s3
+   4:       Microsoft Basic Data                         29.3 GB    disk0s4
+/dev/disk1 (internal, virtual):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:                  Apple_HFS MAC                    +220.4 GB   disk1
+                                 Logical Volume on disk0s2
+                                 C5C98C5A-96EE-486D-8A68-C52108524FBD
+                                 Unlocked Encrypted
+/dev/disk2 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:     FDisk_partition_scheme                        *31.9 GB    disk2
+   1:               Windows_NTFS Untitled                31.9 GB    disk2s1
+```
+
+Notice our sample print out is now detecting a new device as IDENTIFIER `disk2` with partition `disk2s1`:
+
+```shell
+/dev/disk2 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:     FDisk_partition_scheme                        *31.9 GB    disk2
+   1:               Windows_NTFS Untitled                31.9 GB    disk2s1
+```
+
+It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type Windows_NTFS, 31.9G device. Our host PC has assigned it a device name of `disk2` with a partition of `disk2s1.
+**Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.**
+
+It's time to continue with the flashing process.
+
+[Click here to go back]()
