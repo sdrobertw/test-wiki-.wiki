@@ -6,5 +6,7 @@
 
 Choose your board:
 
-![DragonaBoard 410c](http://i.imgur.com/VH1IfZC.png | 100 x 100)
+<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="400" />
+
+![DragonaBoard 410c](http://i.imgur.com/VH1IfZC.png)
 ![HiKey LeMaker](http://i.imgur.com/0e7lsoO.png)
