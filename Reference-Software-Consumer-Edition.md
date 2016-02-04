@@ -9,10 +9,13 @@
 - DragonBoard 410c
 
 <p align="right">
-
+- Hello
+- How
+- are
+-You
+</p>
 <img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" />
 
-</p>
 ***
 
 
