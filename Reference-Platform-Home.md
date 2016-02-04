@@ -2,7 +2,7 @@
 
 This wiki aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project. 
 
-- [Read more about the **Reference Software Platform Lead Project**]()
+- [Reference Software Platform Lead Project (Read more)]()
 - [Recent News]()
 
 
