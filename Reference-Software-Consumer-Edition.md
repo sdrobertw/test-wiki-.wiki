@@ -6,10 +6,10 @@
 
 ***
 
-- DragonBoard 410c
+- DragonBoard 410c  - HiKey LeMaker
 
 <img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" align="right"/>
 
-- HiKey LeMaker
+
 
 <img src="http://i.imgur.com/0e7lsoO.png" data-canonical-src="http://i.imgur.com/0e7lsoO.png" width="200" height="150" align="left"/>
