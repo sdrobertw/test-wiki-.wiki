@@ -1,7 +1,7 @@
 [<<<Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 # Reference Software Platform
 
-This wiki aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project. 
+This wiki is part of the official 96Boards documentation set and aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project. Complete with instructions on how to build, 
 
 ## Read more
 
