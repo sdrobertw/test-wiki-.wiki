@@ -5,9 +5,10 @@ This wiki aims to provide users with a greater understanding of the 96Boards Ref
 
 ## Read more
 
-- [Reference Software Platform Lead Project (Read more)]()
+- [Reference Software Platform Lead Project]()
+- [Feedback and Support]()
 - [Recent News]()
-- [Blog]()
+
 
 ***
 
