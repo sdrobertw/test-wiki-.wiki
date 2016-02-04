@@ -7,7 +7,7 @@ This wiki aims to provide users with a greater understanding of the 96Boards Ref
 
 - [Reference Software Platform Lead Project](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Lead-Project)
 - [Feedback and Support](https://github.com/sdrobertw/test-wiki-/wiki/Feedback-and-Support)
-- [Recent News]()
+- [Recent News](https://github.com/sdrobertw/test-wiki-/wiki/Recent-News)
 - [Kernel Policy](https://github.com/sdrobertw/test-wiki-/wiki/Kernel-Policy)
 
 
