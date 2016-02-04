@@ -56,4 +56,13 @@ The Reference Software Platform Lead Project is part of the Linaro 96Boards init
 
 Please check this [video]() from Linaro Connect (SFO15) for more information about the Reference Software Platform project.
 
+
+***
+
+
 ## Recent News
+
+* Hikey and Dragonboard 410c builds with 4.3 kernel
+* ARM Juno r1, AMD Overdrive and HiSilicon D02 support with 4.4-rc4 kernel
+* "Kernel policy":https://github.com/96boards/documentation/wiki/RP-Kernel-Policy for both Enterprise and Consumer Editions now published
+* Instructions to setup of BigTop Hadoop and OpenStack Liberty published as part of the "EE documentation":https://github.com/96boards/documentation/wiki/ReferenceSoftwareEE
