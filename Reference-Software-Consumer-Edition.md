@@ -1,7 +1,5 @@
 [<<<Back to Reference Software Platform Home](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
 
-# Reference Software Consumer Edition
-
 **Choose the board you will be working with:**
 
 
