@@ -5,8 +5,13 @@
 **Choose the board you will be working with:**
 
 ***
+<p align="left">
+- DragonBoard 410c
+</p>
+<p align="right">
+- HiKey LeMaker
+</p>
 
-- DragonBoard 410c  - HiKey LeMaker
 
 <img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" align="right"/>
 
