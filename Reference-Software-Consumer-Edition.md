@@ -8,9 +8,13 @@
 
 - DragonBoard 410c
 
-| <img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" /> | Hello |
+<p align="right">
 
+<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" />
+
+</p>
 ***
+
 
 - HiKey LeMaker
 
