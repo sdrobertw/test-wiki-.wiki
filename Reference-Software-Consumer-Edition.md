@@ -3,3 +3,8 @@
 # Reference Software Consumer Edition
 
 ![96Boards CE](http://i.imgur.com/QEilCHZ.png)
+
+Choose your board:
+
+![DragonaBoard 410c](http://i.imgur.com/MKwocIX.png)
+![HiKey LeMaker](http://i.imgur.com/0e7lsoO.png)
