@@ -4,17 +4,19 @@
 
 **Choose the board you will be working with:**
 
+
 ***
-<p align="left">
+
+
 - DragonBoard 410c
-</p>
-<p align="right">
+
+<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" />
+
+
+***
+
+
 - HiKey LeMaker
-</p>
 
+<img src="http://i.imgur.com/0e7lsoO.png" data-canonical-src="http://i.imgur.com/0e7lsoO.png" width="200" height="150" />
 
-<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="200" height="150" align="right"/>
-
-
-
-<img src="http://i.imgur.com/0e7lsoO.png" data-canonical-src="http://i.imgur.com/0e7lsoO.png" width="200" height="150" align="left"/>
