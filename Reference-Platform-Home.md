@@ -24,11 +24,11 @@ This wiki aims to provide users with a greater understanding of the 96Boards Ref
 
 - [96boards.org Community forum]()
 
-...For general questions or support requests
+   For general questions or support requests
 
 - [96Boards.org development mailing-list]()
 
-...For development questions and topics
+   For development questions and topics
 
 ***
 
