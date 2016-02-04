@@ -6,5 +6,5 @@
 
 Choose your board:
 
-![DragonaBoard 410c](http://i.imgur.com/VH1IfZC.png)
+![DragonaBoard 410c](http://i.imgur.com/VH1IfZC.png = 200 x 200)
 ![HiKey LeMaker](http://i.imgur.com/0e7lsoO.png)
