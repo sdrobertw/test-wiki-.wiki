@@ -1,9 +1,11 @@
 [<<<Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
-The goal of this wiki is to provide users with a complete walkthrough of the Reference Software Platform. Our Reference Software Platform walkthrough will cover:
+This wiki hopes to provide users with an understanding of the 96Boards Reference Platform. Our goal is to walk
 
-1. What is the Reference Software Platform?
-2. 
+1. What is the Reference Software Platform Lead Project?
+2. Releases
+3. Consumer and Enterprise Edition
+4. 
 
 - [What is the Reference Software Platform?](https://github.com/sdrobertw/test-wiki-/wiki/ReferencePlatform)
 
