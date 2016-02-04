@@ -15,8 +15,8 @@ This wiki aims to provide users with a greater understanding of the 96Boards Ref
 
 ## QuickStart
 
-- [Consumer Edition]()
-- [Enterprise Edition]()
+- [Reference Software Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
+- [Reference Software Enterprise Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Enterprise-Edition)
 
 
 ***
