@@ -1,5 +1,7 @@
 [<<<Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
+# Reference Software Platform Lead Project
+
 This wiki aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project. 
 
 ## Read more
@@ -48,4 +50,3 @@ For IRC support, please go to the #96boards channel at FreeNode.
 
 
 ## Reference Software Platform Lead Project
-
