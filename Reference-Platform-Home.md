@@ -8,7 +8,6 @@ This wiki is part of the official 96Boards documentation set and aims to provide
 
 
 - [**New Users**]()
-   hello
 - [**Advanced Users**]()
 - [Reference Software Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
 - [Reference Software Enterprise Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Enterprise-Edition)
