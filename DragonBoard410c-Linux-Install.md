@@ -63,9 +63,9 @@ Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wi
 
 #### Step 3: Choose your Host Machine
 
-- [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host)
-- [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host)
-- [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host)
+- [**Linux Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host)
+- [**Mac OSX Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host)
+- [**Windows Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host)
 
 
 ***
@@ -73,9 +73,9 @@ Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wi
 
 ## Linux Host
 
-- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
-- [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card)
-- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c)
+- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
+- [**Install Image onto SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card)
+- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
 
@@ -167,9 +167,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Mac OSX Host
 
-- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-1)
-- [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
-- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
+- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-1)
+- [**Install Image onto SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
+- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Mac OS X host machine.
 
@@ -263,9 +263,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Windows Host
 
-- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-2)
-- [Install Image using SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-using-sd-card)
-- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
+- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-2)
+- [**Install Image using SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-using-sd-card)
+- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
 
@@ -355,9 +355,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 #### Step 3: Choose your Host Machine
 
-- [Linux Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host-1)
-- [Mac OSX Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
-- [Windows Host](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
+- [**Linux Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host-1)
+- [**Mac OSX Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
+- [**Windows Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
 
 
 ***
@@ -365,9 +365,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ##Linux Host
 
-- [Getting Started]()
-- [Flash Bootloader into on-board eMMC]()
-- [Flash Linaro/Debian Release]()
+- [**Getting Started**]()
+- [**Flash Bootloader into on-board eMMC**]()
+- [**Flash Linaro/Debian Release**]()
 
 ### Getting Started
 
@@ -408,9 +408,9 @@ Once you have rescued your DragonBoard™ 410c please return here to continue th
 
 ## Mac OSX Host
 
-- [Getting Started]()
-- [Installing Image using an SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [**Getting Started**]()
+- [**Installing Image using an SD Card**]()
+- [**Flashing SD Card Image to the DragonBoard™ 410c**]()
 
 ### Getting Started
 
@@ -507,8 +507,8 @@ In this section we will flash all remaining parts of the operating system. In or
 
 **Step 1**: Download `boot` and `rootfs`
 
-- You will need the [latest Debian boot image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/boot-linaro-jessie-qcom-snapdragon-arm64*.img.gz)
-- You must choose either the [Developer](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-developer-qcom-snapdragon-arm64*.img.gz)  **or**  [ALIP - Desktop](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-alip-qcom-snapdragon-arm64*.img.gz) for your root file system (rootfs).
+- You will need the [**latest Debian boot image**](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/boot-linaro-jessie-qcom-snapdragon-arm64*.img.gz)
+- You must choose either the [**Developer**](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-developer-qcom-snapdragon-arm64*.img.gz)  **or**  [**ALIP - Desktop**](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-alip-qcom-snapdragon-arm64*.img.gz) for your root file system (rootfs).
 
 **The way you experience this operating system will be based on which rootfs you choose for your board.**
 Once downloaded, their names should be similar to what you see here:
@@ -559,9 +559,9 @@ Enjoy your new operating system!
 
 ## Windows Host
 
-- [Getting Started]()
-- [Installing Image using an SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [**Getting Started**]()
+- [**Installing Image using an SD Card**]()
+- [**Flashing SD Card Image to the DragonBoard™ 410c**]()
 
 ### Getting Started
 
