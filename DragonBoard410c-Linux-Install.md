@@ -352,8 +352,8 @@ from eMMC on the DragonBoard™ 410c!**
 ##Linux Host
 
 - [Getting Started]()
-- [Installing Image using an SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [Flash Bootloader into on-board eMMC]()
+- [Flash Linaro/Debian Release]()
 
 ### Getting Started
 
