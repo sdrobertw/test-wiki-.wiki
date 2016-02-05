@@ -1,7 +1,7 @@
 [<<<Back to Reference Software Platform Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
 
 
-**For all previous releases, please click** [**here**]()
+**For all previous releases, please** [**click here**]()
 
 
 * [CE Debian RPB - 15.12](https://builds.96boards.org/releases/reference-platform/debian/hikey/15.12/)
