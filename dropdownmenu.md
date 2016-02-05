@@ -21,3 +21,8 @@
     <li class="current-item"><a href="#">Photos</a></li>
     <li><a href="#">Site Help</a></li>
 </ul>
+
+
+<A 
+   HREF="popupbasic.html" 
+   onClick="return popup(this, 'notes')">my popup</A>
