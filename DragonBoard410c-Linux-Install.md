@@ -20,7 +20,14 @@ There are two primary ways to install software onto the DragonBoard™ 410c:
 #### Step 1: Read about both installation methods
 
 ## SD Card Method
-The SD card method allows you to place a microSD card into the board to automatically boot and install the Linux Desktop onto the board.  
+The SD card method allows you to place a microSD card into the DragonBoard™ 410c to automatically boot and install the Linux Desktop onto the board. This method is generally simpler and should be used by beginners. 
+
+This method requires the following hardware:
+- DragonBoard™ 410c with power supply
+- Host machine (Linux, Mac OS X, or Windows)
+- MicroSD card with 4GB or more of storage
+- USB Mouse and/or keyboard
+- HDMI Monitor with full size HDMI cable
 
 Skip to the [Install Debian Using SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-sd-card) section to use this method.   
 
@@ -28,6 +35,13 @@ Skip to the [Install Debian Using SD Card](https://github.com/sdrobertw/test-wik
 Fastboot is supported by the board and can be used for installs.  This is for advanced users who are most likely modifying/customizing source code and will need to download such updates to the board for test/execution. When installing Debian using Fastboot, you will have the option to install either the Developer(console-only) image, or the LXDE(Desktop) image.  
 
 > **Note:** When installing Debian using the SD Card method, LXDE(Desktop) install is currently the only option,  Fastboot is the only way to attain a Console-only Debian install.
+
+This method requires the following hardware:
+- DragonBoard™ 410c with power supply
+- Host machine (Linux, Mac OS X, or Windows)
+- USB to microUSB cable
+- USB Mouse and/or keyboard (not required to perform flash)
+- HDMI Monitor with full size HDMI cable (not required to perform flash)
 
 Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-debian-using-fastboot) to use this method.
 
