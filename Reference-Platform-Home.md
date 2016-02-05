@@ -3,6 +3,9 @@
 
 This wiki is part of the official 96Boards documentation set and aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project. Complete with instructions on how to build, 
 
+- [New Users]()
+- [Advanced Users]()
+
 ## Read more
 
 - [Reference Software Platform Lead Project](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Lead-Project)
