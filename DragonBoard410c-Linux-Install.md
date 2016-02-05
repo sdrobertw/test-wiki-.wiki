@@ -493,8 +493,53 @@ In this section we will flash all remaining parts of the operating system. In or
 
 **Step 1**: Download `boot` and `rootfs`
 
-- You will need the latest Debian boot image zip [Boot Image zip](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/boot-linaro-jessie-qcom-snapdragon-arm64*.img.gz)
-- You must choose either the [Developer](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-developer-qcom-snapdragon-arm64*.img.gz)  **or**  the [ALIP - Desktop](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-alip-qcom-snapdragon-arm64*.img.gz)
+- You will need the [latest Debian boot image](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/boot-linaro-jessie-qcom-snapdragon-arm64*.img.gz)
+- You must choose either the [Developer](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-developer-qcom-snapdragon-arm64*.img.gz)  **or**  [ALIP - Desktop](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/linaro-jessie-alip-qcom-snapdragon-arm64*.img.gz) for your root file system (rootfs).
+
+**The way you experience this operating system will be based on which rootfs you choose for your board.**
+Once downloaded, their names should be similar to what you see here:
+
+**Debian boot image:**
+`boot-linaro-jessie-qcom-snapdragon-arm64-BUILD#.img.gz`
+
+**Developer rootfs:**
+`linaro-jessie-developer-qcom-snapdragon-arm64-BUILD#.img.gz`
+
+**or**
+
+**ALIP-Desktop rootfs:**
+`linaro-jessie-alip-qcom-snapdragon-arm64-BUILD#.img.gz`
+
+
+Where BUILD# is the date/Build stamp for the downloaded file
+
+**Step 2**: Flash 'boot' and 'rootfs' to DragonBoard™ 410c
+
+Flash the boot image and rootfs to the DragonBoard™ 410c by executing the following commands from the host PC:
+
+```shell
+# Check to make sure fastboot device connected.  If not resolve
+$ sudo fastboot devices
+
+# cd to the directory the boot image and RootFS were extracted
+$ cd <extraction directory>
+
+# Make sure you have properly unzipped the boot and rootfs downloads
+sudo fastboot flash boot boot-linaro-jessie-qcom-snapdragon-arm64-**BUILD#**.img
+sudo fastboot flash rootfs linaro-jessie-developer-qcom-snapdragon-arm64-**BUILD#**.img
+```
+**Note**: Replace **BUILD#** in the above commands with the file-specific date/build stamp.
+
+Now reboot the DragonBoard™ 410c using the following sequence and it will boot to the command prompt:
+
+- Unplug the power to theDragonBoard™ 410c
+- Unplug the micro USB fastboot cable
+- Make sure you are plugged in to a HDMI monitor, keyboard and/or mouse depending on your rootfs
+- Plug the power back into the DragonBoard™ 410c
+
+**Note:** the **username** and **password** are both **“linero”** when the login information is requested.
+
+Enjoy your new operating system!
 
 ***
 
