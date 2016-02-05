@@ -1,10 +1,27 @@
 [<<<Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 # Reference Software Platform
 
+
 This wiki is part of the official 96Boards documentation set and aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project.
+
+## QuickStart
+
+***
 
 - [New Users]()
 - [Advanced Users]()
+
+
+***
+
+
+- [Reference Software Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
+- [Reference Software Enterprise Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Enterprise-Edition)
+
+
+
+***
+
 
 ## Read more
 
@@ -17,11 +34,3 @@ This wiki is part of the official 96Boards documentation set and aims to provide
 ***
 
 
-## QuickStart
-
-- [Reference Software Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
-- [Reference Software Enterprise Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Enterprise-Edition)
-
-
-
-***
