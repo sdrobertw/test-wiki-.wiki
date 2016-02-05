@@ -273,7 +273,7 @@ Make sure you have backed up all valuable data from SD card. Everything on SD ca
 Your SD card, install file, and necessary tools(Win32DiskImager tool) should be ready! In the next section we will flash your install file onto your SD card.
 
 
-## Install Image using SD Card
+## Install Image onto SD Card
 
 1. Open the tool, and click the folder icon (top right). Find your way to the appropriate img (This is why you need to remember the location of your extracted image.)
 
