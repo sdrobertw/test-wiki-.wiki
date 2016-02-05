@@ -73,9 +73,9 @@ Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wi
 
 ## Linux Host
 
-- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
-- [**Install Image onto SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card)
-- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c)
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started)
+- [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card)
+- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
 
@@ -167,9 +167,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Mac OSX Host
 
-- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-1)
-- [**Install Image onto SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
-- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-1)
+- [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card-1)
+- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Mac OS X host machine.
 
@@ -263,9 +263,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Windows Host
 
-- [**Getting Started**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-2)
-- [**Install Image using SD Card**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-using-sd-card)
-- [**Flashing SD Card Image to the DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
+- [Getting Started](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#getting-started-2)
+- [Install Image using SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-using-sd-card)
+- [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
 
@@ -365,9 +365,9 @@ from eMMC on the DragonBoard™ 410c!**
 
 ##Linux Host
 
-- [**Getting Started**]()
-- [**Flash Bootloader into on-board eMMC**]()
-- [**Flash Linaro/Debian Release**]()
+- [Getting Started]()
+- [Flash Bootloader into on-board eMMC]()
+- [Flash Linaro/Debian Release]()
 
 ### Getting Started
 
@@ -408,9 +408,9 @@ Once you have rescued your DragonBoard™ 410c please return here to continue th
 
 ## Mac OSX Host
 
-- [**Getting Started**]()
-- [**Installing Image using an SD Card**]()
-- [**Flashing SD Card Image to the DragonBoard™ 410c**]()
+- [Getting Started]()
+- [Installing Image using an SD Card]()
+- [Flashing SD Card Image to the DragonBoard™ 410c]()
 
 ### Getting Started
 
@@ -559,9 +559,9 @@ Enjoy your new operating system!
 
 ## Windows Host
 
-- [**Getting Started**]()
-- [**Installing Image using an SD Card**]()
-- [**Flashing SD Card Image to the DragonBoard™ 410c**]()
+- [Getting Started]()
+- [Installing Image using an SD Card]()
+- [Flashing SD Card Image to the DragonBoard™ 410c]()
 
 ### Getting Started
 
