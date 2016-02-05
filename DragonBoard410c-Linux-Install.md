@@ -399,6 +399,55 @@ Once you have rescued your DragonBoard™ 410c please return here to continue th
 
 ### Getting Started
 
+This section will explain the fastboot method for installation of the Linux images onto
+the DragonBoard™ 410c.  
+
+**This is for advanced users that plan to be flashing many versions of the OS into the DragonBoard™ 410c.**
+
+**Prerequisites:**
+
+**Before we can start flashing the appropriate files onto you DragonBoard™ 410c**:
+
+- You will need to acquire the appropriate tools (ADB and Fastboot).
+- You will need to know how to boot the DragonBoard™ 410c up into fastboot mode. 
+- You will need to download all files necessary for install.
+
+**Since the bootloader on this board supports fastboot. The developer should only have to focus on getting fastboot installed on his/her host PC.**
+
+The following steps will walk you through the download and installation of Fastboot onto your host MAC OS X machine:
+
+**Step 1: Download latest version of the adb-fastboot-install file <a href="https://code.google.com/archive/p/adb-fastboot-install/downloads" target="_blank">here</a>
+
+Clicking the link above will download the appropriate file into your "Downloads" folder.
+
+
+**Step 2**: Open your terminal by pressing Command+Space and typing in Terminal. Execute the following commands:
+
+```shell
+# cd to the directory the ADB and Fastboot file were extracted to, this will most likely be your Downloads folder
+
+$ cd <extraction directory>
+$ cd Android
+$ ./ADB-Install-Mac.sh
+
+# This command will require root permission, enter your password
+```
+You have now moved both ADB and Fastboot to your `/usr/bin`, this will allow them utilized from anywhere in your terminal.
+
+Simply type `fastboot` or `adb` from your terminal command line to make sure everything is working properly.
+
+**Step 3**: Now that our host machine is set up, we will need to connect it to our DragonBoard™ 410c and boot into to Fastboot mode.
+
+
+**CONTINUE INSTRUCTIONS FOR INSTALLATION OF FASTBOOT AND ADB HERE***
+
+>Note: if you are experiencing trouble bringing your DragonBoard™ 410c into fastboot mode, the original boot loader could be corrupted. In this case you will need to fix this by following one of the two procedures found below:
+
+  - [Create / Install a Rescue Image]()
+  - [Installing Image using an SD Card Image]()
+
+Once you have rescued your DragonBoard™ 410c please return here to continue the fastboot method of flashing your DragonBoard™ 410c with Linux.
+
 ### Flash Bootloader into on-board eMMC
 
 ### Flash Linaro/Debian Release
