@@ -6,24 +6,20 @@ This wiki is part of the official 96Boards documentation set and aims to provide
 
 ## QuickStart
 
-***
 
-- [New Users]()
-- [Advanced Users]()
-
-
-***
-
-
+- [**New Users**]()
+- [**Advanced Users**]()
 - [Reference Software Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Consumer-Edition)
 - [Reference Software Enterprise Edition](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Enterprise-Edition)
 
-
-
 ***
 
 
+
+
 ## Read more
+
+
 
 - [Reference Software Platform Lead Project](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Lead-Project)
 - [Feedback and Support](https://github.com/sdrobertw/test-wiki-/wiki/Feedback-and-Support)
