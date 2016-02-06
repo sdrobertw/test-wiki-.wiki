@@ -14,7 +14,7 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 
 #### Hardware
 
-- [Hardware Manual](https://github.com/96boards/documentation/blob/master/dragonboard410c/HardwareManual_DragonBoard.pdf)
+- [Hardware Manual](http://linaro.co/96b-hwm-db)
 - [Schematics](http://linaro.co/db410c-schematics)
 - [BOM](http://linaro.co/dragonboard410c-bom)
 
