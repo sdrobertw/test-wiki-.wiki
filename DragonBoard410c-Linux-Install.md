@@ -143,7 +143,7 @@ keys may also be used during the command initiation sequences.
 When the board powers up, it will boot into an installer similar to the
 figure below:
 
-![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
+<img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
 - Select the image to install and then click on “Install” (or type
   “i”) and the OS will be installed into the eMMC memory on the
@@ -238,7 +238,7 @@ keys may also be used during the command initiation sequences.
 When the board powers up, it will boot into an installer similar to the
 figure below:
 
-![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
+<img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
 - Select the image to install and then click on “Install” (or type
   “i”) and the OS will be installed into the eMMC memory on the
@@ -292,7 +292,7 @@ Your SD card, install file, and necessary tools(Win32DiskImager tool) should be 
 
 1. Open the tool, and click the folder icon (top right). Find your way to the appropriate img (This is why you need to remember the location of your extracted image.)
 
-![Win32DiskImager tool folder to img](http://i.imgur.com/cqk6LhL.png)
+<img src="http://i.imgur.com/cqk6LhL.png" data-canonical-src="http://i.imgur.com/cqk6LhL.png" width="300" height="150"/>
 
 2. Insert your microSD card (through a USB SD card-reader, if necessary).
 
@@ -300,7 +300,7 @@ Your SD card, install file, and necessary tools(Win32DiskImager tool) should be 
 
 **Upon completion you should see the following pop-up:**
 
-![Successful Write to microSD](http://i.imgur.com/HzYujlw.png)
+<img src="http://i.imgur.com/HzYujlw.png" data-canonical-src="http://i.imgur.com/HzYujlw.png" width="150" height="100"/>
 
 **Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
 
@@ -328,7 +328,7 @@ keys may also be used during the command initiation sequences.
 When the board powers up, it will boot into an installer similar to the
 figure below:
 
-![On-board Linux Install screen](http://i.imgur.com/F18wlgU.png)
+<img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
 - Select the image to install and then click on “Install” (or type
   “i”) and the OS will be installed into the eMMC memory on the
