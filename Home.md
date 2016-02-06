@@ -1,6 +1,6 @@
 Welcome to the supporting documentation for [96Boards](http://96boards.org)
 
-**Table of Contents**
+##### Table of Contents
 
 ***
 #### Reference Software Platform
@@ -9,7 +9,7 @@ Welcome to the supporting documentation for [96Boards](http://96boards.org)
 ***
 
 ####Our Boards
-- [DragonBoard 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
+- [Dragonboard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
 - [HiKey]()
 
 ***
