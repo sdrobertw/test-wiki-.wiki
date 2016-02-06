@@ -1,4 +1,4 @@
-[<<<Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
+[<<< Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
 This wiki is part of the official 96Boards documentation set and aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project.
 
