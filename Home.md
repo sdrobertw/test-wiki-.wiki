@@ -13,3 +13,5 @@ Welcome to the supporting documentation for [96Boards](http://96boards.org)
 - [HiKey]()
 
 ***
+
+Please refer to the side bar for additional links.
