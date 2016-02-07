@@ -1,1 +1,0 @@
-[Task List](https://github.com/sdrobertw/Template-wiki-/wiki/Template#task-list)
