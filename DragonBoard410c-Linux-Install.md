@@ -1,6 +1,7 @@
 [<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
 # Dragonboard™ 410c Linux Installation Guide
 
+
 This Users Guide provides a general overview for getting started with Linux installations on the [DragonBoard™ 410c](https://www.96boards.org/products/ce/dragonboard410c/). 
 
 There are two primary ways to install software onto the DragonBoard™ 410c:
@@ -13,6 +14,8 @@ There are two primary ways to install software onto the DragonBoard™ 410c:
 2. Choose your method
 3. Choose your host machine (This is the machine you will be using throughout the process)
 4. Follow your custom set of steps
+
+[Click here if you would like to check out our "video walkthrough" of this document]()
 
 ***
 
