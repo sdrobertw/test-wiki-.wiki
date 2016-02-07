@@ -15,7 +15,7 @@ There are two primary ways to install software onto the DragonBoard™ 410c:
 3. Choose your host machine (This is the machine you will be using throughout the process)
 4. Follow your custom set of steps
 
-[Click here if you would like to check out our "video walkthrough" of this document]()
+[Click here]() for an optional "video walkthrough" of this document. Otherwise, continue on to **Step 1**.
 
 ***
 
