@@ -503,7 +503,7 @@ Now reboot the DragonBoard™ 410c using the following sequence and it will boot
 - Make sure you are plugged in to a HDMI monitor, keyboard and/or mouse depending on your rootfs
 - Plug the power back into the DragonBoard™ 410c
 
-**Note:** the **username** and **password** are both **“linero”** when the login information is requested.
+**Note:** the **username** and **password** are both **“linaro”** when the login information is requested.
 
 Enjoy your new operating system!
 
@@ -652,7 +652,7 @@ Now reboot the DragonBoard™ 410c using the following sequence and it will boot
 - Make sure you are plugged in to a HDMI monitor, keyboard and/or mouse depending on your rootfs
 - Plug the power back into the DragonBoard™ 410c
 
-**Note:** the **username** and **password** are both **“linero”** when the login information is requested.
+**Note:** the **username** and **password** are both **“linaro”** when the login information is requested.
 
 Enjoy your new operating system!
 
@@ -673,32 +673,9 @@ Enjoy your new operating system!
 
 
 
+#End of Document
 
-
-
-
-
-## Overview
-[Back to Table of Contents](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#table-of-contents)
-
-This section provides information for users who intend on using the _pre-built Debian SD card image_ for OS installation on the DragonBoard™ 410c. 
-
-**The SD card installation method targets users/developers who would like to:**
-
-- Gain familiarity with the DragonBoard™ 410c.
-- Extend Debian installation by adding new packages or applications. 
-- Use the DragonBoard™ 410c as an end product such as a lightweight desktop.
-
-This SD card image includes a flashing program (also referred to as "Flashing Tool”) that will be executed from the DragonBoard™ 410c (also referred to as “the DB410c”). 
-
-**The following materials are required to execute this method:**
-
-- <a href="https://en.wikipedia.org/wiki/Secure_Digital" target="_blank">**MicroSD card**</a> with SD card adaptor, 4GB storage or greater.
-- **Host PC** (Linux, Mac OSX, or Windows). **Host PC must have SD card slot or adaptor**.
-
-The Flashing Tool will execute from the DragonBoard™ 410c and provide a very simple way to install target software once the SD Card has been created as shown in the next section. It can be configured to install Debian into the target eMMC memory, subsequently allowing the target to directly boot into the OS installed, and no longer requiring the SD Card.
-
-Once the SD card image is written to a microSD card on your host PC, you simply need to insert the microSD card in the microSD Card slot on the DragonBoard ™ 410c, setup the board to boot from SD (instead of eMMC), and boot it by turning on the power. The following three sections walk a developer through this process.
+***
 
 
 ## Instructions on how to find microSD card devices name in Linux (XXX)
