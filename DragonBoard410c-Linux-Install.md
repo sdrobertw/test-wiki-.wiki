@@ -80,7 +80,11 @@ Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wi
 - [Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#install-image-onto-sd-card)
 - [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c)
 
+
+
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Linux host machine.
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 ### Getting Started
 
@@ -175,6 +179,8 @@ from eMMC on the DragonBoard™ 410c!**
 - [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-1)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Mac OS X host machine.
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 ### Getting Started
 
@@ -271,6 +277,8 @@ from eMMC on the DragonBoard™ 410c!**
 - [Flashing SD Card Image to the DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#flashing-sd-card-image-to-the-dragonboard-410c-2)
 
 This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 ### Getting Started
 
@@ -376,6 +384,8 @@ from eMMC on the DragonBoard™ 410c!**
 
 This section will explain the fastboot method for installation of the Linux images onto
 the DragonBoard™ 410c. 
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 **This is for advanced users that plan to be flashing many versions of the OS into the DragonBoard™ 410c.**
 
@@ -513,13 +523,15 @@ Enjoy your new operating system!
 ## Mac OSX Host
 
 - [Getting Started]()
-- [Installing Image using an SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [Flash Bootloader into on-board eMMC]()
+- [Flash Linaro/Debian Release]()
 
 ### Getting Started
 
 This section will explain the fastboot method for installation of the Linux images onto
 the DragonBoard™ 410c.  
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 **This is for advanced users that plan to be flashing many versions of the OS into the DragonBoard™ 410c.**
 
@@ -664,10 +676,15 @@ Enjoy your new operating system!
 ## Windows Host
 
 - [Getting Started]()
-- [Installing Image using an SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+- [Flash Bootloader into on-board eMMC]()
+- [Flash Linaro/Debian Release]()
 
 ### Getting Started
+
+This section will explain the fastboot method for installation of the Linux images onto
+the DragonBoard™ 410c. 
+
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 ### Flash Bootloader into on-board eMMC
 
