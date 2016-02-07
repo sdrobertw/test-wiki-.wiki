@@ -647,7 +647,7 @@ sudo fastboot flash rootfs linaro-jessie-developer-qcom-snapdragon-arm64-**BUILD
 
 Now reboot the DragonBoard™ 410c using the following sequence and it will boot to the command prompt:
 
-- Unplug the power to theDragonBoard™ 410c
+- Unplug the power to the DragonBoard™ 410c
 - Unplug the micro USB fastboot cable
 - Make sure you are plugged in to a HDMI monitor, keyboard and/or mouse depending on your rootfs
 - Plug the power back into the DragonBoard™ 410c
