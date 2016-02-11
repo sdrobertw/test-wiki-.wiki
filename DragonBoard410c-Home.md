@@ -7,9 +7,9 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 ***
 
 #### Builds
-- [Reference Platform Builds]()
-- [Member Builds]()
-- [Qualcomm® Builds]()
+- [Reference Platform Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard-410c-RPB)
+- [Member Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard-410c-Member-Builds)
+- [Qualcomm® Builds](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard-410c-Vendor-Builds)
 
 ***
 #### Installation Guides for Linux and Android
