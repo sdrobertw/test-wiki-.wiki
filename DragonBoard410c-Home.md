@@ -8,11 +8,8 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 
 #### Builds
 - [Reference Platform Builds]()
-   <br/>
 - [Member Builds]()
-   <br/>
 - [Qualcomm® Builds]()
-   <br/>
 
 ***
 #### Installation Guides for Linux and Android
