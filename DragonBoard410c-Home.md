@@ -7,11 +7,11 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 ***
 
 #### Builds
-- [Reference Platform Build]()
+- [Reference Platform Builds]()
    <br/>
-- [Member Build]()
+- [Member Builds]()
    <br/>
-- [Qualcomm® Build]()
+- [Qualcomm® Builds]()
    <br/>
 
 ***
