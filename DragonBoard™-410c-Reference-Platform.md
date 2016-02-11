@@ -1,4 +1,4 @@
-[<<<Back to Reference Software Platform Consumer Edition](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
+[<<<Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
 
 **For all previous releases, please click** [**here**]()
 
