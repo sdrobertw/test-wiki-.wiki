@@ -12,12 +12,6 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 - [Qualcomm® Builds](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard-410c-Vendor-Builds)
 
 ***
-#### Installation Guides for Linux and Android
-
-- [DragonBoard™ 410c Linux Installation Guide](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install)
-- [DragonBoard™ 410c Android Installation Guide]()
-
-***
 
 #### Hardware
 
