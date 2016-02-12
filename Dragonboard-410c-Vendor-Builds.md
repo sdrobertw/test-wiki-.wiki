@@ -6,7 +6,7 @@
 
 #### Installation Guides
 
-- [DragonBoard™ 410c Android Installation Guide]()
+- [DragonBoard™ 410c Android Installation Guide](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard-410c-Android-Install)
 
 ***
 
