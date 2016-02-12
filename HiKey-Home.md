@@ -6,7 +6,7 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<img src="http://i.imgur.com/6ETEXg8.png" data-canonical-src="http://i.imgur.com/6ETEXg8.png" width="185" height="150" />]() 
 [<img src="http://i.imgur.com/dGuIBpa.png" data-canonical-src="http://i.imgur.com/dGuIBpa.png" width="220" height="150" />]()
 
-[Read About DragonBoard™ 410c]()
+[Read About HiKey]()
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
 [Compare 96Boards]()
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
