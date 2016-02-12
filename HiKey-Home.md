@@ -17,7 +17,7 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 ***
 
 #### Builds
-- [Reference Platform Builds](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-Debian)
+- Reference Platform Builds ([Debian](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-Debian) / [AOSP](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-AOSP))
 - [Linaro Builds]()
 
 
