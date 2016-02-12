@@ -1,10 +1,10 @@
 Welcome to the supporting documentation for [96Boards](http://96boards.org)
 
-[<img src="http://i.imgur.com/mKjYKTH.png" data-canonical-src="http://i.imgur.com/mKjYKTH.png" width="195" height="75" />]() 
+[<img src="http://i.imgur.com/mKjYKTH.png" data-canonical-src="http://i.imgur.com/mKjYKTH.png" width="190" height="75" />]() 
 [<img src="http://i.imgur.com/ou7F2lh.png" data-canonical-src="http://i.imgur.com/ou7F2lh.png" width="50" height="100" />]() 
-[<img src="http://i.imgur.com/QEilCHZ.png" data-canonical-src="http://i.imgur.com/QEilCHZ.png" width="195" height="75" />]() 
+[<img src="http://i.imgur.com/QEilCHZ.png" data-canonical-src="http://i.imgur.com/QEilCHZ.png" width="190" height="75" />]() 
 [<img src="http://i.imgur.com/ou7F2lh.png" data-canonical-src="http://i.imgur.com/ou7F2lh.png" width="50" height="100" />]() 
-[<img src="http://i.imgur.com/DLgo1qU.png" data-canonical-src="http://i.imgur.com/DLgo1qU.png" width="195" height="75" />]()
+[<img src="http://i.imgur.com/DLgo1qU.png" data-canonical-src="http://i.imgur.com/DLgo1qU.png" width="190" height="75" />]()
 
 
 ##### Table of Contents
