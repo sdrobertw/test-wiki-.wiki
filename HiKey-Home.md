@@ -12,7 +12,7 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 #### Builds
 - [Reference Platform Builds]()
 - [Linaro Builds]()
-- [Qualcomm® Builds]()
+
 
 ***
 #### User Guides
