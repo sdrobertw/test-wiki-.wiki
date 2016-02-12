@@ -6,7 +6,7 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 
 [<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="220" height="150" />]()
 [<img src="http://i.imgur.com/6ETEXg8.png" data-canonical-src="http://i.imgur.com/6ETEXg8.png" width="150" height="150" />]() 
-[<img src="http://i.imgur.com/sGgyPpT.png" data-canonical-src="http://i.imgur.com/sGgyPpT.png" width="250" height="150" />]()
+[<img src="http://i.imgur.com/sGgyPpT.png" data-canonical-src="http://i.imgur.com/sGgyPpT.png" width="250" height="165" />]()
 
 [Read About DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/About-DragonBoard™-410c)
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
