@@ -14,7 +14,7 @@ Welcome to the supporting documentation for [96Boards](http://96boards.org)
 #### 96Boards
 - [Dragonboard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
 - [HiKey](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Home)
-- [Bubblegum]()
+- [Bubblegum](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum-Home)
 
 ***
 
