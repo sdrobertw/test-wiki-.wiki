@@ -1,8 +1,8 @@
-- 96Boards
+- [96Boards](https://github.com/sdrobertw/test-wiki-/wiki)
    - [Dragonboard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
    - [HiKey](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Home)
    - [Bubblegum]()
-- Read More
+- [Read More](https://github.com/sdrobertw/test-wiki-/wiki#read-more)
    - [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
    - [Consumer Edition (CE) Specification]()
    - [Enterprise Edition (EE) Specification]()
