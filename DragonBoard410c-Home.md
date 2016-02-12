@@ -11,8 +11,6 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 [Compare 96Boards]()
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
 [Compare Builds]()
-[<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
-[]()
 
 ### Contents
 
