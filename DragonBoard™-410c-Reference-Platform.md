@@ -1,4 +1,4 @@
-[<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Home)
+[<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home)
 
 [<img src="http://i.imgur.com/o3kSyth.png" data-canonical-src="http://i.imgur.com/o3kSyth.png" width="220" height="150" />]()
 [<img src="http://i.imgur.com/1PN3rX8.png" data-canonical-src="http://i.imgur.com/1PN3rX8.png" width="150" height="150" />]()
