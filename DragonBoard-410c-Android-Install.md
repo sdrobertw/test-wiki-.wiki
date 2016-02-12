@@ -1,4 +1,4 @@
-[<<< Back to DragonBoard™ 410c Qualcomm® Builds](https://github.com/96boards/documentation/wiki/Dragonboard-410c)
+[<<< Back to DragonBoard™ 410c Qualcomm® Builds](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard-410c-Qualcomm-Builds)
 # Dragonboard™ 410c Android Installation Guide
 
 
