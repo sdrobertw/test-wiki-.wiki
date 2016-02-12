@@ -1,4 +1,4 @@
-[<<< Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
+[<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home)
 
 ***
 
