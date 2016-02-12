@@ -6,7 +6,7 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 
 [<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="220" height="150" />]()
 
-[Read About DragonBoard™ 410c]()
+[Read About DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/About-DragonBoard™-410c)
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
 [Compare 96Boards]()
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
