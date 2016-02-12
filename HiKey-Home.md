@@ -17,16 +17,13 @@ Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boa
 ***
 #### User Guides
 
-- [Linux User Guide]()
-- [Android User Guide]()
+- [HiKey Manual](https://github.com/96boards/documentation/blob/master/hikey/HiKey_User_Guide_Rev0.2.pdf?raw=true)
 
 ***
 
 #### Hardware
 
-- [Hardware Manual]()
-- [Schematics]()
-- [BOM]()
-
+- [SoC Reference](https://github.com/96boards/documentation/blob/master/hikey/Hi6220V100_Multi-Mode_Application_Processor_Function_Description.pdf?raw=true)
+- [Schematics](https://github.com/96boards/documentation/blob/master/hikey/96Boards-Hikey-Rev-A1.pdf?raw=true)
 
 ***
