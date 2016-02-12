@@ -1,4 +1,4 @@
-Welcome to the supporting documentation for [DragonBoard 410c](https://www.96boards.org/products/ce/dragonboard410c/)
+Welcome to the supporting documentation for [HiKey](https://www.96boards.org/products/ce/hikey/)
 
 [<<< Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
