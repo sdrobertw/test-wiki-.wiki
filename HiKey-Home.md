@@ -7,9 +7,9 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<img src="http://i.imgur.com/dGuIBpa.png" data-canonical-src="http://i.imgur.com/dGuIBpa.png" width="220" height="150" />]()
 
 [**Read About HiKey**](https://github.com/sdrobertw/test-wiki-/wiki/About-HiKey)
-[<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="85" height="20" />]()
+[<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="90" height="20" />]()
 [**Compare 96Boards**](https://github.com/sdrobertw/test-wiki-/wiki/Compare-96Boards)
-[<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="85" height="20" />]()
+[<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="90" height="20" />]()
 [**Compare Builds**](https://github.com/sdrobertw/test-wiki-/wiki/Compare-Builds)
 
 ### Contents
