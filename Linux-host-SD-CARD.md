@@ -13,12 +13,12 @@ This section show how to install the Linaro based Debian operating system to you
 
 ***
 
-**Step 1**: Prepare MicroSD card
+####**Step 1**: Prepare MicroSD card
 
 - Ensure data from mircoSD card is backed up
 - Everything on microSD card will be lost by the end of this procedure.
 
-**Step 2**: Find SD Card Device name
+####**Step 2**: Find SD Card Device name
 
 - Use host computer
 - Open "Terminal" application
@@ -34,19 +34,19 @@ lsblk
 - Note the newly recognized disk. This will be your SD card.
 - **Remember** your SD card device name, it will be needed in **Step 7**.
 
-**Step 3**: Download _Debian SD Card Install Image_
+####**Step 3**: Download _Debian SD Card Install Image_
 
 - Debian SD Card Install Image
    - [Direct Download]() - Downloads pre-built SD Card image directly without leaving wiki
    - [Build Folder]() - Take you to build folder located at builds.96Boards.org
 - Remember the directory where file is downlaoded
 
-**Step 4**: Unzip _Debian SD Card Install Image_
+####**Step 4**: Unzip _Debian SD Card Install Image_
 
 - When unzipped, this download will be a folder with the falling contents:
    - 
 
-**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal
+####**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal
 
 - Use host computer
 - Open "Terminal" application
@@ -61,7 +61,7 @@ cd <extraction directory>
 cd /home/YourUserName/Downloads
 ```
 
-**Step 6**: Locate SD Card Install Image
+####**Step 6**: Locate SD Card Install Image
 
 - Make sure you are in the extraction directory
 
@@ -85,7 +85,7 @@ cd dragonboard410c_sdcard_install_debian-XX
    - `db410c_sd_install_debian.img`
 - This `.img` file is what will be flashed to your SD Card.
 
-**Step 7**: Install Image onto SD Card
+####**Step 7**: Install Image onto SD Card
 
 **Checklist:**
 
@@ -106,7 +106,7 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 - This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
 - Once SD card is done flashing, remove from host computer and set aside for **Step 8**
 
-**Step 8**: Prepare DragonBoard™ 410c for SD card
+####**Step 8**: Prepare DragonBoard™ 410c with SD card
 
 - Make sure DragonBoard™ 410c is unplugged from power
 - Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
@@ -116,7 +116,7 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 - Insert the microSD card into the DragonBoard™ 410c
 - Plug power adaptor into DragonBoard™ 410c, wait for board to boot up.
 
-**Step 9**: Install Linaro/Debian onto DragonBoard™ 410c
+####**Step 9**: Install Linaro/Debian onto DragonBoard™ 410c
 
 <img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
@@ -132,7 +132,3 @@ Before clicking "OK" button:
 - Now click "OK" button and allow DragonBoard™ 410c to reboot.
 
 **Congratulations! You are now booting your newly installed operating system directly from eMMC on the DragonBoard™ 410c!**
-
-
-
-
