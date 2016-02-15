@@ -4,15 +4,6 @@ This section show how to install the Linaro based Debian operating system to you
 
 ***
 
-**Some Useful Terminology**:
-- **Terminal**: Command line tool
-- **Directory**: File system cataloging structure (Folder), which can contain files and/or other folders.
-- **Extraction Directory**: Is the directory where an unzipped file can be found. In our case the unzipped image file
-- **lsblk**: Lists information about all available or the specified block devices
-- **cd**: Change Directory
-
-***
-
 ####**Step 1**: Prepare MicroSD card
 
 - Ensure data from mircoSD card is backed up
