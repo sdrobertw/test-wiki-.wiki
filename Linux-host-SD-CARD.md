@@ -90,7 +90,7 @@ cd dragonboard410c_sdcard_install_debian-XX
 **Checklist:**
 
 - SD card inserted into host computer
-- Recall SD Card device name from **Step 2**
+- Recall SD Card device name from [**Step 2**](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-2-find-sd-card-device-name)
 - From within the dragonboard410c_sdcard_install_debian-XX folder, using the Terminal execute the following commands:
 
 **Execute:**
