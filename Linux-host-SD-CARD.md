@@ -102,7 +102,7 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 **Note:**
 
 - `if=db410c_sd_install_debian.img`: should match the name of the image that was downloaded.
-- `of=/dev/XXX`: XXX should match the name of the SD Card device name from **Step 2**. Be sure to use the device name with out the partition.
+- `of=/dev/XXX`: XXX should match the name of the SD Card device name from [**Step 2**](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-2-find-sd-card-device-name). Be sure to use the device name with out the partition.
 - This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
 - Once SD card is done flashing, remove from host computer and set aside for **Step 8**
 
@@ -125,7 +125,7 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 - This process can take a few minutes to complete
 - Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
 
-Before clicking "OK" button:
+Before clicking "OK":
 
 - Remove the SD Card
 - Set S6 switch on DragonBoard™ 410c to `0-0-0-0`, all switches should be set to "OFF"
