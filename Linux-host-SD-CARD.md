@@ -37,7 +37,7 @@ lsblk
 **Step 3**: Download _Debian SD Card Install Image_
 
 - Debian SD Card Install Image
-   - [Direct Download]() - Downloads pre-built SD Card image directly from this wiki
+   - [Direct Download]() - Downloads pre-built SD Card image directly without leaving wiki
    - [Build Folder]() - Take you to build folder located at builds.96Boards.org
 - Remember the directory where file is downlaoded
 
