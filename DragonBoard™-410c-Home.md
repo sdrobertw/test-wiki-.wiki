@@ -22,8 +22,8 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 
 #### Builds
 - [Reference Platform Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform)
-- [Linaro Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard-410c-Member-Builds)
-- [Qualcomm® Builds](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard-410c-Qualcomm-Builds)
+- [Linaro Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
+- [Qualcomm® Builds](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
 
 ***
 #### User Guides
