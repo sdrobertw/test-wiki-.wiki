@@ -24,8 +24,9 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 ***
 #### User Guides
 
-- [Linux User Guide](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf)
-- [Android User Guide](https://github.com/96boards/documentation/blob/master/dragonboard410c/AndroidUserGuide_DragonBoard.pdf)
+- Linux User Guide ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf)
+ / [**Download PDF**](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf))
+- Android User Guide ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/AndroidUserGuide_DragonBoard.pdf) / [**Download PDF**](https://github.com/96boards/documentation/blob/master/dragonboard410c/AndroidUserGuide_DragonBoard.pdf))
 
 ***
 
