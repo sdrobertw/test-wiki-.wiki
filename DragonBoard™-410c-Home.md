@@ -13,8 +13,6 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 ***
 
 [<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="150" height="105" />]()
-[<img src="http://i.imgur.com/sGgyPpT.png" data-canonical-src="http://i.imgur.com/sGgyPpT.png" width="150" height="105" />]()
-[<img src="http://i.imgur.com/E1vGqle.png" data-canonical-src="http://i.imgur.com/E1vGqle.png" width="150" height="105" />]()
 
 
 
