@@ -45,8 +45,9 @@ lsblk
 
 ####**Step 4**: Unzip _Debian SD Card Install Image_
 
-- When unzipped, this download will be a folder with the falling contents:
-   - 
+- When unzipped, this download will be a folder with the falling contents
+   - Linaro/Debian Install Image (.img)
+   - Readme
 
 ####**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal
 
