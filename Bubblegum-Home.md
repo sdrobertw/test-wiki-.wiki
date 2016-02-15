@@ -16,7 +16,6 @@ Welcome to the supporting documentation for [Bubblegum]()
 [<img src="http://i.imgur.com/k7aPNF8.png" data-canonical-src="http://i.imgur.com/k7aPNF8.png" width="150" height="105" />]()
 [<img src="http://i.imgur.com/HVsrI3N.png" data-canonical-src="http://i.imgur.com/HVsrI3N.png" width="150" height="105" />]()
 
-***
 
 ### Contents
 
