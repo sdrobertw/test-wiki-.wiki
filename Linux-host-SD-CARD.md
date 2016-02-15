@@ -1,6 +1,6 @@
 ## Linux Host
 
-In this section we will install the Linaro based Debian operating system to your DragonBoard™ 410c.
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using a Linux host computer.
 
 ***
 
@@ -108,8 +108,31 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 
 **Step 8**: Prepare DragonBoard™ 410c for SD card
 
-
-
 - Make sure DragonBoard™ 410c is unplugged from power
 - Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
-- 
+   - Please see "1.1 Board Overview" on page 7 from [DragonBoard™ 410c Hardware Manual](http://linaro.co/96b-hwm-db) if you cannot find S6
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power on the monitor
+- Plug a USB keyboard and/or mouse into either of the two USB connectors on the DragonBoard™ 410c
+- Insert the microSD card into the DragonBoard™ 410c
+- Plug power adaptor into DragonBoard™ 410c, wait for board to boot up.
+
+**Step 9**: Install Linaro/Debian onto DragonBoard™ 410c
+
+<img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
+
+- If **Steps 1 - 8** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
+- Select the image to install and click “Install” (or type “i”). OS will be installed into the eMMC memory
+- This process can take a few minutes to complete
+- Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
+
+Before clicking "OK" button:
+
+- Remove the SD Card
+- Set S6 switch on DragonBoard™ 410c to `0-0-0-0`, all switches should be set to "OFF"
+- Now click "OK" button and allow DragonBoard™ 410c to reboot.
+
+**Congratulations! You are now booting your newly installed operating system directly from eMMC on the DragonBoard™ 410c!**
+
+
+
+
