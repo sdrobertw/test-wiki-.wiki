@@ -3,7 +3,6 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<<< Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
 [<img src="http://i.imgur.com/0e7lsoO.png" data-canonical-src="http://i.imgur.com/0e7lsoO.png" width="140" height="105" />]()
-[<img src="http://i.imgur.com/6ETEXg8.png" data-canonical-src="http://i.imgur.com/6ETEXg8.png" width="100" height="100" />]() 
 [<img src="http://i.imgur.com/dGuIBpa.png" data-canonical-src="http://i.imgur.com/dGuIBpa.png" width="140" height="105" />]()
 
 [**Read About HiKey**](https://github.com/sdrobertw/test-wiki-/wiki/About-HiKey)
