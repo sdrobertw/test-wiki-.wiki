@@ -4,7 +4,7 @@ Welcome to the supporting documentation for [Bubblegum]()
 
 ***
 
-[<img src="http://i.imgur.com/pfNT3jb.png" data-canonical-src="http://i.imgur.com/pfNT3jb.png" width="220" height="150" />]()
+[<img src="http://i.imgur.com/pfNT3jb.png" data-canonical-src="http://i.imgur.com/pfNT3jb.png" width="140" height="105" />]()
 
 [Read About Bubblegum]()
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="50" height="20" />]()
