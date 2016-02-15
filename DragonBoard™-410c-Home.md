@@ -5,8 +5,7 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 ***
 
 [<img src="http://i.imgur.com/VH1IfZC.png" data-canonical-src="http://i.imgur.com/VH1IfZC.png" width="140" height="105" />]()
-[<img src="http://i.imgur.com/sGgyPpT.png" data-canonical-src="http://i.imgur.com/sGgyPpT.png" width="140" height="105" />]()
-[<img src="http://i.imgur.com/E1vGqle.png" data-canonical-src="http://i.imgur.com/E1vGqle.png" width="140" height="105" />]()
+
 
 [**Read About DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/About-DragonBoard™-410c)
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="20" height="20" />]()
