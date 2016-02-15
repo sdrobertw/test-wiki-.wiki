@@ -58,13 +58,11 @@ cd <extraction directory>
 cd /home/YourUserName/Downloads
 ```
 
-**Step 6**: Install Image onto SD Card
+**Step 6**: Locate SD Card Install Image
 
-- Use host computer
-- Use "Terminal" application
 - Make sure you are in the extraction directory
 
-**Unzipped "Debian SD Card Install Image" folder should be listed in your directory. Type `ls` from command line for a list of files that can be found in your current directory**:
+**Unzipped Debian SD Card download will be a folder. This folder should be listed in your directory. Type `ls` from command line for a list of files that can be found in your current directory**:
 
 ```shell
 ls
@@ -73,7 +71,7 @@ ls
 dragonboard410c_sdcard_install_debian-XX
 ```
 
-- dragonboard410c_sdcard_install_debian-XX, where XX represents the Debian release number
+- Unzipped folder should be called dragonboard410c_sdcard_install_debian-XX, where XX represents the Debian release number
 - `cd` into this directory
 
 ```shell
@@ -84,8 +82,22 @@ cd dragonboard410c_sdcard_install_debian-XX
    - `db410c_sd_install_debian.img`
 - This `.img` file is what will be flashed to your SD Card.
 
-**Step 7**:
+**Step 7**: Install Image onto SD Card
 
+**Checklist:**
 
+- SD card inserted into host computer
+- Recall SD Card device name from **Step 2**
+- From within the dragonboard410c_sdcard_install_debian-XX folder, using Terminal execute the following commands:
 
+```shell
+sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+```
 
+**Note:**
+
+- `if=db410c_sd_install_debian.img`: should match the name of the image that was downloaded.
+- `of=/dev/XXX`: XXX should match the name of the SD Card device name from **Step 2**. Be sure to use the device name with out the partition.
+- This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
+
+**Step 8**:
