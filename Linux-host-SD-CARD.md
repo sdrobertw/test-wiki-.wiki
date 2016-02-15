@@ -1,6 +1,17 @@
 ## Linux Host
 
 This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using a Linux host computer.
+***
+
+[*Step 1**: Prepare MicroSD card](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-1-prepare-microsd-card)
+[**Step 2**: Find SD Card Device name](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-2-find-sd-card-device-name)
+[**Step 3**: Download _Debian SD Card Install Image_](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-3-download-debian-sd-card-install-image)
+[**Step 4**: Unzip _Debian SD Card Install Image_](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-4-unzip-debian-sd-card-install-image)
+[**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-5-go-to-directory-with-debian-sd-card-install-image-folder-using-terminal)
+[**Step 6**: Locate SD Card Install Image](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-6-locate-sd-card-install-image)
+[**Step 7**: Install Image onto SD Card](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-7-install-image-onto-sd-card)
+[**Step 8**: Prepare DragonBoard™ 410c with SD card](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-8-prepare-dragonboard-410c-with-sd-card)
+[**Step 9**: Install Linaro/Debian onto DragonBoard™ 410c](https://github.com/sdrobertw/test-wiki-/wiki/Linux-host-SD-CARD#step-9-install-linarodebian-onto-dragonboard-410c)
 
 ***
 
