@@ -43,6 +43,9 @@ lsblk
 
 **Step 4**: Unzip _Debian SD Card Install Image_
 
+- When unzipped, this download will be a folder with the falling contents:
+   - 
+
 **Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal
 
 - Use host computer
