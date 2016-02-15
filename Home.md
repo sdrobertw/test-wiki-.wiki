@@ -16,11 +16,15 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 - [Bubblegum](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum-Home)
 
 ***
+#### Hardware Specifications
 
-#### Read More
-- [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
 - [Consumer Edition (CE) Specification]()
 - [Enterprise Edition (EE) Specification]()
+
+***
+#### Read More
+
+- [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
 - [Internet Sharing over USB]()
 
 ***
