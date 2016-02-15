@@ -16,7 +16,9 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 - [Bubblegum](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum-Home)
 
 ***
-#### 
+#### How to Guides
+
+- [Internet Sharing over USB]()
 
 ***
 #### Hardware Specifications
@@ -28,7 +30,6 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 #### Read More
 
 - [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
-- [Internet Sharing over USB]()
 
 ***
 
