@@ -91,7 +91,9 @@ cd dragonboard410c_sdcard_install_debian-XX
 
 - SD card inserted into host computer
 - Recall SD Card device name from **Step 2**
-- From within the dragonboard410c_sdcard_install_debian-XX folder, using Terminal execute the following commands:
+- From within the dragonboard410c_sdcard_install_debian-XX folder, using the Terminal execute the following commands:
+
+**Execute:**
 
 ```shell
 sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxfer
@@ -102,5 +104,12 @@ sudo dd if=db410c_sd_install_debian.img of=/dev/XXX bs=4M oflag=sync status=noxf
 - `if=db410c_sd_install_debian.img`: should match the name of the image that was downloaded.
 - `of=/dev/XXX`: XXX should match the name of the SD Card device name from **Step 2**. Be sure to use the device name with out the partition.
 - This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
+- Once SD card is done flashing, remove from host computer and set aside for **Step 8**
 
-**Step 8**:
+**Step 8**: Prepare DragonBoard™ 410c for SD card
+
+
+
+- Make sure DragonBoard™ 410c is unplugged from power
+- Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
+- 
