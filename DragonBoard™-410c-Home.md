@@ -32,6 +32,12 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 
 #### Hardware
 
+- Hardware Manual ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/HardwareManual_DragonBoard.pdf)
+ / [**Download PDF**](http://linaro.co/96b-hwm-db))
+- Schematics ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/Schematics_DragonBoard.pdf) / [**Download PDF**](http://linaro.co/db410c-schematics))
+- BOM ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/DragonBoard410c_BOM.pdf) / [**Download PDF**](http://linaro.co/dragonboard410c-bom))
+
+
 - [Hardware Manual](http://linaro.co/96b-hwm-db)
 - [Schematics](http://linaro.co/db410c-schematics)
 - [BOM](http://linaro.co/dragonboard410c-bom)
