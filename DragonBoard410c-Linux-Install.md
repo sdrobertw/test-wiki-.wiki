@@ -423,7 +423,7 @@ This section show how to install the Linaro based Debian operating system to you
 
 <img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
-- If **Steps 1 - 8** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
+- If **Steps 1 - 6** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
 - Select the image to install and click “Install” (or type “i”). OS will be installed into the eMMC memory
 - This process can take a few minutes to complete
 - Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
