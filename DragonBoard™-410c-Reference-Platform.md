@@ -6,8 +6,16 @@
 **For all previous releases, please** <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/" target="_blank">**click here**</a>
 
 ***
+#### Skip to your Member Group
 
-#### Latest Debian Reference Platform - Pre-Built
+[Enterprise Group (LEG)]()
+[Networking Group (LNG)]()
+[Home Group (LHG)]()
+[Mobile Group (LMG)]()
+[Community Board Group (LCG)]()
+
+***
+#### Latest Pre-Built Debian Reference Platform - Linaro Enterprise Group
 
 **Download and Install:**
 
@@ -27,6 +35,91 @@ Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/release
   * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
 
 ***
+
+#### Latest Pre-Built Debian Reference Platform - Linaro Networking Group
+
+**Download and Install:**
+
+Bootloader: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Boot: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+
+[**Install instructions**](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Install)
+
+***
+
+#### Latest Debian Reference Platform - Build from Source
+
+  * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
+
+***
+
+#### Latest Pre-Built Debian Reference Platform - Linaro Home Group
+
+**Download and Install:**
+
+Bootloader: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Boot: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+
+[**Install instructions**](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Install)
+
+***
+
+#### Latest Debian Reference Platform - Build from Source
+
+  * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
+
+***
+
+#### Latest Pre-Built Debian Reference Platform - Linaro Mobile Group
+
+**Download and Install:**
+
+Bootloader: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Boot: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+
+[**Install instructions**](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Install)
+
+***
+
+#### Latest Debian Reference Platform - Build from Source
+
+  * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
+
+***
+
+#### Latest Pre-Built Debian Reference Platform - Linaro Community Board Group
+
+**Download and Install:**
+
+Bootloader: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Boot: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+
+[**Install instructions**](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Install)
+
+***
+
+#### Latest Debian Reference Platform - Build from Source
+
+  * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
+
+***
+
 
 #### Read more
 
