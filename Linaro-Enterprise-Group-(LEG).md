@@ -26,3 +26,9 @@ Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/release
   * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
 
 ***
+
+#### Read more
+
+- [Known issues](https://github.com/96boards/documentation/wiki/RPB-15.12-Known-Issues#debian)
+- [Test Report](https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/CE-Debian-RPB-15.12-Dragonboard410c-TestReport.pdf)
+***
