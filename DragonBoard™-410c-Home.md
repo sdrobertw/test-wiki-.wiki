@@ -17,7 +17,7 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 ***
 
 #### Builds
-- Reference Platform Builds [(**Debian**)](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
+- Reference Platform Builds [(**Debian**)](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Debian)
 - Linaro Builds [(**Debian**)](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
 - Qualcomm® Builds [(**Android**)](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
 
