@@ -6,7 +6,7 @@
 **For all previous releases, please** <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/" target="_blank">**click here**</a>
 
 ***
-#### Skip to your Member Group
+#### Go to your Member Group
 
 - [Enterprise Group (LEG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Enterprise-Group-(LEG))
 - [Networking Group (LNG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Networking-Group-(LNG))
