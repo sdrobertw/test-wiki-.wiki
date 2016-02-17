@@ -8,14 +8,15 @@
 ***
 #### Skip to your Member Group
 
-[Enterprise Group (LEG)]()
-[Networking Group (LNG)]()
-[Home Group (LHG)]()
-[Mobile Group (LMG)]()
-[Community Board Group (LCG)]()
+- [Enterprise Group (LEG)]()
+- [Networking Group (LNG)]()
+- [Home Group (LHG)]()
+- [Mobile Group (LMG)]()
+- [Community Board Group (LCG)]()
 
 ***
-#### Latest Pre-Built Debian Reference Platform - Linaro Enterprise Group
+### Linaro Enterprise Group
+#### Latest Pre-Built Debian Reference Platform
 
 **Download and Install:**
 
