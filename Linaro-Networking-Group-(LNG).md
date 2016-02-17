@@ -4,3 +4,26 @@
 [<img src="http://i.imgur.com/1PN3rX8.png" data-canonical-src="http://i.imgur.com/1PN3rX8.png" width="150" height="150" />]()
 
 **For all previous releases, please** <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/" target="_blank">**click here**</a>
+
+***
+
+#### Latest Pre-Built Debian Reference Platform - Linaro Networking Group
+
+**Download and Install:**
+
+Bootloader: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Boot: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+Rootfs: ( [**Direct Download**]() / <a href="https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/15.12/" target="_blank">**Build Folder**</a> )
+
+
+[**Install instructions**](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Install)
+
+***
+
+#### Latest Debian Reference Platform - Build from Source
+
+  * [Build from source](https://github.com/96boards/documentation/wiki/CE-Debian-RPB-Dragonboard410c-15.12-Build)
+
+***
