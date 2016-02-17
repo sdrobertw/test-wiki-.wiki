@@ -64,7 +64,13 @@ Skip to the [Install Debian Using Fastboot](https://github.com/sdrobertw/test-wi
 # Install Debian using SD Card
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
 
-#### Step 3: Choose your Host Machine
+#### Step 3: Download file(s) and Choose your Host Machine
+
+##**Download:**
+
+Debian SD Card Install Image ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+
+##**Choose Host Computer:**
 
 - [**Linux Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host)
 - [**Mac OSX Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host)
