@@ -87,7 +87,7 @@ This section show how to install the Linaro based Debian operating system to you
 
 - [**Step 1**: Prepare MicroSD card]()
 - [**Step 2**: Find SD Card Device name]()
-- [**Step 3**: Download _Debian SD Card Install Image_]()
+- [**Step 3**: Recall Download Location]()
 - [**Step 4**: Unzip _Debian SD Card Install Image_]()
 - [**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal]()
 - [**Step 6**: Locate SD Card Install Image]()
@@ -118,16 +118,13 @@ lsblk
 - Note the newly recognized disk. This will be your SD card.
 - **Remember** your SD card device name, it will be needed in **Step 7**.
 
-####**Step 3**: Download _Debian SD Card Install Image_
+####**Step 3**: Recall Download Location
 
-- Debian SD Card Install Image
-   - [Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) - Downloads pre-built SD Card image directly without leaving wiki
-   - [Build Folder]() - Take you to build folder located at builds.96Boards.org
-- Remember the directory where file is downlaoded
+- Location of download will be needed in later steps
 
 ####**Step 4**: Unzip _Debian SD Card Install Image_
 
-- When unzipped, this download will be a folder with the falling contents
+- When unzipped, you will have a folder with the following contents:
    - Linaro/Debian Install Image (.img)
    - Readme
 
@@ -229,7 +226,7 @@ This section show how to install the Linaro based Debian operating system to you
 
 - [**Step 1**: Prepare MicroSD card]()
 - [**Step 2**: Find SD Card Device name]()
-- [**Step 3**: Download _Debian SD Card Install Image_]()
+- [**Step 3**: Recall Download Location]()
 - [**Step 4**: Unzip _Debian SD Card Install Image_]()
 - [**Step 5**: Go to directory with _Debian SD Card Install Image_ folder using Terminal]()
 - [**Step 6**: Locate SD Card Install Image]()
@@ -260,12 +257,9 @@ diskutil list
 - Note the newly recognized disk. This will be your SD card.
 - **Remember** your SD card device name, it will be needed in **Step 7**.
 
-####**Step 3**: Download _Debian SD Card Install Image_
+####**Step 3**: Recall Download Location
 
-- Debian SD Card Install Image
-   - [Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) - Downloads pre-built SD Card image directly without leaving wiki
-   - [Build Folder]() - Take you to build folder located at builds.96Boards.org
-- Remember the directory where file is downlaoded
+- Location of download will be needed in later steps
 
 ####**Step 4**: Unzip _Debian SD Card Install Image_
 
@@ -369,7 +363,7 @@ This section show how to install the Linaro based Debian operating system to you
 ***
 
 - [**Step 1**: Prepare MicroSD card]()
-- [**Step 2**: Download _Debian SD Card Install Image_]()
+- [**Step 2**: Recall Download Location]()
 - [**Step 3**: Unzip _Debian SD Card Install Image_]()
 - [**Step 4**: Download the Win32DiskImager tool]()
 - [**Step 5**: Use Win32DiskImager tool to flash Debian onto SD Card]()
@@ -383,10 +377,9 @@ This section show how to install the Linaro based Debian operating system to you
 - Ensure data from mircoSD card is backed up
 - Everything on microSD card will be lost by the end of this procedure.
 
-####**Step 2**: Download _Debian SD Card Install Image_
+####**Step 2**: Recall Download Location
 
-- Debian SD Card Install Image ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / <a href="http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/" target="_blank">Build Folder</a>)
-- Remember the directory where file is downloaded
+- Location of download will be needed in later steps
 
 ####**Step 3**: Unzip _Debian SD Card Install Image_
 
@@ -449,7 +442,19 @@ Before clicking "OK":
 # Install Debian Using Fastboot
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
 
-#### Step 3: Choose your Host Machine
+#### Step 3: Download file(s) and Choose your Host Machine
+
+##**Download bootloader and boot image:**
+
+- Debian Bootloader ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+- Debian Boot ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+
+## Choose one Root file system and download:
+
+- Debian Rootfs (Desktop) ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+- Debian Rootfs (Command line) ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+
+##**Choose Host Computer:**
 
 - [**Linux Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host-1)
 - [**Mac OSX Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
