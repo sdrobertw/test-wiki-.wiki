@@ -21,13 +21,6 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 [<img src="http://i.imgur.com/dnsIEuC.png" data-canonical-src="http://i.imgur.com/dnsIEuC.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Qualcomm-Home)
 
 ***
-
-#### Builds
-- Reference Platform Builds [(**Debian**)](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Debian)
-- Linaro Builds [(**Debian**)](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
-- Qualcomm® Builds [(**Android**)](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
-
-***
 #### User Guides
 
 - Linux User Guide ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf)
