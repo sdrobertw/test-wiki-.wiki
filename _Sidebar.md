@@ -8,12 +8,12 @@
    - [Enterprise Edition (EE) Specification]()
    - [Internet Sharing over USB]()
 
--[DragonBoard™ 410c Action Items](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Action-Items)
+- [DragonBoard™ 410c Action Items](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Action-Items)
    - 1
    - 2
--[HiKey Action Items](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Action-Items)
+- [HiKey Action Items](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Action-Items)
    - 1
    - 2
--[Bubblegum96 Action Items](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum96-Action-Items)
+- [Bubblegum96 Action Items](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum96-Action-Items)
    - 1
    - 2
