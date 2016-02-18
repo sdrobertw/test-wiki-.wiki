@@ -14,8 +14,8 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 ***
 
 #### Builds
-[<img src="http://i.imgur.com/jl4GG0d.png" data-canonical-src="http://i.imgur.com/jl4GG0d.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
-[<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Linaro-Home)
+[<img src="http://i.imgur.com/jl4GG0d.png" data-canonical-src="http://i.imgur.com/jl4GG0d.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Reference-Platform-Home)
+[<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Linaro-Home)
 
 ***
 
