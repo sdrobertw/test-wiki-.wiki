@@ -7,6 +7,11 @@
 [<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />]()
 
 ***
+### Download SD Card Image
+
+- Debian SD Card Image ([Direct Download]() / [Build Folder]())
+
+***
 ### Choose your Host Machine
 
 - [Linux]()
