@@ -1,23 +1,22 @@
 [<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home#builds)
 
-<a href="developer.qualcomm.com" target="_blank"><img src="http://i.imgur.com/eQRLd4I.png" data-canonical-src="http://i.imgur.com/eQRLd4I.png" width="80" height="100" /></a>
+[<img src="http://i.imgur.com/dnsIEuC.png" data-canonical-src="http://i.imgur.com/dnsIEuC.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/yRQKDI6.png" data-canonical-src="http://i.imgur.com/yRQKDI6.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/7wy1996.png" data-canonical-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />]()
 
-
-
-
-### Contents
 
 ***
+#### Choose your Method of Installation
 
-#### Installation Guides
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />]()
 
-- [DragonBoard™ 410c Android Installation Guide](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard-410c-Android-Install)
 
-***
 
-#### Build from Source
 
-- [Android]()
+
+
 
 
 ***
