@@ -11,6 +11,6 @@
 ***
 **Choose a different Build:**
 
-[<img src="http://i.imgur.com/jl4GG0d.png" data-canonical-src="http://i.imgur.com/jl4GG0d.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-Home)
+[<img src="http://i.imgur.com/jl4GG0d.png" data-canonical-src="http://i.imgur.com/jl4GG0d.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Reference-Platform-Home)
 
 ***
