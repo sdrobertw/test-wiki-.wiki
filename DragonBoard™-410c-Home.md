@@ -25,17 +25,17 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 ***
 #### User Guides
 
-- Linux User Guide ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf)
+- Linux User Guide ([**View**](https://github.com/96boards/documentation/blob/master/dragonboard410c/LinuxUserGuide_DragonBoard.pdf)
  / [**Download PDF**](http://linaro.co/96b-linuxuserguide))
-- Android User Guide ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/AndroidUserGuide_DragonBoard.pdf) / [**Download PDF**](http://linaro.co/96b-androiduserguide))
+- Android User Guide ([**View**](https://github.com/96boards/documentation/blob/master/dragonboard410c/AndroidUserGuide_DragonBoard.pdf) / [**Download PDF**](http://linaro.co/96b-androiduserguide))
 
 ***
 
 #### Hardware
 
-- Hardware Manual ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/HardwareManual_DragonBoard.pdf)
+- Hardware Manual ([**View**](https://github.com/96boards/documentation/blob/master/dragonboard410c/HardwareManual_DragonBoard.pdf)
  / [**Download PDF**](http://linaro.co/96b-hwm-db))
-- Schematics ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/Schematics_DragonBoard.pdf) / [**Download PDF**](http://linaro.co/db410c-schematics))
-- BOM ([**Github**](https://github.com/96boards/documentation/blob/master/dragonboard410c/DragonBoard410c_BOM.pdf) / [**Download PDF**](http://linaro.co/dragonboard410c-bom))
+- Schematics ([**View**](https://github.com/96boards/documentation/blob/master/dragonboard410c/Schematics_DragonBoard.pdf) / [**Download PDF**](http://linaro.co/db410c-schematics))
+- BOM ([**View**](https://github.com/96boards/documentation/blob/master/dragonboard410c/DragonBoard410c_BOM.pdf) / [**Download PDF**](http://linaro.co/dragonboard410c-bom))
 
 ***
