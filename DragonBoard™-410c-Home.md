@@ -26,7 +26,11 @@ Welcome to the supporting documentation for [DragonBoard™ 410c](https://www.96
 
 [<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Debian)
 [<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
-[<img src="http://i.imgur.com/7wy1996.png" data-canonical-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
+[<img src="http://i.imgur.com/7wy1996.png" data-canoncal-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
+
+[<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Debian)
+[<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
+[<img src="http://i.imgur.com/7wy1996.png" data-canoncal-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
 
 ***
 
