@@ -1,4 +1,4 @@
-[<<< Back to DragonBoard™ 410c Member Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
+[<<< Back to DragonBoard™ 410c Linaro Builds](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Linaro-Home)
 # Dragonboard™ 410c Linux Installation Guide
 
 
