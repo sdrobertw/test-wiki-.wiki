@@ -16,20 +16,5 @@
 
 
 
-
-
-
 ***
 
-
-#### Go to your Member Group
-
-- [Enterprise Group (LEG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Enterprise-Group-(LEG))
-- [Networking Group (LNG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Networking-Group-(LNG))
-- [Home Group (LHG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Home-Group-(LHG))
-- [Mobile Group (LMG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Mobile-Group-(LMG))
-- [Community Board Group (LCG)](https://github.com/sdrobertw/test-wiki-/wiki/Linaro-Community-Board-Group-(LCG))
-
-**Read about Member Groups** <a href="http://www.linaro.org/members/" target="_blank">**here**</a>
-
-***
