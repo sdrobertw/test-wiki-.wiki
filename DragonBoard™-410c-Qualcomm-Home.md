@@ -3,7 +3,9 @@
 ***
 #### Builds
 [<img src="http://i.imgur.com/dnsIEuC.png" data-canonical-src="http://i.imgur.com/dnsIEuC.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
+[<img src="http://i.imgur.com/znkTVHx.png" data-canoncal-src="http://i.imgur.com/znkTVHx.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
 [<img src="http://i.imgur.com/7wy1996.png" data-canoncal-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Builds)
+
 ***
 **Choose a different Build:**
 
