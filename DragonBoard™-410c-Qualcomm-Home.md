@@ -3,7 +3,7 @@
 ***
 #### Build Options
 [<img src="http://i.imgur.com/dnsIEuC.png" data-canonical-src="http://i.imgur.com/dnsIEuC.png" width="125" height="157" />]()
-[<img src="http://i.imgur.com/ekSmV4o.png" data-canonical-src="http://i.imgur.com/ekSmV4o.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
+[<img src="http://i.imgur.com/qd8LfMd.png" data-canonical-src="http://i.imgur.com/qd8LfMd.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
 [<img src="http://i.imgur.com/7wy1996.png" data-canoncal-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-Qualcomm-Android)
 
 ***
