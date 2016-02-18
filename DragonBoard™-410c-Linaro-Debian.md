@@ -1,19 +1,22 @@
 [<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home#builds)
 
-<a href="www.96boards.org" target="_blank"><img src="http://i.imgur.com/AAo3341.png" data-canonical-src="http://i.imgur.com/AAo3341.png" width="80" height="100" /></a>
+[<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
+[<img src="http://i.imgur.com/yRQKDI6.png" data-canonical-src="http://i.imgur.com/yRQKDI6.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
+[<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
 
-### Contents
-
-***
-
-#### Installation Guides
-
-- [DragonBoard™ 410c Linux Installation Guide](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Linux-Install)
 
 ***
+#### Choose your Method of Installation
 
-#### Build from Source
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />]()
 
-- [Linaro/Debian]()
+
+
+
+
+
+
 
 ***
