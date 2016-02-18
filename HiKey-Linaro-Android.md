@@ -1,1 +1,22 @@
 [<<< Back to HiKey Linaro Home](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Linaro-Home)
+
+[<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/yRQKDI6.png" data-canonical-src="http://i.imgur.com/yRQKDI6.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/7wy1996.png" data-canonical-src="http://i.imgur.com/7wy1996.png" width="125" height="157" />]()
+
+
+***
+#### Choose your Method of Installation
+
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />]()
+
+
+
+
+
+
+
+
+***
