@@ -11,10 +11,15 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<img src="http://i.imgur.com/HylpkcV.png" data-canonical-src="http://i.imgur.com/HylpkcV.png" width="30" height="20" />]()
 [**Compare Builds**](https://github.com/sdrobertw/test-wiki-/wiki/Compare-Builds)
 
-### Contents
+***
 
+#### Builds
+[<img src="http://i.imgur.com/jl4GG0d.png" data-canonical-src="http://i.imgur.com/jl4GG0d.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
+[<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Linaro-Home)
 
 ***
+
+
 
 #### Builds
 - Reference Platform Builds ([**Debian**](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-Debian) / [**AOSP**](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-AOSP))
