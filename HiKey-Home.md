@@ -18,15 +18,6 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Linaro-Home)
 
 ***
-
-
-
-#### Builds
-- Reference Platform Builds ([**Debian**](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-Debian) / [**AOSP**](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-RPB-AOSP))
-- [Linaro Builds]()
-
-
-***
 #### User Guides
 
 - [HiKey Manual](https://github.com/96boards/documentation/blob/master/hikey/HiKey_User_Guide_Rev0.2.pdf?raw=true)
