@@ -3,8 +3,10 @@ Welcome to the supporting documentation for [HiKey](https://www.96boards.org/pro
 [<<< Back to 96Boards Documentation Home](https://github.com/sdrobertw/test-wiki-/wiki)
 
 [<img src="http://i.imgur.com/0e7lsoO.png" data-canonical-src="http://i.imgur.com/0e7lsoO.png" width="140" height="105" />]()
-[<img src="http://i.imgur.com/znkTVHx.png" data-canonical-src="http://i.imgur.com/znkTVHx.png" width="140" height="105" />]()
+[<img src="http://i.imgur.com/rn5plMv.png" data-canonical-src="http://i.imgur.com/rn5plMv.png" width="140" height="105" />]()
 [<img src="http://i.imgur.com/dGuIBpa.png" data-canonical-src="http://i.imgur.com/dGuIBpa.png" width="140" height="105" />]()
+[<img src="http://i.imgur.com/g6dNkOP.png" data-canonical-src="http://i.imgur.com/g6dNkOP.png" width="140" height="105" />]()
+
 
 
 
