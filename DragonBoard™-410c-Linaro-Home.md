@@ -5,7 +5,7 @@
 
 [<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />]()
 [<img src="http://i.imgur.com/ekSmV4o.png" data-canonical-src="http://i.imgur.com/ekSmV4o.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Member-Builds)
-[<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Debian)
+[<img src="http://i.imgur.com/OQGR5yY.png" data-canonical-src="http://i.imgur.com/OQGR5yY.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Linaro-Debian)
 ***
 **Choose a different Build:**
 
