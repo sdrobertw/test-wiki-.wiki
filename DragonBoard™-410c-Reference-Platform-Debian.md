@@ -1,7 +1,6 @@
 [<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home#builds)
 
-[<img src="http://i.imgur.com/o3kSyth.png" data-canonical-src="http://i.imgur.com/o3kSyth.png" width="220" height="150" />]()
-[<img src="http://i.imgur.com/1PN3rX8.png" data-canonical-src="http://i.imgur.com/1PN3rX8.png" width="150" height="150" />]()
+<a href="developer.qualcomm.com" target="_blank"><img src="http://i.imgur.com/fm8aZMc.png" data-canonical-src="http://i.imgur.com/fm8aZMc.png" width="80" height="100" /></a>
 
 
 ***
