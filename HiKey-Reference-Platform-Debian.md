@@ -10,6 +10,6 @@
 ***
 #### Choose your Method of Installation
 
-[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />]()
-[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />]()
-[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />]()
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Reference-Platform-Debian-SD)
+[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Reference-Platform-Debian-Fastboot)
+[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Reference-Platform-Debian-Source)
