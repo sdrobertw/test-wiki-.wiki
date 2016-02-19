@@ -9,7 +9,7 @@
 ***
 #### Choose your Method of Installation
 
-[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />](https://github.com/96boards/documentation/wiki/DragonBoard™-410c-RP-Debian-SD)
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />](https://github.com/96boards/documentation/wiki/DragonBoard™-410c-Linaro-Debian-SD)
 [<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />](https://github.com/96boards/documentation/wiki/DragonBoard™-410c-Linaro-Debian-Fastboot)
 
 
