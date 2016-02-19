@@ -1,7 +1,7 @@
 [<<< Back to HiKey Home](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Home)
 
 ***
-#### Build Options
+#### Your Build Choice
 [<img src="http://i.imgur.com/7rrS2JR.png" data-canonical-src="http://i.imgur.com/7rrS2JR.png" width="125" height="157" />]()
 
 ***
