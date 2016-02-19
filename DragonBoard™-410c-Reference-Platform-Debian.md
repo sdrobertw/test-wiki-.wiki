@@ -1,4 +1,4 @@
-[<<< Back to DragonBoard™ 410c Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home#builds)
+[<<< Back to DragonBoard™ 410c RP Home](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Reference-Platform-Home)
 
 ***
 
