@@ -10,9 +10,9 @@
 ***
 #### Choose your Method of Installation
 
-[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-QC-Android-SD)
-[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-QC-Android-Fastboot)
-[<img src="http://i.imgur.com/kyCyklj.png" data-canonical-src="http://i.imgur.com/kyCyklj.png" width="125" height="157" />](https://github.com/sdrobertw/test-wiki-/wiki/Dragonboard™-410c-QC-Android-Source)
+[<img src="http://i.imgur.com/g8N21m1.png" data-canonical-src="http://i.imgur.com/g8N21m1.png" width="125" height="157" />](https://github.com/96boards/documentation/wiki/Dragonboard™-410c-QC-Android-SD)
+[<img src="http://i.imgur.com/tXXN5bZ.png" data-canonical-src="http://i.imgur.com/tXXN5bZ.png" width="125" height="157" />](https://github.com/96boards/documentation/wiki/Dragonboard™-410c-QC-Android-Fastboot)
+
 
 
 
