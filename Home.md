@@ -18,7 +18,7 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 - [HiKey](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Home)
 - [Bubblegum](https://github.com/sdrobertw/test-wiki-/wiki/Bubblegum-Home)
 
-[**Compare 96Boards**](https://github.com/sdrobertw/test-wiki-/wiki/Compare-96Boards)
+[**Compare 96Boards**]()
 
 ***
 
