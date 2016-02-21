@@ -82,7 +82,7 @@ Debian SD Card Install Image ([Direct Download](http://builds.96boards.org/relea
 
 ## Linux Host
 
-This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using a Linux host computer.
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the SD Card method on a Linux host computer.
 ***
 
 - [**Step 1**: Prepare MicroSD card]()
@@ -120,7 +120,8 @@ lsblk
 
 ####**Step 3**: Recall Download Location
 
-- Location of download will be needed in later steps
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
 ####**Step 4**: Unzip _Debian SD Card Install Image_
 
@@ -221,7 +222,7 @@ Before clicking "OK":
 
 ## Mac OS X Host
 
-This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using a Mac OS X host computer.
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the SD Card method on a Mac OS X host computer.
 ***
 
 - [**Step 1**: Prepare MicroSD card]()
@@ -259,7 +260,8 @@ diskutil list
 
 ####**Step 3**: Recall Download Location
 
-- Location of download will be needed in later steps
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
 ####**Step 4**: Unzip _Debian SD Card Install Image_
 
@@ -359,7 +361,7 @@ Before clicking "OK":
 
 ## Windows Host
 
-This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using a Windows host computer.
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the SD Card method on a Windows host computer.
 ***
 
 - [**Step 1**: Prepare MicroSD card]()
@@ -377,9 +379,10 @@ This section show how to install the Linaro based Debian operating system to you
 - Ensure data from mircoSD card is backed up
 - Everything on microSD card will be lost by the end of this procedure.
 
-####**Step 2**: Recall Download Location
+####**Step 3**: Recall Download Location
 
-- Location of download will be needed in later steps
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
 ####**Step 3**: Unzip _Debian SD Card Install Image_
 
@@ -442,17 +445,7 @@ Before clicking "OK":
 # Install Debian Using Fastboot
 [Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
 
-#### Step 3: Download file(s) and Choose your Host Machine
-
-##**Download bootloader and boot image:**
-
-- Debian Bootloader ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
-- Debian Boot ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
-
-## Download ONE Root File System:
-
-- Debian Rootfs (Desktop) ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
-- Debian Rootfs (Command line) ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/dragonboard410c_sdcard_install_debian*.zip) / [View Build Folder]())
+#### Step 3: Choose your Host Machine
 
 ##**Choose Host Computer:**
 
@@ -462,24 +455,16 @@ Before clicking "OK":
 
 
 ***
-
-
 ##Linux Host
 
-- [Getting Started]()
-- [Flash Bootloader into on-board eMMC]()
-- [Flash Linaro/Debian Release]()
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the fastboot method on a Linux host computer.
+***
 
-### Getting Started
+- [**Step 1**: ]()
+- [**Step 2**: ]()
+***
 
-This section will explain the fastboot method for installation of the Linux images onto
-the DragonBoard™ 410c. 
-
-Please watch this [optional video tutorial]() if you are having trouble following the document.
-
-**This is for advanced users that plan to be flashing many versions of the OS into the DragonBoard™ 410c.**
-
-**Prerequisites:**
+####**Step 1**:
 
 **Before we can start flashing the appropriate files onto you DragonBoard™ 410c**:
 
