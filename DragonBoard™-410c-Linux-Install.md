@@ -588,7 +588,7 @@ from eMMC on the DragonBoard™ 410c!**
 
 ## Mac OSX Host
 
-This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the fastboot method on a Linux host computer.
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the fastboot method on a Mac OS X host computer.
 
 ***
 
