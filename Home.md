@@ -30,6 +30,16 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 - [Sensors mezzanine]()
 
 ***
+#### Reference Software Platform
+
+- Read More
+- Quickstart
+- Feedback and Support
+- Recent News
+- Kernel Policy
+
+
+***
 
 #### "How to" Guides
 
