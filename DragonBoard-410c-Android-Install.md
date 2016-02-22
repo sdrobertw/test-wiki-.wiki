@@ -76,315 +76,399 @@ Skip to the [Install Android Using Fastboot]() to use this method.
 
 ## Linux Host
 
-- [Getting Started]()
-- [Install Image onto SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+This section show how to install the Android operating system to your DragonBoard™ 410c using the SD Card method on a Linux host computer.
+***
 
+- [**Step 1**: Prepare MicroSD card]()
+- [**Step 2**: Find SD Card Device name]()
+- [**Step 3**: Recall Download Location]()
+- [**Step 4**: Unzip _Android SD Card Install Image_]()
+- [**Step 5**: Go to directory with _Android SD Card Install Image_ folder using Terminal]()
+- [**Step 6**: Locate SD Card Install Image]()
+- [**Step 7**: Install Image onto SD Card]()
+- [**Step 8**: Prepare DragonBoard™ 410c with SD card]()
+- [**Step 9**: Install Android onto DragonBoard™ 410c]()
 
 ***
 
-This section is intended for users who would like to use the SD Card Method for Android installation with their Linux host machine.
+####**Step 1**: Prepare MicroSD card
 
+- Ensure data from mircoSD card is backed up
+- Everything on microSD card will be lost by the end of this procedure.
 
-### Getting Started
+####**Step 2**: Find SD Card Device name
 
-This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Linux development host.
+- Use host computer
+- Open "Terminal" application
+- Remove SD card from host computer and run the following command:
+```shell
+lsblk
+```
+- Note all recognized disk names
+- **Insert SD card** and run the following command (again):
+```shell
+lsblk
+```
+- Note the newly recognized disk. This will be your SD card.
+- **Remember** your SD card device name, it will be needed in **Step 7**.
 
-**Step 1**: Prepare MicroSD card
+####**Step 3**: Recall Download Location
 
-Make sure you have backed up all valuable data from SD card. Everything on SD card, prior to flashing Linux image, will be lost by the end of this procedure.
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
-**Step 2**: [Download Android SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/dragonboard410c_sdcard_install_android*.zip)
+####**Step 4**: Unzip _Android SD Card Install Image_
 
-**Step 3**: Unzip the downloaded install file
+- When unzipped, you will have a folder with the following contents:
+   - Android Install Image (.img)
+   - Readme
 
-> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives.
+####**Step 5**: Go to directory with _Android SD Card Install Image_ folder using Terminal
 
-Your SD card and install file should be ready! In the next section we will flash your install file onto your SD card.
-
-### Install Image onto SD Card
-
-> Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
-
-**From the command prompt on the host computer, enter the following sequence of commands:**
+- Use host computer
+- Open "Terminal" application
+- `cd` to the directory with your unzipped **Android SD Card Install Image**
 
 ```shell
-# cd to the directory the install file was extracted to
-$ cd <extraction directory>
+cd <extraction directory>
 
-$ sudo dd if=db410c_sd_install_android.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+#Example: 
+#<extraction directory> = /home/YourUserName/Downloads
+#For this example we assume the "Android SD Card Install Image" is in the Downloads folder.
+cd /home/YourUserName/Downloads
 ```
 
-**Warning:** Executing the sync flag command as outlined above is very
-important! Do not skip this step!
+####**Step 6**: Locate SD Card Install Image
 
-**Warning:** Be very careful not to overwrite your hard drive! In most
-cases, XXX will be mmcblk0 or sdb.
+- Make sure you are in the extraction directory
 
-**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name]())
+**Unzipped Android SD Card download will be a folder. This folder should be listed in your directory. Type `ls` from command line for a list of files that can be found in your current directory**:
 
-**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
+```shell
+ls
 
-### Flashing SD Card Image to the DragonBoard™ 410c
+#output
+dragonboard410c_sdcard_install_android
+```
 
-Once the image is written on the SD Card per the previous section,
-perform the following steps to flash the image into the eMMC memory on
-the DragonBoard™ 410c:
+- Unzipped folder should be called dragonboard410c_sdcard_install_android
+- `cd` into this directory
 
-- Make sure DragonBoard™ 410c is unplugged
+```shell
+cd dragonboard410c_sdcard_install_android
+```
+
+- Inside this folder you will find the install image
+   - `db410c_sd_install_android.img`
+- This `.img` file is what will be flashed to your SD Card.
+
+####**Step 7**: Install Image onto SD Card
+
+**Checklist:**
+
+- SD card inserted into host computer
+- Recall SD Card device name from [**Step 2**]()
+- From within the dragonboard410c_sdcard_install_android folder, using the Terminal execute the following commands:
+
+**Execute:**
+
+```shell
+sudo dd if=db410c_sd_install_android.img of=/dev/XXX bs=4M oflag=sync status=noxfer
+```
+
+**Note:**
+
+- `if=db410c_sd_install_android.img`: should match the name of the image that was downloaded.
+- `of=/dev/XXX`: XXX should match the name of the SD Card device name from [**Step 2**](). Be sure to use the device name with out the partition.
+- This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
+- Once SD card is done flashing, remove from host computer and set aside for **Step 8**
+
+####**Step 8**: Prepare DragonBoard™ 410c with SD card
+
+- Make sure DragonBoard™ 410c is unplugged from power
+- Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
+   - Please see "1.1 Board Overview" on page 7 from [DragonBoard™ 410c Hardware Manual](http://linaro.co/96b-hwm-db) if you cannot find S6
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power on the monitor
+- Plug a USB keyboard and/or mouse into either of the two USB connectors on the DragonBoard™ 410c
 - Insert the microSD card into the DragonBoard™ 410c
-- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
-- Plug a USB keyboard and/or mouse into either of the two USB
-  connectors on the DragonBoard™ 410c
-  
->Note: If no mouse is used, the keys in the parenthesis on the
-installer screen can be used to initiate install commands. For
-example “Install(i)” would be the “i” key on the keyboard. Arrow
-keys may also be used during the command initiation sequences.
+- Plug power adaptor into DragonBoard™ 410c, wait for board to boot up.
 
-- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
-  on the monitor
-- Connect the power cable to the DragonBoard™ 410c
-
-When the board powers up, it will boot into an installer similar to the
-figure below:
+####**Step 9**: Install Android onto DragonBoard™ 410c
 
 <img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
-- Select the image to install and then click on “Install” (or type
-  “i”) and the OS will be installed into the eMMC memory on the
-  DragonBoard™ 410c.
+- If **Steps 1 - 8** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
+- Select the image to install and click “Install” (or type “i”). OS will be installed into the eMMC memory
+- This process can take a few minutes to complete
+- Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
 
-After installation completes, a “Flashing has completed and OS has
-installed successfully....” message will appear on the HDMI monitor
-connected to the DragonBoard™ 410c.
+Before clicking "OK":
 
-- Remove the SD Card and click “OK” as instructed, and the DragonBoard™ 410c will
-  reboot into the newly installed OS
+- Remove the SD Card
+- Set S6 switch on DragonBoard™ 410c to `0-0-0-0`, all switches should be set to "OFF"
+- Now click "OK" button and allow DragonBoard™ 410c to reboot.
 
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
-
-**Congratulations! You are now booting your newly installed OS directly
-from eMMC on the DragonBoard™ 410c!**
+**Congratulations! You are now booting your newly installed operating system directly from eMMC on the DragonBoard™ 410c!**
 
 
 ***
 
 
-## Mac OSX Host
+## Mac OS X Host
 
-- [Getting Started]()
-- [Install Image onto SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+This section show how to install the Android operating system to your DragonBoard™ 410c using the SD Card method on a Mac OS X host computer.
+***
 
-This section is intended for users who would like to use the SD Card Method for Android installation with their Mac OS X host machine.
+- [**Step 1**: Prepare MicroSD card]()
+- [**Step 2**: Find SD Card Device name]()
+- [**Step 3**: Recall Download Location]()
+- [**Step 4**: Unzip _Android SD Card Install Image_]()
+- [**Step 5**: Go to directory with _Android SD Card Install Image_ folder using Terminal]()
+- [**Step 6**: Locate SD Card Install Image]()
+- [**Step 7**: Install Image onto SD Card]()
+- [**Step 8**: Prepare DragonBoard™ 410c with SD card]()
+- [**Step 9**: Install Android onto DragonBoard™ 410c]()
 
+***
 
-### Getting Started
+####**Step 1**: Prepare MicroSD card
 
-This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a MAC OS X development host.
+- Ensure data from mircoSD card is backed up
+- Everything on microSD card will be lost by the end of this procedure.
 
-**Step 1**: Prepare MicroSD card
+####**Step 2**: Find SD Card Device name
 
-Make sure you have backed up all valuable data from SD card. Everything on SD card prior to installing image will be lost by the end of this procedure.
+- Use host computer
+- Open "Terminal" application **(Press Command+Space bar and type "Terminal")**
+- Remove SD card from host computer and run the following command:
+```shell
+diskutil list
+```
+- Note all recognized disk names
+- **Insert SD card** and run the following command (again):
+```shell
+diskutil list
+```
+- Note the newly recognized disk. This will be your SD card.
+- **Remember** your SD card device name, it will be needed in **Step 7**.
 
-**Step 2**: [Download Debian SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/dragonboard410c_sdcard_install_android*.zip)
+####**Step 3**: Recall Download Location
 
-**Step 3**: Unzip the downloaded install file
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
-> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives. **In most cases MAC OS X will unzip file on its on and leave it in your Downloads folder**.
+####**Step 4**: Unzip _Android SD Card Install Image_
 
-Your SD card and install file should be ready! In the next section we will flash your install file onto your SD card.
+- When unzipped, this download will be a folder with the falling contents
+   - Android Install Image (.img)
+   - Readme
 
-### Install Image onto SD Card
+####**Step 5**: Go to directory with _Android SD Card Install Image_ folder using Terminal
 
-> Note: SD card does not need to be formatted in any special way since this procedure will write the entire image, including the partition table.
-
-**From the terminal on the Mac OS X host machine(press Command+Space and type in "terminal" to access terminal), enter the following sequence of commands:**
+- Use host computer
+- Open "Terminal" application **(Press Command+Space bar and type "Terminal")**
+- `cd` to the directory with your unzipped **Android SD Card Install Image**
 
 ```shell
-# cd to the directory the install file was extracted to
-$ cd <extraction directory>
+cd <extraction directory>
 
+#Example: 
+#<extraction directory> = /Users/YourUserName/Downloads
+#For this example we assume the "Android SD Card Install Image" is in the Downloads folder.
+cd /Users/YourUserName/Downloads
+```
+
+####**Step 6**: Locate SD Card Install Image
+
+- Make sure you are in the extraction directory
+
+**Unzipped Android SD Card download will be a folder. This folder should be listed in your directory. Type `ls` from command line for a list of files that can be found in your current directory**:
+
+```shell
+ls
+
+#output
+dragonboard410c_sdcard_install_android
+```
+
+- Unzipped folder should be called dragonboard410c_sdcard_install_android
+- `cd` into this directory
+
+```shell
+cd dragonboard410c_sdcard_install_android
+```
+
+- Inside this folder you will find the install image
+   - `db410c_sd_install_android.img`
+- This `.img` file is what will be flashed to your SD Card.
+
+####**Step 7**: Install Image onto SD Card
+
+**Checklist:**
+
+- SD card inserted into host computer
+- Recall SD Card device name from [**Step 2**]()
+- From within the dragonboard410c_sdcard_install_android folder, using the Terminal execute the following commands:
+
+**Execute:**
+
+```shell
 $ sudo dd if=db410c_sd_install_android.img of=/dev/XXX bs=4m
 $ sudo sync
 ```
 
-**NOTE:** Executing the sync flag command as outlined above is very
-important! Do not skip this step!
+**Note:**
 
-**Warning:** Be very careful not to overwrite your hard drive! In most
-cases, XXX will be disk1, disk2, etc...
+- `if=db410c_sd_install_android.img`: should match the name of the image that was downloaded.
+- `of=/dev/XXX`: XXX should match the name of the SD Card device name from [**Step 2**](). Be sure to use the device name with out the partition.
+- This command will take some time to execute. Be patient and avoid tampering with the terminal until process has ended.
+- Once SD card is done flashing, remove from host computer and set aside for **Step 8**
 
-**XXX** is the SD card device name ([Click here for instructions on how to find microSD card device name](https://github.com/96boards/documentation/wiki/DragonBoard410c-Linux-Install#instructions-on-how-to-find-microsd-card-devices-name-in-mac-os-x-xxx))
+####**Step 8**: Prepare DragonBoard™ 410c with SD card
 
-**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
-
-### Flashing SD Card Image to the DragonBoard™ 410c
-
-Once the image is written on the SD Card per the previous section,
-perform the following steps to flash the image into the eMMC memory on
-the DragonBoard™ 410c:
-
-- Make sure DragonBoard™ 410c is unplugged
+- Make sure DragonBoard™ 410c is unplugged from power
+- Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
+   - Please see "1.1 Board Overview" on page 7 from [DragonBoard™ 410c Hardware Manual](http://linaro.co/96b-hwm-db) if you cannot find S6
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power on the monitor
+- Plug a USB keyboard and/or mouse into either of the two USB connectors on the DragonBoard™ 410c
 - Insert the microSD card into the DragonBoard™ 410c
-- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
-- Plug a USB keyboard and/or mouse into either of the two USB
-  connectors on the DragonBoard™ 410c
-  
->Note: If no mouse is used, the keys in the parenthesis on the
-installer screen can be used to initiate install commands. For
-example “Install(i)” would be the “i” key on the keyboard. Arrow
-keys may also be used during the command initiation sequences.
+- Plug power adaptor into DragonBoard™ 410c, wait for board to boot up.
 
-- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
-  on the monitor
-- Connect the power cable to the DragonBoard™ 410c
-
-When the board powers up, it will boot into an installer similar to the
-figure below:
+####**Step 9**: Install Linaro/Debian onto DragonBoard™ 410c
 
 <img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
-- Select the image to install and then click on “Install” (or type
-  “i”) and the OS will be installed into the eMMC memory on the
-  DragonBoard™ 410c.
+- If **Steps 1 - 8** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
+- Select the image to install and click “Install” (or type “i”). OS will be installed into the eMMC memory
+- This process can take a few minutes to complete
+- Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
 
-After installation completes, a “Flashing has completed and OS has
-installed successfully....” message will appear on the HDMI monitor
-connected to the DragonBoard™ 410c.
+Before clicking "OK":
 
-- Remove the SD Card and click “OK” as instructed, and the DragonBoard™ 410c will
-  reboot into the newly installed OS
+- Remove the SD Card
+- Set S6 switch on DragonBoard™ 410c to `0-0-0-0`, all switches should be set to "OFF"
+- Now click "OK" button and allow DragonBoard™ 410c to reboot.
 
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
-
-**Congratulations! You are now booting your newly installed OS directly
-from eMMC on the DragonBoard™ 410c!**
-
+**Congratulations! You are now booting your newly installed operating system directly from eMMC on the DragonBoard™ 410c!**
 
 ***
-
-
 
 ## Windows Host
 
-- [Getting Started]()
-- [Install Image using SD Card]()
-- [Flashing SD Card Image to the DragonBoard™ 410c]()
+This section show how to install the Linaro based Debian operating system to your DragonBoard™ 410c using the SD Card method on a Windows host computer.
+***
 
-This section is intended for users who would like to use the SD Card Method for Linux installation with their Windows host machine.
+- [**Step 1**: Prepare MicroSD card]()
+- [**Step 2**: Recall Download Location]()
+- [**Step 3**: Unzip _Android SD Card Install Image_]()
+- [**Step 4**: Download the Win32DiskImager tool]()
+- [**Step 5**: Use Win32DiskImager tool to flash Android onto SD Card]()
+- [**Step 6**: Prepare DragonBoard™ 410c with SD card]()
+- [**Step 7**: Install Android onto DragonBoard™ 410c]()
 
-Please watch this [optional video tutorial]() (Coming soon) if you are having trouble following the document.
+***
 
-### Getting Started
+####**Step 1**: Prepare MicroSD card
 
-This section builds the SD Card image for the DragonBoard™ 410c. The steps in this section are executed entirely from the host PC. It is assumed that the developer is using a Windows development host.
+- Ensure data from mircoSD card is backed up
+- Everything on microSD card will be lost by the end of this procedure.
 
-**Step 1**: Prepare MicroSD card
+####**Step 3**: Recall Download Location
 
-Make sure you have backed up all valuable data from SD card. Everything on SD card prior to installing image will be lost by the end of this procedure.
+- Locate SD card install file from Downloads page.
+- This file will be needed for the next step.
 
-**Step 2**: [Download Android SD Card Install Image](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/dragonboard410c_sdcard_install_android*.zip)
+####**Step 3**: Unzip _Android SD Card Install Image_
 
-**Step 3**: Unzip the downloaded install file
+- When unzipped, this download will be a folder with the falling contents
+   - Android Install Image (.img)
+   - Readme
 
-> Note the directory the install image was extracted to, as this will be required in the next step. There are multiple tools to unzip and extract these archives.
+####**Step 4**: Download the Win32DiskImager tool
 
-**Step 4**: Download the [Win32DiskImager tool](http://sourceforge.net/projects/win32diskimager/)
+- Win32DiskImager tool ([Direct Download](https://sourceforge.net/projects/win32diskimager/files/latest/download) / <a href="http://sourceforge.net/projects/win32diskimager/" target="_blank">Go to Site</a>)
 
-Your SD card, install file, and necessary tools(Win32DiskImager tool) should be ready! In the next section we will flash your install file onto your SD card.
+####**Step 5**: Use Win32DiskImager tool to flash Android onto SD Card
 
-
-## Install Image onto SD Card
-
-1. Open the Win32DiskImager tool, and click the folder icon (top right). Find your way to the appropriate img (This is why you need to remember the location of your extracted image.)
+- Open Win32DiskImager tool
+- Click the folder icon in the top right
+- Find your way to the appropriate `.img` file (This is why you need to remember the location of your extracted image.)
 
 <img src="http://i.imgur.com/cqk6LhL.png" data-canonical-src="http://i.imgur.com/cqk6LhL.png" width="300" height="150"/>
 
-2. Insert your microSD card into your host computer (through a USB SD card-reader, if necessary).
-
-3. Be sure you have the correct device selected and click "write." **There may be a warning about corrupting the device. Click "Yes" to proceed.**
-
-**Upon completion you should see the following pop-up:**
+- Insert your microSD card (through a USB SD card-reader, if necessary)
+- Select the correct device and click "write" There may be a warning about corrupting the device. Click "Yes" to proceed.
+- This process may take a few minutes, be patient and wait for a completion notice.
+- Upon completion you should see the following pop-up:
 
 <img src="http://i.imgur.com/HzYujlw.png" data-canonical-src="http://i.imgur.com/HzYujlw.png" width="150" height="100"/>
 
-**Flashing your SD card could take several minutes. Please be patient. When SD card is done flashing, eject device and move to the next section.**
+- Eject SD Card and proceed to next **Step**
 
-### Flashing SD Card Image to the DragonBoard™ 410c
+####**Step 6**: Prepare DragonBoard™ 410c with SD card
 
-Once the image is written on the SD Card per the previous section,
-perform the following steps to flash the image into the eMMC memory on
-the DragonBoard™ 410c:
-
-- Make sure DragonBoard™ 410c is unplugged
+- Make sure DragonBoard™ 410c is unplugged from power
+- Set S6 switch on DragonBoard™ 410c to `0-1-0-0`, "SD Boot switch" should be set to "ON".
+   - Please see "1.1 Board Overview" on page 7 from [DragonBoard™ 410c Hardware Manual](http://linaro.co/96b-hwm-db) if you cannot find S6
+- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power on the monitor
+- Plug a USB keyboard and/or mouse into either of the two USB connectors on the DragonBoard™ 410c
 - Insert the microSD card into the DragonBoard™ 410c
-- Set the S6 switch on the DragonBoard™ 410c to: `0-1-0-0` {SD Boot switch set to “ON”}
-- Plug a USB keyboard and/or mouse into either of the two USB
-  connectors on the DragonBoard™ 410c
-  
->Note: If no mouse is used, the keys in the parenthesis on the
-installer screen can be used to initiate install commands. For
-example “Install(i)” would be the “i” key on the keyboard. Arrow
-keys may also be used during the command initiation sequences.
+- Plug power adaptor into DragonBoard™ 410c, wait for board to boot up.
 
-- Connect an HDMI monitor to the DragonBoard™ 410c with an HDMI cable, and power
-  on the monitor
-- Connect the power cable to the DragonBoard™ 410c
-
-When the board powers up, it will boot into an installer similar to the
-figure below:
+####**Step 7**: Install Android onto DragonBoard™ 410c
 
 <img src="http://i.imgur.com/F18wlgU.png" data-canonical-src="http://i.imgur.com/F18wlgU.png" width="400" height="250"/>
 
-- Select the image to install and then click on “Install” (or type
-  “i”) and the OS will be installed into the eMMC memory on the
-  DragonBoard™ 410c.
+- If **Steps 1 - 6** were followed correctly, the above screen should be visible from your DragonBoard™ 410c
+- Select the image to install and click “Install” (or type “i”). OS will be installed into the eMMC memory
+- This process can take a few minutes to complete
+- Upon completion, “Flashing has completed and OS has installed successfully....” message will appear.
 
-After installation completes, a “Flashing has completed and OS has
-installed successfully....” message will appear on the HDMI monitor
-connected to the DragonBoard™ 410c.
+Before clicking "OK":
 
-- Remove the SD Card and click “OK” as instructed, and the DragonBoard™ 410c will
-  reboot into the newly installed OS
+- Remove the SD Card
+- Set S6 switch on DragonBoard™ 410c to `0-0-0-0`, all switches should be set to "OFF"
+- Now click "OK" button and allow DragonBoard™ 410c to reboot.
 
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
-
-**Congratulations! You are now booting your newly installed OS directly
-from eMMC on the DragonBoard™ 410c!**
+**Congratulations! You are now booting your newly installed operating system directly from eMMC on the DragonBoard™ 410c!**
 
 
 ***
 
 
-# Install Debian Using Fastboot
-[Back to Step 2]()
+# Install Android Using Fastboot
+[Back to Step 2](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#step-2-choose-your-method)
 
 #### Step 3: Choose your Host Machine
 
-- [**Linux Host**]()
-- [**Mac OSX Host**]()
-- [**Windows Host**]()
+##**Choose Host Computer:**
+
+- [**Linux Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#linux-host-1)
+- [**Mac OSX Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#mac-osx-host-1)
+- [**Windows Host**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard410c-Linux-Install#windows-host-1)
 
 
 ***
-
-
 ##Linux Host
 
-- [Getting Started]()
-- [Flash Bootloader into on-board eMMC]()
-- [Flash Android Release]()
+This section show how to install the Android operating system to your DragonBoard™ 410c using the fastboot method on a Mac OS X host computer.
 
-### Getting Started
+***
 
-This section will explain the fastboot method for installation of the Android images onto
-the DragonBoard™ 410c. 
+- [**Step 1**: Make sure fastboot is set up on host computer]()
+- [**Step 2**: Connect host computer to DragonBoard™ 410c]()
+- [**Step 3**: Boot DragonBoard™ 410c into fastboot mode]()
+- [**Step 4**: Flash Bootloader]()
+- [**Step 5**: Recall location of all download files from the downloads page]()
+- [**Step 6**: Unzip both all files]()
+- [**Step 7**: Flash all downloaded files to the DragonBoard™ 410c]()
+- [**Step 8**: Reboot DragonBoard™ 410c]()
 
-**Step 1**: Make sure fastboot is set up on host computer. Android SDK “Tools only” for Linux can be downloaded [here](http://developer.android.com/sdk)
+***
 
+**Step 1**: Make sure fastboot is set up on host computer. 
 
+- Android SDK “Tools only” for Linux can be downloaded <a href="http://developer.android.com/sdk" target="_blank">here</a>
 - The Linux “Tools Only” SDK download does not come with fastboot, you will need to use the Android SDK Manager to install platform-tools.
 - To do this follow the “SDK Readme.txt” instructions included in your SDK “Tools Only” download.
 
@@ -409,67 +493,69 @@ If you are still having trouble setting up fastboot, <a href="https://youtu.be/W
 From the connected host machine terminal window, run the following commands:
 
 ```shell
-# Check to make sure fastboot device is connected
+# Check to make sure device is connected and in fastboot mode
 
 fastboot devices
 ```
 
 **At this point you should be connected to your DragonBoard™ 410c with a USB to microUSB cable. Your DragonBoard™ 410c should be booted into fastboot mode and ready to be flashed with the appropriate images.**
 
+#### **Step 4**: Flash Bootloader
 
-***
-
-
-### Flash Bootloader into on-board eMMC
-
-In this section we will continue by downloading and flashing the bootloader onto your DragonBoard™ 410c. This will be achieved by accessing and executing a script located in the downloaded bootloader folder.
-
-**Step 1**: Download Bootloader
-
-Bootloader zip ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/dragonboard410c_bootloader_emmc_android*.zip) / <a href="http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/" target="_blank">View Build Folder</a>)
-
-**Step 2**: Flash Bootloader
-
-Open up terminal and execute the following commands:
+- Use host computer
+- Open "Terminal" application
+- Recall location of Bootloader download.
+- The bootloader file should be named `dragonboard410c_bootloader_emmc_android`
+- `cd` to the directory with your unzipped **Bootloader Folder**
 
 ```shell
-# cd to the directory the bootloader zip file was extracted
 cd <extraction directory>
 
-sudo ./flashall
+#Example: 
+cd /Users/YourUserName/Downloads
+#<extraction directory> = /Users/YourUserName/Downloads
+#For this example we assume the "Bootloader" is in the Downloads folder.
+
+
+cd <unzipped Bootloader folder>
+
+#Example:
+cd dragonboard410c_bootloader_emmc_android
+#<unzipped Bootloader folder> = dragonboard410c_bootloader_emmc_android
+
+# This command will execute the flashall script within the bootloader folder
+./flashall
+
 ```
-The bootloader is now installed on the DragonBoard™ 410c!
 
-***
+#### **Step 5**: Recall location of all downloaded files from downloads page.
+This will include the files listed below:
 
-### Flash Android Release
+- boot.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/boot.img.tar.xz))
+- system.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/system.img.tar.xz))
+- userdata.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/userdata.img.tar.xz))
+- recovery.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/recovery.img.tar.xz))
+- persist.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/persist.img.tar.xz))
+- cache.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/cache.img.tar.xz))
 
-In this section we will flash all remaining parts of the operating system. In order to do this we will be using the fastboot commands that are now readily available to us in our Terminal command line.
+#### **Step 6**: Unzip all files
 
-**Step 1**: Download the following files from the latest build folder to a local folder on the host computer by clicking on the six links below:
+#### **Step 7**: Flash all files to the DragonBoard™ 410c
 
-- boot.img.tar.xz              [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/boot.img.tar.xz)
-- system.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/system.img.tar.xz)
-- userdata.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/userdata.img.tar.xz)
-- recovery.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/recovery.img.tar.xz)
-- persist.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/persist.img.tar.xz)
-- cache.img.tar.xz           [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/cache.img.tar.xz)
-
-
-**Step 2**: Unzip and flash all `.img` files to DragonBoard™ 410c
-
-Host computer should still be connected to the DragonBoard™ 410c, and  DragonBoard™ 410c should still be booted into fastboot mode. 
-
-To unzip and flash the `.img` files to the DragonBoard™ 410c, execute the following From the host PC command line:
+- Use host computer
+- Use "Terminal" application
+- Recall location of all extracted(unzipped) files
+- `cd` to the directory with your unzipped files
+- From within extraction directory, execute the following commands:
 
 ```shell
-# Check to make sure fastboot device connected.
-$ sudo fastboot devices
+# (Once again) Check to make sure fastboot device connected
+sudo fastboot devices
 
-# cd to the directory the with .img files
+# cd to the directory the boot image and  were extracted
 $ cd <extraction directory>
 
-for f in *.tar.xz; do tar xJf $f; done
+# Make sure you have properly unzipped the downloads
 sudo fastboot flash boot boot.img
 sudo fastboot flash system system.img
 sudo fastboot flash userdata userdata.img
@@ -478,39 +564,44 @@ sudo fastboot flash persist persist.img
 sudo fastboot flash cache cache.img
 ```
 
-Now reboot the DragonBoard™ 410c
+#### **Step 8**: Reboot DragonBoard™ 410c
 
-**Please read all bullet points before attempting**
-
-- Unplug the power to the DragonBoard™ 410c
-- Unplug the micro USB fastboot cable from DragonBoard™ 410c
-- Make sure you are plugged into an HDMI monitor, keyboard and mouse
-- Plug the power back into the DragonBoard™ 410c
-
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
+- Unplug power to DragonBoard™ 410c
+- Unplug micro USB cable from DragonBoard™ 410c
+- Ensure HDMI connection to monitor
+- Ensure keyboard and/or mouse connection (Depending on your rootfs selection)
+- Plug power back into DragonBoard™ 410c
+- Wait for board to boot up
+- Board will boot into Android lock screen.
 
 **Congratulations! You are now booting your newly installed OS directly
 from eMMC on the DragonBoard™ 410c!**
 
-***
 
 ## Mac OSX Host
 
-- [Getting Started]()
-- [Flash Bootloader into on-board eMMC]()
-- [Flash Android Release]()
+This section show how to install the Android operating system to your DragonBoard™ 410c using the fastboot method on a Linux host computer.
 
-### Getting Started
+***
 
-This section will explain the fastboot method for installation of the Linux images onto
-the DragonBoard™ 410c.  
+- [**Step 1**: Make sure fastboot is set up on host computer]()
+- [**Step 2**: Connect host computer to DragonBoard™ 410c]()
+- [**Step 3**: Boot DragonBoard™ 410c into fastboot mode]()
+- [**Step 4**: Flash Bootloader]()
+- [**Step 5**: Recall location of all download files from the downloads page]()
+- [**Step 6**: Unzip both all files]()
+- [**Step 7**: Flash all downloaded files to the DragonBoard™ 410c]()
+- [**Step 8**: Reboot DragonBoard™ 410c]()
 
-**Step 1**: Make sure fastboot is set up on host computer. Android SDK “Tools only” for Mac OS X can be downloaded [here](http://developer.android.com/sdk)
+***
 
-- The Mac OS X “Tools Only” SDK download does not come with fastboot, you will need to use the Android SDK Manager to install platform-tools.
+**Step 1**: Make sure fastboot is set up on host computer. 
+
+- Android SDK “Tools only” for Linux can be downloaded <a href="http://developer.android.com/sdk" target="_blank">here</a>
+- The Linux “Tools Only” SDK download does not come with fastboot, you will need to use the Android SDK Manager to install platform-tools.
 - To do this follow the “SDK Readme.txt” instructions included in your SDK “Tools Only” download.
 
-If you are still having trouble setting up fastboot, [click here]()(Coming Soon) for a short tutorial video
+If you are still having trouble setting up fastboot, <a href="https://youtu.be/W_zlydVBftA" target="_blank">click here</a> for a short tutorial video
 
 **Step 2**: Connect host computer to DragonBoard™ 410c
 
@@ -531,68 +622,69 @@ If you are still having trouble setting up fastboot, [click here]()(Coming Soon)
 From the connected host machine terminal window, run the following commands:
 
 ```shell
-# Check to make sure fastboot device is connected
+# Check to make sure device is connected and in fastboot mode
 
 fastboot devices
 ```
 
 **At this point you should be connected to your DragonBoard™ 410c with a USB to microUSB cable. Your DragonBoard™ 410c should be booted into fastboot mode and ready to be flashed with the appropriate images.**
 
+#### **Step 4**: Flash Bootloader
 
-
-***
-
-
-### Flash Bootloader into on-board eMMC
-
-In this section we will continue by downloading and flashing the bootloader onto your DragonBoard™ 410c. This will be achieved by accessing and executing a script located in the downloaded bootloader folder.
-
-**Step 1**: Download Bootloader
-
-Bootloader zip ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/dragonboard410c_bootloader_emmc_android*.zip) / <a href="http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/" target="_blank">View Build Folder</a>)
-
-**Step 2**: Flash Bootloader
-
-Open up terminal and execute the following commands:
+- Use host computer
+- Open "Terminal" application
+- Recall location of Bootloader download.
+- The bootloader file should be named `dragonboard410c_bootloader_emmc_android`
+- `cd` to the directory with your unzipped **Bootloader Folder**
 
 ```shell
-# cd to the directory the bootloader zip file was extracted
 cd <extraction directory>
 
-sudo ./flashall
+#Example: 
+cd /Users/YourUserName/Downloads
+#<extraction directory> = /Users/YourUserName/Downloads
+#For this example we assume the "Bootloader" is in the Downloads folder.
+
+
+cd <unzipped Bootloader folder>
+
+#Example:
+cd dragonboard410c_bootloader_emmc_android
+#<unzipped Bootloader folder> = dragonboard410c_bootloader_emmc_android
+
+# This command will execute the flashall script within the bootloader folder
+./flashall
+
 ```
-The bootloader is now installed on the DragonBoard™ 410c!
 
-***
+#### **Step 5**: Recall location of all downloaded files from downloads page.
+This will include the files listed below:
 
-### Flash Android Release
+- boot.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/boot.img.tar.xz))
+- system.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/system.img.tar.xz))
+- userdata.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/userdata.img.tar.xz))
+- recovery.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/recovery.img.tar.xz))
+- persist.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/persist.img.tar.xz))
+- cache.img.tar.xz ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/cache.img.tar.xz))
 
-In this section we will flash all remaining parts of the operating system. In order to do this we will be using the fastboot commands that are now readily available to us in our Terminal command line.
+#### **Step 6**: Unzip all files
 
-**Step 1**: Download the following files from the latest build folder to a local folder on the host computer by clicking on the six links below:
+#### **Step 7**: Flash all files to the DragonBoard™ 410c
 
-- boot.img.tar.xz              [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/boot.img.tar.xz)
-- system.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/system.img.tar.xz)
-- userdata.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/userdata.img.tar.xz)
-- recovery.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/recovery.img.tar.xz)
-- persist.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/persist.img.tar.xz)
-- cache.img.tar.xz           [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/cache.img.tar.xz)
-
-
-**Step 2**: Unzip and flash all `.img` files to DragonBoard™ 410c
-
-Host computer should still be connected to the DragonBoard™ 410c, and  DragonBoard™ 410c should still be booted into fastboot mode. 
-
-To unzip and flash the `.img` files to the DragonBoard™ 410c, execute the following From the host PC command line:
+- Use host computer
+- Use "Terminal" application
+- Recall location of all extracted(unzipped) files
+- `cd` to the directory with your unzipped files
+- From within extraction directory, execute the following commands:
 
 ```shell
-# Check to make sure fastboot device connected.
-$ sudo fastboot devices
+# (Once again) Check to make sure fastboot device connected
+sudo fastboot devices
 
-# cd to the directory the with .img files
+# cd to the directory the boot image and  were extracted
 $ cd <extraction directory>
 
-for f in *.tar.xz; do tar xJf $f; done
+# Make sure you have properly unzipped the downloads
 sudo fastboot flash boot boot.img
 sudo fastboot flash system system.img
 sudo fastboot flash userdata userdata.img
@@ -601,314 +693,39 @@ sudo fastboot flash persist persist.img
 sudo fastboot flash cache cache.img
 ```
 
-Now reboot the DragonBoard™ 410c
+#### **Step 8**: Reboot DragonBoard™ 410c
 
-**Please read all bullet points before attempting**
-
-- Unplug the power to the DragonBoard™ 410c
-- Unplug the micro USB fastboot cable from DragonBoard™ 410c
-- Make sure you are plugged into an HDMI monitor, keyboard and mouse
-- Plug the power back into the DragonBoard™ 410c
-
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
+- Unplug power to DragonBoard™ 410c
+- Unplug micro USB cable from DragonBoard™ 410c
+- Ensure HDMI connection to monitor
+- Ensure keyboard and/or mouse connection (Depending on your rootfs selection)
+- Plug power back into DragonBoard™ 410c
+- Wait for board to boot up
+- Board will boot into Android lock screen.
 
 **Congratulations! You are now booting your newly installed OS directly
 from eMMC on the DragonBoard™ 410c!**
 
-
 ***
 
-
-## Windows Host (In Progress)
+## Windows Host
 
 - [Getting Started]()
 - [Flash Bootloader into on-board eMMC]()
-- [Flash Android Release]()
+- [Flash Linaro/Debian Release]()
 
 ### Getting Started
 
 This section will explain the fastboot method for installation of the Linux images onto
 the DragonBoard™ 410c. 
 
-**Step 1**: Make sure fastboot is set up on host computer. Android SDK “Tools only” for Windows can be downloaded [here](http://developer.android.com/sdk)
-
-- The Windows “Tools Only” SDK download does not come with fastboot, you will need to use the Android SDK Manager to install platform-tools.
-- To do this follow the “SDK Readme.txt” instructions included in your SDK “Tools Only” download.
-
-If you are still having trouble setting up fastboot, [click here]()(Coming soon) for a short tutorial video
-
-**Step 2**: Connect host computer to DragonBoard™ 410c
-
-- DragonBoard™ 410c must be powered off (unplugged from power)
-- Make sure microSD card slot on DragonBoard™ 410c is empty
-- S6 switch on DragonBoard™ 410c must be set to ‘0-0-0-0’. All switches should be in “off” position
-- Connect USB to microUSB cable from host computer to DragonBoard™ 410c
-
-**Step 3**: Boot DragonBoard™ 410c into fastboot mode
-
-**Please read all bullet points before attempting**
-
-- Press and hold the Vol (-) button on the DragonBoard™ 410c, this is the S4 button. DragonBoard™ 410c should still NOT be powered on
-- While holding the Vol (-) button, power on the DragonBoard™ 410c by plugging it in
-- Once DragonBoard™ 410c is plugged into power, release your hold on the Vol (-) button.
-- Board should boot into fastboot mode.
-
-From the connected host machine terminal window, run the following commands:
-
-```shell
-# Check to make sure fastboot device is connected
-
-fastboot devices
-```
-
-**At this point you should be connected to your DragonBoard™ 410c with a USB to microUSB cable. Your DragonBoard™ 410c should be booted into fastboot mode and ready to be flashed with the appropriate images.**
-
-
-***
-
+Please watch this [optional video tutorial]() if you are having trouble following the document.
 
 ### Flash Bootloader into on-board eMMC
 
-In this section we will continue by downloading and flashing the bootloader onto your DragonBoard™ 410c. This will be achieved by accessing and executing a script located in the downloaded bootloader folder.
-
-**Step 1**: Download Bootloader
-
-Bootloader zip ([Direct Download](http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/dragonboard410c_bootloader_emmc_android*.zip) / <a href="http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/" target="_blank">View Build Folder</a>)
-
-**Step 2**: Flash Bootloader
-
-Open up terminal and execute the following commands:
-
-```shell
-# cd to the directory the bootloader zip file was extracted
-cd <extraction directory>
-
-sudo ./flashall
-```
-The bootloader is now installed on the DragonBoard™ 410c!
-
-***
-
-### Flash Android Release
-
-In this section we will flash all remaining parts of the operating system. In order to do this we will be using the fastboot commands that are now readily available to us in our Terminal command line.
-
-**Step 1**: Download the following files from the latest build folder to a local folder on the host computer by clicking on the six links below:
-
-- boot.img.tar.xz              [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/boot.img.tar.xz)
-- system.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/system.img.tar.xz)
-- userdata.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/userdata.img.tar.xz)
-- recovery.img.tar.xz       [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/recovery.img.tar.xz)
-- persist.img.tar.xz          [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/persist.img.tar.xz)
-- cache.img.tar.xz           [Download](http://builds.96boards.org/releases/dragonboard410c/qualcomm/android/latest/cache.img.tar.xz)
+### Flash Linaro/Debian Release
 
 
-**Step 2**: Unzip and flash all `.img` files to DragonBoard™ 410c
 
-Host computer should still be connected to the DragonBoard™ 410c, and  DragonBoard™ 410c should still be booted into fastboot mode. 
-
-To unzip and flash the `.img` files to the DragonBoard™ 410c, execute the following From the host PC command line:
-
-```shell
-# Check to make sure fastboot device connected.
-$ sudo fastboot devices
-
-# cd to the directory the with .img files
-$ cd <extraction directory>
-
-for f in *.tar.xz; do tar xJf $f; done
-sudo fastboot flash boot boot.img
-sudo fastboot flash system system.img
-sudo fastboot flash userdata userdata.img
-sudo fastboot flash recovery recovery.img
-sudo fastboot flash persist persist.img
-sudo fastboot flash cache cache.img
-```
-
-Now reboot the DragonBoard™ 410c
-
-**Please read all bullet points before attempting**
-
-- Unplug the power to the DragonBoard™ 410c
-- Unplug the micro USB fastboot cable from DragonBoard™ 410c
-- Make sure you are plugged into an HDMI monitor, keyboard and mouse
-- Plug the power back into the DragonBoard™ 410c
-
-**First boot into Android OS should take a few minutes. Please be patient while your DragonBoard™ 410c boots up.
-
-**Congratulations! You are now booting your newly installed OS directly
-from eMMC on the DragonBoard™ 410c!**
-
-***
 
 #End of Document
-
-***
-
-
-## Instructions on how to find microSD card devices name in Linux (XXX)
-
-**Step 1**: Access command prompt (make sure SD card is **NOT** inserted into host PC)
-
-**Step 2**: Run the following command
-
-Code:
-
-```shell    
-$ df -aTh
-```
-
-Sample print out:
- 
-```shell   
-    linaro-alip@linaro:~>$ df -aTh               
-    rootfs           rootfs                  20G     19G  131M  100% /
-    devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
-    /dev/sda13       ext4                    20G     19G  131M  100% /
-    sysfs            sysfs                     0       0     0     - /sys
-    tmpfs            tmpfs                  1,9G       0  1,9G    0% /sys/fs/cgroup
-    securityfs       securityfs                0       0     0     - /sys/kernel/security
-    debugfs          debugfs                   0       0     0     - /sys/kernel/debug
-    /dev/sda14       ext4                   384G     72G  311G   19% /home
-    linaro-alip@linaro:~>$
-```
-
-**Step 3**: Insert SD card and run command again
-
-Code:
-
-```shell    
-$ df -aTh
-```
-
-Sample print out:
-   
-```shell 
-linaro-alip@linaro:~>$ df -aTh               
-rootfs           rootfs                  20G     19G  131M  100% /
-devtmpfs         devtmpfs               1,9G    8,0K  1,9G    1% /dev
-/dev/sda13       ext4                    20G     19G  131M  100% /
-sysfs            sysfs                     0       0     0     - /sys
-tmpfs            tmpfs                  1,9G       0  1,9G    0% /sys/fs/cgroup
-securityfs       securityfs                0       0     0     - /sys/kernel/security
-debugfs          debugfs                   0       0     0     - /sys/kernel/debug
-/dev/sda14       ext4                   384G     72G  311G   19% /home
-/dev/sdb1        ext4                     8G      0M    8G    -  /media/storage
-linaro-alip@linaro:~>$
-```
-
-Notice our sample print out is now detecting a new device at `/dev/sbd1`:
-
-```shell
-/dev/sdb1        ext4                     8G       -    8G    -  /media/storage
-```
-
-It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type ext4, 8G device with 8G free space. Our host PC has assigned it a device name of `sdb1`.
-Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.
-
-It's time to continue with the flashing process.
-
-[Click here to go back]()
-
-## or 
-
-**Warning:** Executing the sync flag command as outlined above is very
-important! Do not skip this step!
-
-**Warning:** Be very careful not to overwrite your hard drive! In most
-cases, XXX will be mmcblk0 or sdb. This can be found by using the
-following sequence:
-
-1. Make sure the SD Card is not in the host PC
-2. From the host PC terminal command line, run the following command:
-```shell
-   lsblk
-```
-3. Note the listed blocks such as sda, sdb, etc.
-4. Insert the SD Card into the host PC
-5. From the host PC terminal command line, run the following command:
-```shell
-   lsblk
-```
-6. There will be a new device in the list, this will be your SD Card
-   identity (XXX).  It also has a size parameter that should match the size of the SD Card.
-
-[Click here to go back]()
-
-***
-
-
-## Instructions on how to find microSD card devices name in Mac OS X (XXX)
-
-**Step 1**: Access Terminal (make sure SD card is **NOT** inserted into host PC)
-
-**Step 2**: Run the following command
-
-Code:
-
-```shell
-$ diskutil list
-```
-
-Sample print out:
-
-```shell
-MacUser$ diskutil list
-/dev/disk0 (internal, physical):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:      GUID_partition_scheme                        *251.0 GB   disk0
-   1:                        EFI EFI                     209.7 MB   disk0s1
-   2:          Apple_CoreStorage Macintosh HD            220.7 GB   disk0s2
-   3:                 Apple_Boot Recovery HD             650.0 MB   disk0s3
-   4:       Microsoft Basic Data                         29.3 GB    disk0s4
-/dev/disk1 (internal, virtual):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:                  Apple_HFS MAC                    +220.4 GB   disk1
-```
-
-**Step 3**: Insert SD card and run command again
-
-Code:
-
-```shell    
-$ diskutil list
-```
-
-Sample print out:
-   
-```shell 
-MacUser$ diskutil list
-/dev/disk0 (internal, physical):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:      GUID_partition_scheme                        *251.0 GB   disk0
-   1:                        EFI EFI                     209.7 MB   disk0s1
-   2:          Apple_CoreStorage Macintosh HD            220.7 GB   disk0s2
-   3:                 Apple_Boot Recovery HD             650.0 MB   disk0s3
-   4:       Microsoft Basic Data                         29.3 GB    disk0s4
-/dev/disk1 (internal, virtual):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:                  Apple_HFS MAC                    +220.4 GB   disk1
-                                 Logical Volume on disk0s2
-                                 C5C98C5A-96EE-486D-8A68-C52108524FBD
-                                 Unlocked Encrypted
-/dev/disk2 (internal, physical):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:     FDisk_partition_scheme                        *31.9 GB    disk2
-   1:               Windows_NTFS Untitled                31.9 GB    disk2s1
-```
-
-Notice our sample print out is now detecting a new device as IDENTIFIER `disk2` with partition `disk2s1`:
-
-```shell
-/dev/disk2 (internal, physical):
-   #:                       TYPE NAME                    SIZE       IDENTIFIER
-   0:     FDisk_partition_scheme                        *31.9 GB    disk2
-   1:               Windows_NTFS Untitled                31.9 GB    disk2s1
-```
-
-It is important to notice and compare the characteristics of the device to what we know about the device. In our sample we have a type Windows_NTFS, 31.9G device. Our host PC has assigned it a device name of `disk2` with a partition of `disk2s1.
-**Your device name can vary, this is why you should check your list of devices before and after inserting the SD card.**
-
-It's time to continue with the flashing process.
-
-[Click here to go back]()
