@@ -8,8 +8,10 @@
 ***
 #### QuickStart
 
-
-- Install latest Pre-Build software ([**DragonBoard™ 410c**]() / [**HiKey**]() / [**Bubblegum96**]())
+- Install latest Pre-Build software
+   - [**DragonBoard™ 410c**]()
+   - [**HiKey**]()
+   - [**Bubblegum96**]()
 
 
 
