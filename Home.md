@@ -32,11 +32,10 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 ***
 #### Reference Software Platform
 
-- Read More
-- Quickstart
-- Feedback and Support
-- Recent News
-- Kernel Policy
+- [Landing Page](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Home)
+- [Read More](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Lead-Project)
+- [Recent News]()
+- [Kernel Policy]()
 
 
 ***
@@ -54,7 +53,7 @@ Welcome to the supporting documentation for <a href="http://96boards.org" target
 ***
 #### Read More
 
-- [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
+- [Reference Software Platform](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Home)
 
 ***
 
