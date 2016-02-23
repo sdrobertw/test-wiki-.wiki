@@ -2,7 +2,7 @@
 
 This wiki is part of the official 96Boards documentation set and aims to provide users with a greater understanding of the 96Boards Reference Software Platform Lead Project.
 
-[Click here]() to read more about the Reference Software Platform Lead Project.
+***
 
 ## QuickStart
 
@@ -27,3 +27,6 @@ The Reference Software Platform Lead Project is part of the Linaro 96Boards init
 
 Please check this [video](http://connect.linaro.org/resource/sfo15/sfo15-104-the-96boards-software-reference-platform/) from Linaro Connect (SFO15) for more information about the Reference Software Platform project.
 
+
+
+[Click here]() to read more about the Reference Software Platform Lead Project.
