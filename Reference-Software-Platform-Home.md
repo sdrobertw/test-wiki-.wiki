@@ -9,8 +9,8 @@
 #### QuickStart
 
 - Install latest Pre-Build software
-   - [**DragonBoard™ 410c**]()
-   - [**HiKey**]()
+   - [**DragonBoard™ 410c**](https://github.com/sdrobertw/test-wiki-/wiki/DragonBoard™-410c-Home)
+   - [**HiKey**](https://github.com/sdrobertw/test-wiki-/wiki/HiKey-Home)
    - [**Bubblegum96**]()
 
 
