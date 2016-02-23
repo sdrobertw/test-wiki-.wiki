@@ -1,0 +1,28 @@
+[<<< Back to 96Boards Documentation Home]()
+
+***
+## Reference Platform Build - Release 16.03
+
+[<img src="http://i.imgur.com/o3kSyth.png" data-canonical-src="http://i.imgur.com/o3kSyth.png" width="220" height="150" />]()
+
+***
+#### QuickStart
+
+
+- Install latest Pre-Build software ([**DragonBoard™ 410c**]() / [**HiKey**]() / [**Bubblegum96**]())
+
+
+
+***
+
+#### Resources
+
+- [Previous Releases]()
+- [Feedback and Support]()
+
+
+***
+
+#### Read More
+
+- [Kernel Policy]()
