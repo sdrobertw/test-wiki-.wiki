@@ -1,4 +1,4 @@
-[<<<Back to Reference Software Platform Home](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Home)
+[<<<Back to Reference Platform Home](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Software-Platform-Home/_edit)
 
 # Reference Platform Kernel Policy
 
