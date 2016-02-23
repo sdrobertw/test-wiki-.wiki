@@ -18,7 +18,7 @@
 #### Resources
 
 - [Previous Releases]()
-- [Feedback and Support]()
+- [Feedback and Support](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Feedback-and-Support)
 
 
 ***
