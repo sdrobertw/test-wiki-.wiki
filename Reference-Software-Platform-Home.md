@@ -25,4 +25,4 @@
 
 #### Read More
 
-- [Kernel Policy]()
+- [Kernel Policy](https://github.com/sdrobertw/test-wiki-/wiki/Reference-Platform-Kernel-Policy)
