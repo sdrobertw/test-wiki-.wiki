@@ -1,1 +1,12 @@
-2
+- [96Boards]()
+   - [DragonBoard 410c]()
+   - [HiKey]()
+   - [Bubblegum96]()
+- [Reference Software Platform]()
+   - [Consumer Edition]()
+   - [Enterprise Edition]()
+- [Mezzanine Products]()
+   - [STM32 Sensor mezzanine board]()
+   - [Linker mezzanine card starter kit]()
+   - [96Boards UART Serial Adapter]()
+   - [Sensors mezzanine]()
