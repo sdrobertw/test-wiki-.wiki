@@ -17,3 +17,15 @@
 
 Image test for UART link (opened in new window - example)
 <a href="http://96boards.org/" target="_blank">![UART](http://i.imgur.com/nQRiiIb.png)</a>
+
+
+<p align="center">
+  <b>Reference Platform Build 16.03:</b><br>
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>
+  <br><br>
+<a href="https://imgflip.com/gif/zx0p2"><img src="https://i.imgflip.com/zx0p2.gif" title="made at imgflip.com"/></a>
+</p>
+
+ <img src="http://s.4cdn.org/image/title/105.gif">
