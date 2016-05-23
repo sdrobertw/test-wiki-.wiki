@@ -5,9 +5,9 @@
 |       [Known issues](https://github.com/linaro/documentation/wiki/RPB-16.03-Known-Issues#dragonboard-410c)        |      [Known issues](https://github.com/linaro/documentation/wiki/RPB-16.03-Known-Issues#dragonboard-410c)       |  3  |
 |        [Test Report](https://builds.96boards.org/releases/reference-platform/debian/dragonboard410c/16.03/CE-Debian-RPB-16.03-Dragonboard410c-TestReport.pdf)        |       [Test Report](https://builds.96boards.org/releases/reference-platform/aosp/dragonboard410c/16.03/CE-AOSP-RPB-16.03-DB410c-TestReport.pdf)       |  4  |
 
+**to be paired with the each CE - RPB** above table is a mock.
+
 ***
-
-
 
 ## OpenEmbedded and Yocto Project
 
@@ -18,6 +18,8 @@ It is recommended to read through the documentation before proceeding with this 
 - http://openembedded.org/wiki/Main_Page
 - http://yoctoproject.org/
 - https://www.yoctoproject.org/documentation
+
+[Click here]() - To learn more about the layers used by the DragonBoard 410c OpenEmbedded Reference Platform Build
 
 ***
 
