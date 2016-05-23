@@ -125,9 +125,9 @@ The script `setup-environment` will create default configuration files in /conf,
 
 **Steps:**
 
-1. From `source setup-environment` GUI, choose dragonboard-410
+**Step 1:** From `source setup-environment` GUI, choose dragonboard-410
 
-2. You will be prompted with the option to read the EULA License Agreement.
+**Step 2:** You will be prompted with the option to read the EULA License Agreement.
 
 ```shell
 Would you like to read the EULA ? (y/n)
@@ -139,12 +139,12 @@ You must read this agreement and accept the terms at the end
 Do you accept the EULA you just read? (y/n)
 ```
 
-3. Now that you have set up your build environment you will be presented with a list showing your configurations. For example:
+**Step 3:** Now that you have set up your build environment you will be presented with a list showing your configurations. For example:
 
 ```shell
-	MACHINE = "dragonboard-410c"
-	SDKMACHINE = "x86_64"
-	DISTRO = "rpb"
+MACHINE = "dragonboard-410c"
+SDKMACHINE = "x86_64"
+DISTRO = "rpb"
 ```
 
 Any of these configurations can be changed by going into the `/conf` folder and editing the `auto.conf` file. You can also edit these directly from within the folder with setup-environement with the following commands:
@@ -155,7 +155,7 @@ SDKMACHINE=<SDK machine choice> . ./setup-environment
 DISTRO=<Distro choice> . ./setup-environment 
 ```
 
-4. You will also be presented a list of targets:
+**Step 4:** You will also be presented a list of targets:
 
 ```shell
 Some of common targets are:
