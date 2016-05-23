@@ -57,22 +57,39 @@ Note: If at any point during this process you are prompted with a 'Y/N', select 
 
 ***
 
-## Install package dependencies
+In order to successfully set up your build environment, you will need to install the following package dependencies.
 
-One of the recommended sites provided earlier has a "Getting Started" section for OpenEmbedded. In this
-section the package dependencies are outlined for a variety of Linux based distributions. It is important
-to install all of your particular computers dependencies before moving on.
+**Step 1**: You will need git installed on your Linux host machine
+
+`$ sudo apt-get install git`
+
+**Step 2**: Visit the OpenEmbedded (Getting Started) wiki to see which distribution specific dependencies you will need
 
 http://www.openembedded.org/wiki/Getting_started
 
-In addition to the packages found on the OpenEmbedded Getting started page, a couple other packages will help later on when setting up your development environment:
+**Step 3**: Install 96Boards specific dependencies (Case specific)
+
+Setting up the build environment will first search for `whiptail`, if it is not present then it will search for `dialog`. You only need one of the following packages to ensure your setup-environement runs correctly:
+
+
+`$ sudo apt-get install whiptail`
+
+or
+
+`$ sudo apt-get install dialog`
+
+**Please Note**: If you are running Ubuntu 16.04 you will need to add the following line to your `/etc/apt/sources.list`
+
+`deb http://archive.ubuntu.com/ubuntu/ xenial universe`
 
 ```shell
-$ sudo apt-get install dialog
-$ sudo apt-get install whiptail
+$ cd /etc/apt/
+#vim text editor is used in this example
+#sudo is used to allow editing, sources.list is set to read only
+$ sudo vim sources.list
 ```
 
-Note: If at any point during this process you are prompted with a 'Y/N', select Y and press Enter.
+All required dependencies should now be installed on your host environment, you are ready to begin your build environment setup.
 
 ***
 
