@@ -1,0 +1,44 @@
+Explaining the layers used by the OE RPB - from manifest 
+
+- OE-core - Base layer
+   - Part of the core recipes
+   - Goal to have just enough to build a basic system
+   - Keep as small as possible
+   - Classic was 8000
+   - Core is 900 - should stay limited to core recipes 
+   - This is the main collaboration point when working on OE projects
+- Meta-rpb (distro)
+   - Where distro configuration live
+   - Choice between RPB and wayland RPB
+   - Added distribution policy
+   - Two distro configs, one for x11 and one for wayland
+   - Example image: https://github.com/96boards/meta-rpb/blob/master/recipes-samples/images/rpb-weston-image.bb
+   - Rootfs build
+   - Very small layer
+- Meta-oe
+   - Everything else lives here.
+   - Since core is so much less now, Meta-oe was created to house everything else
+   - Confusion between repo and layers comes into effect
+   - Things that are useful but no one wants to maintain separately
+   - ~650 recipes in this layer
+- Meta-browser
+   - It has recipes for firefox, chromium
+   - Both recipes want to be special, they both take a lot of maintenance
+   - Separate layers for brower was made because of maintenance 
+- Meta-qt5
+   - Popular in some circles
+   - Cross-platform toolkit
+- Meta-linaro
+   - Used to get linaro toolchain
+- Meta-linaro-backports
+   - Experiment
+   - Used to get newer versions into the build that were not part of the release.
+- Meta-96boards (BSP)
+   - Board support layer that do not have their own board support layer
+   - Only intended for HiKey
+   - Eventually Bubblegum-96
+   - If vendor does not support their own layer, it will be added to this layer.
+   - Managed by linaro
+- Meta-qcom (BSP)
+   - Board support layer for Qcom board
+   - IFC6410 and DB410c
